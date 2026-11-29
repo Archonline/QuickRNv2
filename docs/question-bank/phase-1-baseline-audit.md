@@ -73,3 +73,14 @@ This is a source-level audit of the current main branch and its documented recon
 - Third rewrite tranche progress: **140/244 audited; 104 remain; next ID `qrn-0397`**. All 140 require substantive revision/educator review; none clinically cleared.
 - Runtime remains source-guarded at 600 unique IDs (500 core + 100 NGN). The 364 authored rewrite records remain replacements. Booster 0; namespace unassigned. No net-new authoring or integration.
 - No content, answer key, ID, learner history, learner-pool membership or review record changed. Static triage is not clinical verification.
+
+
+## 2026-11-29 — Phase 1 third-tranche run 9
+
+- Starting feature-branch head: `2f3784700ea2e318b2e3334b5388b061b6c95bb6`; durable ledger cursor: `qrn-0397`.
+- Source-level runtime verification: `src/questionBank.ts` asserts 500 unique core IDs; `src/ngnQuestionBank.ts` asserts 100 NGN extension entries and 600 unique IDs in the combined bank. This is source-guard inspection, not a runtime execution. The 364 authored core rewrites remain replacements.
+- Statically triaged `qrn-0397`–`qrn-0416`: 20 revise, all require qualified educator review, 0 clinically cleared. The records repeat one generic topic-substituted reassessment task and four option/rationale families reused five times each. All are single-response; CJMM labels rotate without distinct task alignment. Topic-specific history, diagnostic cues, intervention context or task details are absent; several items contain unrelated urgent abnormalities.
+- Third rewrite tranche progress: **160/244 audited; 84 remain; next ID `qrn-0417`**. Cumulative disposition: 160 revise/educator review required; 0 retained, replaced, retired or clinically cleared.
+- All 20 source records remain generated/not-clinically-verified/draft with empty references. No clinical content, answer key, ID, learner history, pool membership or review metadata changed. Static triage is not clinical verification.
+- The 3,600-specific Webmaster tracker remains absent; `src/QuestionGenerationTracker.tsx` is the separate NGN 300-draft archive tracker.
+- CI at start: Vercel Preview Comments success on the inspected head; no Actions run for that head. Latest full authoring audit, batch validation, tests, browser regression, production build and secret scan succeeded on older commit `68930635d07f7fb39a9a12e6208a195cf9e74b94`. This documentation-only run did not rerun code/schema suites.
