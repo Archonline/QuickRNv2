@@ -169,3 +169,14 @@ The highest-value next task is an item-level release audit of the 364 rewritten 
 - No question content, answer key, stable ID, learner history, learner-pool membership or clinical review metadata changed. Static triage is not clinical validation.
 - Only `src/QuestionGenerationTracker.tsx` exists; it reads the separate NGN 300-draft manifest, which has an empty question archive and unreconciled ID registry. The 3,600-specific Webmaster tracker remains absent.
 - CI at start: Vercel success on the starting head; only Vercel Preview Comments appears as a current check-run. Latest full Actions checks succeeded on older commit `68930635d07f7fb39a9a12e6208a195cf9e74b94`; no fresh full Actions run was available. Documentation-only update; no code/schema suite rerun.
+
+
+## 2026-11-29 — third-tranche audit run 9
+
+- Start-of-run feature branch head: `2f3784700ea2e318b2e3334b5388b061b6c95bb6`; durable ledger cursor: `qrn-0397`.
+- Re-read runtime assembly at the inspected head: 500 core entries with a 500-unique-ID guard plus 100 NGN extension entries; combined `questionBank600` guard asserts 600 unique IDs. The 364 rewrite records are replacements, not net-new inventory. Booster remains 0 and its namespace is unassigned.
+- Statically audited `qrn-0397`–`qrn-0416`: 20 revise; all 20 require qualified educator review; 0 clinically cleared. Topic-specific cues/context are absent or contradicted by competing acute findings. All 20 use the same generic topic-substituted reassessment task, four option/rationale families reused five times each, single-response format and rotating CJMM labels that do not distinguish the task.
+- Cumulative third-tranche audit: **160/244**; **84 remain**; next ID `qrn-0417`. All 160 audited items require revision/educator review; none clinically cleared.
+- No question content, answer key, stable ID, learner-history reference, pool membership or clinical-review metadata changed. No new questions authored or integrated; runtime remains 600 unique IDs.
+- The 3,600-specific Webmaster tracker remains absent; `QuestionGenerationTracker` is the separate NGN 300-draft archive tracker.
+- CI at start: current-head Vercel check success; latest full Actions suite green on older commit `68930635d07f7fb39a9a12e6208a195cf9e74b94`; no Actions run associated with the inspected head. Documentation-only update; no code/schema tests rerun.
