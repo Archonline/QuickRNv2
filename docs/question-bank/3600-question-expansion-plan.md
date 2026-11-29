@@ -203,3 +203,16 @@ Statically triaged `qrn-0377`–`qrn-0396`: 20 classified `revise`, all require 
 Cumulative third-tranche progress: **140/244 audited**, **140 require revision/educator review**, **0 clinically cleared**, **104 remain**; next ID `qrn-0397`. No content, answer key, ID, learner history, learner-pool membership or review metadata changed. The 3,600 Webmaster tracker remains absent; `QuestionGenerationTracker` is the separate NGN 300-draft archive tracker. No unreviewed content was merged or deployed.
 
 CI at start: Vercel success on the starting head; latest full Actions checks successful on older commit `68930635d07f7fb39a9a12e6208a195cf9e74b94`; no newer full Actions run. This docs-only update does not alter code/schema, so code/test suites were not rerun.
+
+
+## 2026-11-29 run 9 checkpoint — third-tranche audit
+
+The start-of-run feature branch head was `2f3784700ea2e318b2e3334b5388b061b6c95bb6`; the durable ledger cursor was `qrn-0397`. Start-of-run source inspection confirms the core bank constructs 500 entries and asserts 500 unique IDs, while the 100-item NGN extension is combined into `questionBank600` with a 600-unique-ID guard. The 364 authored rewrites remain stable-ID replacements, not net-new questions. Core credit remains 600/3,000; Booster remains 0/600 and its namespace is unassigned.
+
+Statically triaged `qrn-0397`–`qrn-0416`: 20 classified `revise`; all 20 require qualified educator review; 0 passed for clinical release. Findings include missing topic-defining evidence for septic arthritis, osteomyelitis, DVT, febrile neutropenia, hemophilia, sickle-cell acute chest syndrome, iron-deficiency anemia, DIC, transfusion reactions, HIT, aplastic anemia, anaphylaxis, polycythemia vera, thalassemia transfusion overload, C. difficile and pulmonary TB; absent task context for crutch-stair technique and neutropenic diet education; and competing acute abnormalities. The exact per-item findings are recorded in the ledger and `runs/2026-11-29-run-09.md`.
+
+All 20 repeat one generic topic-substituted reassessment task, four generic option/rationale families each reused five times, and single-response format. The four CJMM labels rotate evenly but do not map to distinct tasks. The answer index matches the option rationale marked Correct, but the generic responses do not establish a topic-specific defensible key. Source metadata remains generated/not-clinically-verified/draft with empty references. These are static triage findings, not clinical validation.
+
+Cumulative third-tranche progress: **160/244 audited**, **160 require revision/educator review**, **0 clinically cleared**, **84 remain**. Next audit ID: `qrn-0417`. No question content, answer key, ID, learner history, learner-pool membership or review metadata changed. No new core or Booster questions were authored or integrated.
+
+The 3,600-specific Webmaster UI tracker remains absent; `src/QuestionGenerationTracker.tsx` is solely the separate NGN 300-draft archive tracker. CI at start: Vercel Preview Comments success on the inspected head; no GitHub Actions run was associated with that head. Latest full Actions checks remain successful on older commit `68930635d07f7fb39a9a12e6208a195cf9e74b94`. This documentation-only checkpoint did not rerun code/schema tests. Keep the follow-up PR draft; do not merge or deploy unreviewed clinical content.
