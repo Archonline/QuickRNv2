@@ -180,3 +180,14 @@ The highest-value next task is an item-level release audit of the 364 rewritten 
 - No question content, answer key, stable ID, learner-history reference, pool membership or clinical-review metadata changed. No new questions authored or integrated; runtime remains 600 unique IDs.
 - The 3,600-specific Webmaster tracker remains absent; `QuestionGenerationTracker` is the separate NGN 300-draft archive tracker.
 - CI at start: current-head Vercel check success; latest full Actions suite green on older commit `68930635d07f7fb39a9a12e6208a195cf9e74b94`; no Actions run associated with the inspected head. Documentation-only update; no code/schema tests rerun.
+
+
+## 2026-11-30 — third-tranche audit run 10
+
+- Starting branch head: `853864745a0e3b1883f931da1d10083251bcae55`; ledger cursor: `qrn-0417`.
+- Re-read runtime source guards: 500 core unique IDs + 100 NGN extension IDs = 600 unique assembled IDs. The 244-record third-tranche source file has 244 distinct IDs. The 364 rewrites are stable-ID replacements; no additive credit. Booster remains 0 and its namespace is unassigned.
+- Statically audited `qrn-0417`–`qrn-0436`: 20 revise; all 20 require qualified educator review; 0 clinically cleared. Findings include absent topic-defining history/exposure/diagnostics, demographic/context mismatches, unrelated acute competing findings, generic reused options/rationales and task/CJMM mismatch. Item-level findings are recorded in the ledger and run 10 log.
+- Cumulative third-tranche progress: **180/244**; **64 remain**; next ID `qrn-0437`. All 180 audited items require revision/educator review; none clinically cleared.
+- No question content, answer key, ID, learner history, pool membership or review metadata changed. No new questions authored/integrated.
+- The 3,600-specific Webmaster tracker remains absent; the visible `QuestionGenerationTracker` is the separate NGN 300-draft archive only.
+- CI at start: Vercel success on inspected head; no Actions run associated with it. Latest full Actions checks remain green on older commit `68930635d07f7fb39a9a12e6208a195cf9e74b94`. Documentation-only update; no code/schema tests rerun.
