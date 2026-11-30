@@ -84,3 +84,14 @@ This is a source-level audit of the current main branch and its documented recon
 - All 20 source records remain generated/not-clinically-verified/draft with empty references. No clinical content, answer key, ID, learner history, pool membership or review metadata changed. Static triage is not clinical verification.
 - The 3,600-specific Webmaster tracker remains absent; `src/QuestionGenerationTracker.tsx` is the separate NGN 300-draft archive tracker.
 - CI at start: Vercel Preview Comments success on the inspected head; no Actions run for that head. Latest full authoring audit, batch validation, tests, browser regression, production build and secret scan succeeded on older commit `68930635d07f7fb39a9a12e6208a195cf9e74b94`. This documentation-only run did not rerun code/schema suites.
+
+
+## 2026-11-30 — Phase 1 third-tranche run 10
+
+- Starting branch head: `853864745a0e3b1883f931da1d10083251bcae55`; durable ledger cursor: `qrn-0417`.
+- Source inspection confirms 500 core + 100 NGN = 600 guarded unique runtime IDs; 244 distinct IDs in the third-tranche source file; 364 authored rewrites remain replacements.
+- Statically triaged `qrn-0417`–`qrn-0436`: 20 revise, all require qualified educator review, 0 clinically cleared. The items reuse one topic-substituted reassessment stem and four generic option/rationale families; all are single-response. Topic-defining context is absent or contradicted, and unrelated acute abnormalities compete with the named topics. The effectiveness option family lacks a stated preceding intervention/target.
+- Cumulative tranche: **180/244 audited; 64 remain; next ID `qrn-0437`**. All 180 require substantive revision/educator review; none clinically cleared.
+- No item content, key, ID, learner-history reference, learner-pool membership or review metadata changed. No clinical verification or educator approval was recorded.
+- Webmaster 3,600 tracker remains absent; the remaining QuestionGenerationTracker is for the separate NGN 300-draft archive.
+- CI at start: Vercel success on inspected head; no Actions workflow associated with it; latest full Actions checks green on older commit `68930635d07f7fb39a9a12e6208a195cf9e74b94`. Documentation-only change; no code/schema suite rerun.
