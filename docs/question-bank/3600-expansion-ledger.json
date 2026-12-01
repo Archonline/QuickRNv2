@@ -1,6 +1,6 @@
 {
   "project": "quickrn-3600",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "branch": "feat/3600-question-bank-expansion",
   "sourceOfTruth": "assembled runtime IDs in src/ngnQuestionBank.ts plus source inventory and this ledger",
   "targets": {
@@ -18,9 +18,9 @@
     "netNewBoosterRequired": 600,
     "replacementRecordsIntegrated": 364,
     "replacementRecordsCountAsNetNew": 0,
-    "lastVerifiedAt": "2026-11-30",
-    "lastVerifiedBranchHead": "853864745a0e3b1883f931da1d10083251bcae55",
-    "verificationMethod": "At the start of run 10, re-read src/questionBank.ts (blob 50346cdc9988e549d2f232c6954ff219d9b1b3c3) and src/ngnQuestionBank.ts (blob 5ae8c73fcfc62087144284e0be90cc61c39d528f) at branch head 853864745a0e3b1883f931da1d10083251bcae55. The core assembly creates 500 entries and asserts 500 unique question IDs; the NGN extension contains 100 entries and the combined questionBank600 asserts 600 unique IDs. The third-tranche source file contains 244 distinct qrn IDs, and qrn-0417–qrn-0436 are 20 distinct replacement IDs. The 364 authored rewrite records remain stable-ID replacements and add no net-new inventory. This is source/guard inspection, not execution of the application build or runtime tests."
+    "lastVerifiedAt": "2026-12-01",
+    "lastVerifiedBranchHead": "abedd8a689ffc7f27d1d2a404d7190312b762b7b",
+    "verificationMethod": "At start of run 11, re-read src/questionBank.ts (blob 50346cdc9988e549d2f232c6954ff219d9b1b3c3) and src/ngnQuestionBank.ts (blob 5ae8c73fcfc62087144284e0be90cc61c39d528f) at branch head abedd8a689ffc7f27d1d2a404d7190312b762b7b. The core assembly creates 500 entries and asserts 500 unique question IDs; the NGN extension contains 100 entries and the combined questionBank600 asserts 600 unique IDs. The third-tranche source file (blob afbfe3a36b33fbedc4ef549f2fffa24629e6debc) contains 244 distinct qrn IDs; qrn-0437–qrn-0456 are 20 distinct replacement IDs. The 364 authored rewrite records remain stable-ID replacements and add no net-new inventory. This is source/guard inspection, not execution of the application build or runtime tests."
   },
   "clinicalReview": {
     "confirmedClinicallyVerified": 0,
@@ -35,44 +35,44 @@
     "targetedRewriteTrancheSize": 244,
     "inspectedThisRun": 20,
     "inspectedIds": [
-      "qrn-0417",
-      "qrn-0418",
-      "qrn-0419",
-      "qrn-0420",
-      "qrn-0421",
-      "qrn-0422",
-      "qrn-0423",
-      "qrn-0424",
-      "qrn-0425",
-      "qrn-0426",
-      "qrn-0427",
-      "qrn-0428",
-      "qrn-0429",
-      "qrn-0430",
-      "qrn-0431",
-      "qrn-0432",
-      "qrn-0433",
-      "qrn-0434",
-      "qrn-0435",
-      "qrn-0436"
+      "qrn-0437",
+      "qrn-0438",
+      "qrn-0439",
+      "qrn-0440",
+      "qrn-0441",
+      "qrn-0442",
+      "qrn-0443",
+      "qrn-0444",
+      "qrn-0445",
+      "qrn-0446",
+      "qrn-0447",
+      "qrn-0448",
+      "qrn-0449",
+      "qrn-0450",
+      "qrn-0451",
+      "qrn-0452",
+      "qrn-0453",
+      "qrn-0454",
+      "qrn-0455",
+      "qrn-0456"
     ],
-    "needsSubstantiveRemediation": 180,
+    "needsSubstantiveRemediation": 200,
     "passedForClinicalReleaseThisRun": 0,
-    "nextAuditId": "qrn-0437",
-    "remainingInTargetedTranche": 64,
-    "notes": "Static triage only. 180/244 items in the third rewrite tranche are classified for substantive revision and qualified educator review; no clinical approval or content changes were recorded.",
+    "nextAuditId": "qrn-0457",
+    "remainingInTargetedTranche": 44,
+    "notes": "Static triage only. 200/244 items in the third rewrite tranche are classified for substantive revision and qualified educator review; no clinical approval or content changes were recorded.",
     "needsSubstantiveRemediationThisRun": 20,
-    "auditedInTargetedTranche": 180,
+    "auditedInTargetedTranche": 200,
     "dispositionCountsToDate": {
       "retain": 0,
-      "revise": 180,
+      "revise": 200,
       "replace": 0,
       "retire": 0,
-      "educatorReviewRequired": 180
+      "educatorReviewRequired": 200
     },
     "lastAuditBatch": {
-      "date": "2026-11-30",
-      "range": "qrn-0417–qrn-0436",
+      "date": "2026-12-01",
+      "range": "qrn-0437–qrn-0456",
       "inspected": 20,
       "dispositionCounts": {
         "retain": 0,
@@ -82,235 +82,235 @@
         "educatorReviewRequired": 20
       },
       "commonFindings": [
-        "All 20 use the same topic-substituted stem pattern: 'For this [topic] presentation, which nursing decision best addresses the client's current risk?' The prompt does not ask a topic-specific action, assessment, teaching point, isolation choice or exposure-management decision.",
-        "Four generic option/rationale families recur five times each: immediate-threat escalation (0417/0421/0425/0429/0433), new progressive organ-compromise cue (0418/0422/0426/0430/0434), focused reassessment/communication (0419/0423/0427/0431/0435), and treatment-effectiveness trend (0420/0424/0428/0432/0436). The corresponding rationales are reused with only the topic label changed.",
-        "All 20 are single-response items with four options and four option rationales. The numeric answer index agrees with the option rationale marked Correct, but the generic options do not establish a topic-specific defensible key or meaningful distractors. For the effectiveness family, no prior intervention or measurable target is stated.",
-        "CJMM labels rotate evenly across recognize-cues, analyze-cues, prioritize-hypotheses and take-action, but the identical broad reassessment task does not assess those four distinct judgment functions. Blueprint metadata contains broad category/topic/difficulty/CJMM only; a specific objective and Client Needs subcategory are absent.",
-        "Each source record is status development, format single, itemType single-response, reviewStatus generated, and reviewMetadata not-clinically-verified/draft with empty references. Content version is 1. These are not NGN interactions, so NGN partial-credit/scoring checks do not apply. Static triage is not clinical verification."
+        "All 20 prompts use the same topic-substituted stem: 'For this [topic] presentation, which nursing decision best addresses the client's current risk?' The prompt does not elicit a topic-specific assessment, intervention, teaching, safety, exposure-management or evaluation decision.",
+        "Four generic option/rationale families recur five times each in a repeating four-item cycle: immediate-threat escalation (0437/0441/0445/0449/0453), progressive organ-compromise cue (0438/0442/0446/0450/0454), focused reassessment/communication (0439/0443/0447/0451/0455), and treatment-effectiveness trend (0440/0444/0448/0452/0456). The rationales reuse the same generic language with only the topic label changed.",
+        "All 20 are single-response items with four options and four option rationales. The numeric answer index matches the option rationale marked Correct, but the generic response set does not establish one topic-specific defensible answer or meaningful topic-specific distractors. Effectiveness-family items have no prior intervention or measurable target.",
+        "CJMM labels rotate evenly across recognize-cues, analyze-cues, prioritize-hypotheses and take-action, but the identical broad reassessment task does not assess four distinct judgment functions. Metadata contains broad category/topic/difficulty/CJMM only; a specific objective and Client Needs subcategory are absent.",
+        "All 20 source records use status development, format single, itemType single-response, reviewStatus generated, contentVersion 1, and reviewMetadata status not-clinically-verified/publicationStatus draft with empty references. These are not NGN interactions; NGN partial-credit/scoring checks do not apply."
       ],
       "items": [
         {
-          "id": "qrn-0417",
-          "topic": "Measles exposure",
+          "id": "qrn-0437",
+          "topic": "Acute appendicitis",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "A 3-day-old newborn has no documented exposure source/timing, maternal immunity, rash, fever, cough, coryza or conjunctivitis. New confusion is not well characterized in this neonate; potassium 6.2 mEq/L with peaked T waves is an unrelated urgent hyperkalemia cue.",
-            "The item also shares the repeated generic stem, option/rationale families, single-response-only format and CJMM/task mismatch documented in the batch-level findings."
+            "The 7-year-old has fever 39.2°C, tachycardia and hypotension, but no migratory/right-lower-quadrant pain, focal tenderness, guarding/rebound, nausea/vomiting, CBC or imaging is provided to support appendicitis.",
+            "Potassium 6.2 mEq/L with peaked T waves is a competing urgent hyperkalemia cue; the generic stem does not ask an appendicitis-specific decision."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-0418",
-          "topic": "Respiratory diphtheria",
+          "id": "qrn-0438",
+          "topic": "Cholecystitis",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "No sore throat, adherent pharyngeal membrane, cervical swelling, stridor, airway findings, exposure history or microbiologic evidence is supplied. Hypertension/tachycardia and INR 5.6 with gross hematuria are competing, unexplained cardiovascular and bleeding abnormalities.",
-            "The item also shares the repeated generic stem, option/rationale families, single-response-only format and CJMM/task mismatch documented in the batch-level findings."
+            "Severe pain is nonspecific; no right-upper-quadrant localization, Murphy sign, fever, nausea/vomiting, liver tests or ultrasound findings support cholecystitis.",
+            "INR 5.6 with gross hematuria is a competing bleeding problem; no anticoagulant history or biliary context is given."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-0419",
-          "topic": "Pertussis in infant",
+          "id": "qrn-0439",
+          "topic": "Enteral feeding aspiration risk",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "The described patient is a 34-year-old postoperative adult, not an infant. There is no paroxysmal cough, inspiratory whoop, post-tussive emesis, apnea, exposure or infant-specific assessment. Fever/tachycardia/hypotension with sodium 118 mEq/L and a new seizure is a competing acute neurologic/electrolyte emergency.",
-            "The item also shares the repeated generic stem, option/rationale families, single-response-only format and CJMM/task mismatch documented in the batch-level findings."
+            "No feeding tube, dysphagia, impaired airway protection, feeding event, positioning issue, cough/choking or aspiration finding is documented.",
+            "Bradycardia/hypotension/dizziness plus sodium 118 mEq/L and a new seizure are competing urgent neurologic/electrolyte findings."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-0420",
-          "topic": "RSV bronchiolitis",
+          "id": "qrn-0440",
+          "topic": "Cirrhosis ascites",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "A newborn is a plausible age group, but no upper-respiratory prodrome, cough, wheeze, retractions, feeding difficulty, apnea or oxygenation trend is documented. Hypercapnia (PaCO2 62 mm Hg) and somnolence may indicate ventilatory deterioration but do not establish RSV; pain 9/10 is not a coherent newborn cue. The keyed effectiveness option has no preceding intervention or target.",
-            "The item also shares the repeated generic stem, option/rationale families, single-response-only format and CJMM/task mismatch documented in the batch-level findings."
+            "The patient is a 7-year-old without chronic liver disease, portal-hypertension history, abdominal distention/ascites, edema, hypoalbuminemia or hepatic laboratory context.",
+            "Oliguria plus pH 7.24, PaCO2 62 mm Hg and somnolence suggests competing renal/ventilatory deterioration rather than an established ascites problem."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-0421",
-          "topic": "Disseminated herpes zoster",
+          "id": "qrn-0441",
+          "topic": "Peritonitis",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "No vesicular eruption, lesion distribution, dissemination, exposure or immunocompromising context is given. Glucose 42 mg/dL with diaphoresis and inability to swallow safely is a competing immediate hypoglycemia problem; bradycardia/hypotension/dizziness are not linked to zoster.",
-            "The item also shares the repeated generic stem, option/rationale families, single-response-only format and CJMM/task mismatch documented in the batch-level findings."
+            "Fever, tachycardia and hypotension are nonspecific; no abdominal pain, guarding/rigidity, rebound, peritoneal-dialysis catheter, recent surgery, infection source or diagnostic findings support peritonitis.",
+            "Glucose 42 mg/dL with diaphoresis and inability to swallow safely is an immediate competing hypoglycemia problem."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-0422",
-          "topic": "Meningococcal meningitis",
+          "id": "qrn-0442",
+          "topic": "Acute diverticulitis",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "Confusion is present, but no fever, severe headache, neck stiffness, photophobia, petechial/purpuric rash, exposure, CSF findings or cultures support meningococcal meningitis. Glucose 42 mg/dL with diaphoresis and unsafe swallowing could independently explain altered mentation and requires a different immediate response.",
-            "The item also shares the repeated generic stem, option/rationale families, single-response-only format and CJMM/task mismatch documented in the batch-level findings."
+            "No left-lower-quadrant pain/tenderness, bowel change, fever, diverticular history, inflammatory data or imaging is supplied to establish diverticulitis.",
+            "RR 32/min and SpO2 88% plus glucose 42 mg/dL with unsafe swallowing create competing respiratory and hypoglycemic emergencies."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-0423",
-          "topic": "Norovirus outbreak",
+          "id": "qrn-0443",
+          "topic": "Postoperative ileus",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "No vomiting, diarrhea, abdominal cramps, exposure cluster, dehydration assessment or stool/outbreak context is supplied. Platelets 48,000/mm³ with mucosal bleeding is a competing hematologic/bleeding issue; the hypertension/tachycardia does not establish norovirus.",
-            "The item also shares the repeated generic stem, option/rationale families, single-response-only format and CJMM/task mismatch documented in the batch-level findings."
+            "The 56-year-old is described as stable at handoff, but no operation/procedure, postoperative timeline, abdominal distention, bowel-sound change, nausea/vomiting or absent flatus/stool is supplied.",
+            "New confusion with platelets 48,000/mm³ and mucosal bleeding is an unrelated neurologic/hematologic deterioration cue."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-0424",
-          "topic": "Sepsis bundle",
+          "id": "qrn-0444",
+          "topic": "Acute liver failure",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "Fever, tachycardia and hypotension could signal acute instability, but no suspected infection/source, cultures, lactate, organ-dysfunction trend or bundle timeline is provided. Hemoglobin falling from 11.2 to 8.1 g/dL over four hours raises a competing blood-loss/hemolysis concern. The keyed effectiveness option describes response to an intervention that is never stated.",
-            "The item also shares the repeated generic stem, option/rationale families, single-response-only format and CJMM/task mismatch documented in the batch-level findings."
+            "Postoperative day 1 and dizziness/bradycardia do not establish acute liver failure; no jaundice, encephalopathy pattern, INR, bilirubin, transaminases, ammonia, toxin/acetaminophen exposure or hepatic history is provided.",
+            "Hemoglobin falling from 11.2 to 8.1 g/dL over four hours raises a competing acute blood-loss/hemolysis concern."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-0425",
-          "topic": "Catheter-associated UTI",
+          "id": "qrn-0445",
+          "topic": "Colostomy ischemia",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "No urinary catheter, catheter duration, urinary symptoms, fever, urine appearance, urinalysis or culture is documented. Lactate 4.1 mmol/L and creatinine rising from 0.9 to 1.6 mg/dL indicate concerning deterioration but do not identify a catheter-associated urinary source; pain 9/10 is nonspecific.",
-            "The item also shares the repeated generic stem, option/rationale families, single-response-only format and CJMM/task mismatch documented in the batch-level findings."
+            "A 3-day-old newborn is described without congenital/surgical history, colostomy creation or a stoma to assess; no stoma color, temperature, perfusion, bleeding or output is documented.",
+            "Oliguria, lactate 4.1 mmol/L and rising creatinine are nonspecific organ-dysfunction findings and do not establish stoma ischemia."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-0426",
-          "topic": "Surgical-site infection",
+          "id": "qrn-0446",
+          "topic": "Dumping syndrome",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "A 7-year-old is described without an operation, incision, wound, postoperative timeline or local infection findings. Bradycardia, hypotension, dizziness and potassium 6.2 mEq/L with peaked T waves are competing acute cardiovascular/electrolyte abnormalities.",
-            "The item also shares the repeated generic stem, option/rationale families, single-response-only format and CJMM/task mismatch documented in the batch-level findings."
+            "No gastric/bariatric surgery, meal timing, postprandial vasomotor or gastrointestinal symptoms, diarrhea, palpitations or glucose trend is provided.",
+            "Hypotension/tachycardia with potassium 6.2 mEq/L and peaked T waves is a competing urgent cardiovascular/electrolyte problem."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-0427",
-          "topic": "Varicella isolation",
+          "id": "qrn-0447",
+          "topic": "Alcohol withdrawal seizure risk",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "No vesicular rash, lesion stage/distribution, exposure, immune status or suspected/confirmed varicella diagnosis is supplied. Oliguria (18 mL/hr for three hours) with potassium 6.2 mEq/L and peaked T waves suggests a competing renal/cardiac emergency; no isolation-specific decision is asked.",
-            "The item also shares the repeated generic stem, option/rationale families, single-response-only format and CJMM/task mismatch documented in the batch-level findings."
+            "No alcohol-use history, last-drink/cessation timeline, prior withdrawal, tremor, diaphoresis, agitation, hallucinations or withdrawal score is documented.",
+            "RR 32/min and SpO2 88% plus potassium 6.2 mEq/L with peaked T waves are competing respiratory and cardiac-electrolyte emergencies."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-0428",
-          "topic": "Scabies outbreak",
+          "id": "qrn-0448",
+          "topic": "Delirium tremens",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "No pruritus (especially nocturnal), burrows, characteristic lesion distribution, close-contact cluster or institutional outbreak information is provided. BP 86/54 mm Hg, HR 128/min, RR 28/min and INR 5.6 with gross hematuria are unrelated acute instability/bleeding findings.",
-            "The item also shares the repeated generic stem, option/rationale families, single-response-only format and CJMM/task mismatch documented in the batch-level findings."
+            "A 3-day-old newborn cannot coherently be evaluated for delirium tremens in the absence of an extraordinary and explicitly described maternal/neonatal context; no alcohol exposure/withdrawal history or autonomic/neuropsychiatric features are supplied.",
+            "INR 5.6 with gross hematuria is a competing bleeding abnormality with no stated cause."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-0429",
-          "topic": "Needlestick exposure",
+          "id": "qrn-0449",
+          "topic": "Opioid overdose",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "No sharps incident, source-patient status, device/needle type, depth, route, exposure time, worker hepatitis B immunity or post-exposure assessment is given. RR 32/min and SpO2 88% plus sodium 118 mEq/L and a new seizure are competing respiratory and neurologic emergencies, not an exposure-management scenario.",
-            "The item also shares the repeated generic stem, option/rationale families, single-response-only format and CJMM/task mismatch documented in the batch-level findings."
+            "No opioid exposure, medication/ingestion history, pinpoint pupils, depressed level of consciousness, hypoventilation or respiratory-depression pattern is provided; BP 174/102, HR 112 and RR 24 do not establish opioid toxidrome.",
+            "Sodium 118 mEq/L with a new seizure is a competing acute neurologic/electrolyte emergency."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-0430",
-          "topic": "Contact precautions for draining wound",
+          "id": "qrn-0450",
+          "topic": "Serotonin syndrome",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "No wound, drainage, organism, culture, dressing saturation or transmission-risk details are present; postoperative day 1 lacks a named procedure. Confusion with pH 7.24, PaCO2 62 mm Hg and increasing somnolence suggests competing ventilatory deterioration rather than a contact-precaution decision.",
-            "The item also shares the repeated generic stem, option/rationale families, single-response-only format and CJMM/task mismatch documented in the batch-level findings."
+            "No serotonergic medication, recent initiation/dose increase/interaction, clonus, hyperreflexia, tremor, diaphoresis or gastrointestinal hyperactivity is documented.",
+            "pH 7.24, PaCO2 62 mm Hg and increasing somnolence indicate competing ventilatory deterioration; fever/tachycardia/hypotension alone are nonspecific."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-0431",
-          "topic": "Acute upper GI bleed",
+          "id": "qrn-0451",
+          "topic": "Lithium toxicity",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "The 3-day-old newborn context is not supported by perinatal history or neonatal bleeding assessment. There is no hematemesis, coffee-ground aspirate, melena, bloody stool, hemoglobin trend or coagulation context. Glucose 42 mg/dL with diaphoresis and unsafe swallowing is a competing acute hypoglycemia issue; the elevated BP does not establish hemorrhagic compromise.",
-            "The item also shares the repeated generic stem, option/rationale families, single-response-only format and CJMM/task mismatch documented in the batch-level findings."
+            "A 7-year-old is described without a lithium prescription, dose/timing, serum lithium level, renal impairment, tremor, ataxia, gastrointestinal symptoms or neurologic toxicity pattern.",
+            "Glucose 42 mg/dL with diaphoresis and inability to swallow safely is a competing immediate hypoglycemia issue."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-0432",
-          "topic": "Acute pancreatitis",
+          "id": "qrn-0452",
+          "topic": "Acute mania",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "No characteristic epigastric pain/radiation, nausea/vomiting, lipase/amylase, imaging, gallstone/alcohol/medication context or abdominal findings are supplied. Fever, tachycardia and hypotension are nonspecific; glucose 42 mg/dL with unsafe swallowing is a competing immediate problem. The keyed effectiveness option lacks a preceding intervention or target.",
-            "The item also shares the repeated generic stem, option/rationale families, single-response-only format and CJMM/task mismatch documented in the batch-level findings."
+            "No elevated/irritable mood, decreased need for sleep, pressured speech, grandiosity, increased goal-directed activity, psychosis, functional change or psychiatric/medication history is provided.",
+            "Bradycardia/hypotension/dizziness with glucose 42 mg/dL and unsafe swallowing is a competing medical emergency, not evidence of mania."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-0433",
-          "topic": "Hepatic encephalopathy",
+          "id": "qrn-0453",
+          "topic": "Suicide risk assessment",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "No cirrhosis/chronic liver disease, portal-hypertension history, precipitant, mental-status pattern, asterixis or other hepatic context is supplied. The 34-year-old postoperative patient instead has hypotension/tachycardia/tachypnea and platelets 48,000/mm³ with mucosal bleeding, raising competing shock/bleeding concerns.",
-            "The item also shares the repeated generic stem, option/rationale families, single-response-only format and CJMM/task mismatch documented in the batch-level findings."
+            "No suicidal thoughts, plan, intent, access to means, prior attempts, protective factors, recent stressors or immediate safety context is supplied; the stem does not ask a suicide-specific assessment task.",
+            "Urine output 18 mL/hr for three hours and platelets 48,000/mm³ with mucosal bleeding are competing renal/hematologic findings."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-0434",
-          "topic": "Small-bowel obstruction",
+          "id": "qrn-0454",
+          "topic": "Panic attack",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "A newborn could have congenital obstruction, but no bilious emesis, abdominal distention, feeding intolerance, failure to pass meconium, bowel findings, surgical history or imaging is supplied. RR 32/min with SpO2 88% and a rapid hemoglobin fall are competing respiratory and bleeding concerns.",
-            "The item also shares the repeated generic stem, option/rationale families, single-response-only format and CJMM/task mismatch documented in the batch-level findings."
+            "A 7-year-old has no described sudden intense fear, panic symptoms, trigger, palpitations, dyspnea, paresthesias or prior episodes; the generic reassessment prompt is not a panic-specific task.",
+            "Hypotension/tachycardia with hemoglobin falling from 11.2 to 8.1 g/dL over four hours suggests competing blood-loss/instability concerns."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-0435",
-          "topic": "Ulcerative colitis toxic megacolon",
+          "id": "qrn-0455",
+          "topic": "Neuroleptic malignant syndrome",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "No ulcerative-colitis history, severe colitis/diarrhea, abdominal distention or tenderness, fever, bowel findings or imaging showing colonic dilation is provided. Confusion, lactate 4.1 mmol/L and rising creatinine are nonspecific organ-dysfunction cues and do not establish toxic megacolon.",
-            "The item also shares the repeated generic stem, option/rationale families, single-response-only format and CJMM/task mismatch documented in the batch-level findings."
+            "No dopamine-antagonist exposure or dose change, lead-pipe rigidity, altered mental status pattern, autonomic history, creatine kinase or myoglobinuria is documented.",
+            "Fever, tachycardia, hypotension, lactate 4.1 mmol/L and rising creatinine could indicate several forms of acute deterioration; the record does not distinguish NMS from competing causes such as infection."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-0436",
-          "topic": "Esophageal varices hemorrhage",
+          "id": "qrn-0456",
+          "topic": "Benzodiazepine oversedation",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "No cirrhosis, portal hypertension, known varices, hematemesis, melena, falling hemoglobin, volume depletion or endoscopic context is supplied. Potassium 6.2 mEq/L with peaked T waves is a competing urgent cardiac-electrolyte problem; the hypertension/tachycardia does not establish variceal hemorrhage.",
-            "The item also shares the repeated generic stem, option/rationale families, single-response-only format and CJMM/task mismatch documented in the batch-level findings."
+            "No benzodiazepine administration/ingestion, dose/time, sedation score, reduced level of consciousness, hypoventilation or airway-protection finding is supplied; severe pain is not evidence of oversedation.",
+            "Potassium 6.2 mEq/L with peaked T waves is a competing urgent hyperkalemia cue."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         }
       ],
-      "notes": "Source-level static triage only; no clinical verification. The 20 IDs are unique within the inspected range; all retain their existing learner-pool membership and stable IDs pending qualified educator review."
+      "notes": "Source-level static triage only; no clinical verification. The 20 IDs are unique within the inspected range and within the 244-record tranche; all retain their existing learner-pool membership and stable IDs pending qualified educator review."
     }
   },
   "tracker": {
@@ -319,7 +319,7 @@
     "removalCommit": "7c453b58b5dc9b0115afa71d3b29f793b2df541a",
     "remainingWebmasterTracker": "src/QuestionGenerationTracker.tsx",
     "remainingTrackerScope": "separate NGN 300-draft archive only; not the 3,600 tracker",
-    "lastInspectedAt": "2026-11-30",
+    "lastInspectedAt": "2026-12-01",
     "uiTrackerExists": false,
     "ngnManifest": "src/question-batches/ngn/manifest.json",
     "ngnManifestScope": "separate NGN 300-draft archive only; excluded from 3,600 runtime counts"
@@ -335,30 +335,29 @@
     "followUpDraftState": "open-draft"
   },
   "ci": {
-    "commit": "853864745a0e3b1883f931da1d10083251bcae55",
+    "commit": "abedd8a689ffc7f27d1d2a404d7190312b762b7b",
     "status": "partial-success",
     "checks": [
-      "Vercel status on inspected branch head (success)",
-      "QuickRN checks: latest completed success on older commit 68930635d07f7fb39a9a12e6208a195cf9e74b94",
-      "Production Build and Browser Regression: latest completed success on older commit 68930635d07f7fb39a9a12e6208a195cf9e74b94",
-      "Secret scan: latest completed success on older commit 68930635d07f7fb39a9a12e6208a195cf9e74b94"
+      "Current-head Vercel status: success (Vercel Preview Comments completed)",
+      "No GitHub Actions workflow run associated with the inspected feature-branch head",
+      "Latest full QuickRN checks, Production Build and Browser Regression, and Secret scan succeeded on main commit 68930635d07f7fb39a9a12e6208a195cf9e74b94 (2026-11-25)"
     ],
     "runs": [
       "https://github.com/Archonline/QuickRNv2/actions/runs/45645705177",
       "https://github.com/Archonline/QuickRNv2/actions/runs/45645705235",
       "https://github.com/Archonline/QuickRNv2/actions/runs/45645704376"
     ],
-    "note": "At run start, the Vercel status on the inspected branch head was success. No GitHub Actions workflow run was associated with this head; the latest full authoring audit, question-batch validation, tests, Chromium regression, production build and secret scan succeeded on older commit 68930635d07f7fb39a9a12e6208a195cf9e74b94. This run changes documentation only; no code/schema tests were rerun. CI is not clinical validation."
+    "note": "At run start, current-head Vercel status was success and no Actions workflow run was associated with the feature-branch head. Latest full Actions workflows remain green on older main commit 68930635d07f7fb39a9a12e6208a195cf9e74b94. This run changes documentation only; no code/schema tests were rerun. CI is not clinical validation."
   },
   "lastRun": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "newQuestionsAuthored": 0,
     "newQuestionsIntegrated": 0,
     "runtimeInventoryDelta": 0,
     "existingItemsTriaged": 20,
-    "triageRange": "qrn-0417–qrn-0436",
-    "startingBranchHead": "853864745a0e3b1883f931da1d10083251bcae55",
-    "notes": "Documentation-only Phase 1 triage; all 20 classified revise/educator-review-required. No content, IDs, answer keys, learner history or pool membership changed."
+    "triageRange": "qrn-0437–qrn-0456",
+    "startingBranchHead": "abedd8a689ffc7f27d1d2a404d7190312b762b7b",
+    "notes": "Documentation-only Phase 1 triage; all 20 classified revise/educator-review-required. No content, IDs, answer keys, learner history, pool membership or clinical review metadata changed."
   },
   "nextNetNewCoreIdCandidate": {
     "id": "qrn-0501",

@@ -95,3 +95,15 @@ This is a source-level audit of the current main branch and its documented recon
 - No item content, key, ID, learner-history reference, learner-pool membership or review metadata changed. No clinical verification or educator approval was recorded.
 - Webmaster 3,600 tracker remains absent; the remaining QuestionGenerationTracker is for the separate NGN 300-draft archive.
 - CI at start: Vercel success on inspected head; no Actions workflow associated with it; latest full Actions checks green on older commit `68930635d07f7fb39a9a12e6208a195cf9e74b94`. Documentation-only change; no code/schema suite rerun.
+
+
+## 2026-12-01 — third-tranche audit run 11
+
+- Source: `src/authoredCoreRewriteBatch3.ts`; IDs `qrn-0437`–`qrn-0456`.
+- Static disposition: 20 revise; all 20 require qualified educator review; 0 passed for clinical release.
+- Recurrent defects: absent topic-defining symptoms, history, procedure/exposure/medication context and diagnostic evidence; age/context mismatches; unrelated urgent electrolyte, glucose, respiratory, bleeding and organ-dysfunction findings; repeated generic stem, four reused option/rationale families, single-response-only format and CJMM/task mismatch. Item-level details are recorded in `3600-expansion-ledger.json` and `runs/2026-12-01-run-11.md`.
+- Cumulative third-tranche progress: **200/244 triaged; 44 remain; next ID `qrn-0457`**. All 200 require revision/educator review; 0 clinically cleared.
+- Runtime remains 600 unique IDs (500 core + 100 NGN); the 364 rewrite entries are replacements. Booster remains 0; namespace unassigned; no net-new questions authored/integrated.
+- No question content, answer key, learner-history ID, learner-pool membership or clinical review record changed. This is static triage, not clinical verification.
+- The 3,600-specific Webmaster tracker remains absent; the visible NGN Generation Tracker is a separate 300-draft archive.
+- CI at start: current-head Vercel success; no Actions run associated with this feature head; latest full Actions workflows green on older main commit `68930635d07f7fb39a9a12e6208a195cf9e74b94`. Docs-only change; no code/schema tests rerun.

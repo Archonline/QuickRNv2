@@ -1,7 +1,7 @@
 # QuickRNv2 Repository Question Inventory
 
-**Inventory date:** 2026-11-26 (run 4 audit update)  
-**Branch inspected:** `feat/3600-question-bank-expansion` at `97b16f9165932db1feceea5b05e5632ca1cf5c1b`  
+**Inventory date:** 2026-12-01 (run 11 audit update)
+**Branch inspected:** `feat/3600-question-bank-expansion` at `abedd8a689ffc7f27d1d2a404d7190312b762b7b` at `97b16f9165932db1feceea5b05e5632ca1cf5c1b`  
 **Scope:** source files assembled into the runtime question bank, source-level replacement batches, the separate development examples, and the standalone NGN 300-project archive.
 
 ## Executive count
@@ -191,3 +191,15 @@ The highest-value next task is an item-level release audit of the 364 rewritten 
 - No question content, answer key, ID, learner history, pool membership or review metadata changed. No new questions authored/integrated.
 - The 3,600-specific Webmaster tracker remains absent; the visible `QuestionGenerationTracker` is the separate NGN 300-draft archive only.
 - CI at start: Vercel success on inspected head; no Actions run associated with it. Latest full Actions checks remain green on older commit `68930635d07f7fb39a9a12e6208a195cf9e74b94`. Documentation-only update; no code/schema tests rerun.
+
+
+## 2026-12-01 — third-tranche audit run 11
+
+- Starting feature-branch head: `abedd8a689ffc7f27d1d2a404d7190312b762b7b`; durable ledger cursor: `qrn-0437`.
+- Re-read runtime source assembly: 500 core entries with a 500-unique-ID guard; 100 NGN extension entries; combined `questionBank600` guard asserts 600 unique IDs. The 244-record third-tranche file has 244 distinct IDs. The 364 rewrite records remain replacements, not net-new inventory. Booster remains 0 and its namespace is unassigned.
+- Statically audited `qrn-0437`–`qrn-0456`: 20 revise; all require qualified educator review; 0 clinically cleared. Topic-specific findings include absent defining symptoms/history/diagnostics, age/procedure/medication mismatches, competing acute abnormalities, one generic reassessment task, four reused option/rationale families and single-response-only format. Detailed item-level findings are recorded in the ledger and run 11 log.
+- Third-tranche progress: **200/244 audited**; **44 remain**; next ID `qrn-0457`. All 200 audited records require revision/educator review; none clinically cleared.
+- Runtime remains 600 unique IDs (500 core + 100 NGN); core credit 600/3,000; Booster 0/600; replacement records 364; no net-new authoring/integration.
+- No question content, answer key, ID, learner history, pool membership or clinical-review metadata changed. No new items authored/integrated.
+- The 3,600-specific Webmaster tracker remains absent; `QuestionGenerationTracker` is the separate NGN 300-draft archive tracker.
+- CI at start: current-head Vercel status success; no Actions run associated with this feature head; latest full Actions checks succeeded on older main commit `68930635d07f7fb39a9a12e6208a195cf9e74b94`. Documentation-only update; no code/schema suites rerun.
