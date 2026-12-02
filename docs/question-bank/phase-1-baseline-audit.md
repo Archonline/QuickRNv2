@@ -107,3 +107,14 @@ This is a source-level audit of the current main branch and its documented recon
 - No question content, answer key, learner-history ID, learner-pool membership or clinical review record changed. This is static triage, not clinical verification.
 - The 3,600-specific Webmaster tracker remains absent; the visible NGN Generation Tracker is a separate 300-draft archive.
 - CI at start: current-head Vercel success; no Actions run associated with this feature head; latest full Actions workflows green on older main commit `68930635d07f7fb39a9a12e6208a195cf9e74b94`. Docs-only change; no code/schema tests rerun.
+
+
+## 2026-12-02 — Phase 1 third-tranche run 12
+
+- Starting feature-branch head: `6257cba896a5e91ae0be94e301bf17e3491ce453`; durable cursor: `qrn-0457`.
+- Source-level runtime verification: core assembly asserts 500 unique IDs; NGN extension and combined bank assert 100 and 600 unique IDs respectively. This is source inspection, not runtime execution. The 364 authored core rewrites remain replacements.
+- Statically triaged `qrn-0457`–`qrn-0476`: 20 revise, all require qualified educator review, 0 clinically cleared. Topic-specific defects include missing alcohol/eating-disorder/psychiatric/behavioral context, absent medication/exposure/order/monitoring evidence, multiple newborn/adult context mismatches, a newborn heart rate of 132/min labeled bradycardia, and unrelated severe electrolyte, glucose, respiratory, bleeding and organ-dysfunction cues. All 20 reuse the generic reassessment stem and four option/rationale families; CJMM labels do not reflect distinct topic-specific tasks.
+- Third rewrite tranche progress: **220/244 audited; 24 remain; next ID `qrn-0477`**. Cumulative disposition: 220 revise/educator-review-required; 0 retained, replaced, retired or clinically cleared.
+- No content, answer key, ID, learner history, learner-pool membership or clinical review record changed. No net-new authoring or integration.
+- The 3,600-specific Webmaster tracker remains absent; `src/QuestionGenerationTracker.tsx` is the separate NGN 300-draft archive tracker.
+- CI at start: current-head Vercel status and Preview Comments check succeeded; no Actions run for the inspected feature head. Latest full Actions workflows succeeded on older main commit `68930635d07f7fb39a9a12e6208a195cf9e74b94`. Documentation-only update; no code/schema suites rerun.
