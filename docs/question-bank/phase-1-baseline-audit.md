@@ -118,3 +118,12 @@ This is a source-level audit of the current main branch and its documented recon
 - No content, answer key, ID, learner history, learner-pool membership or clinical review record changed. No net-new authoring or integration.
 - The 3,600-specific Webmaster tracker remains absent; `src/QuestionGenerationTracker.tsx` is the separate NGN 300-draft archive tracker.
 - CI at start: current-head Vercel status and Preview Comments check succeeded; no Actions run for the inspected feature head. Latest full Actions workflows succeeded on older main commit `68930635d07f7fb39a9a12e6208a195cf9e74b94`. Documentation-only update; no code/schema suites rerun.
+
+
+## Run 13 — 2026-12-03
+
+- Audited `qrn-0477`–`qrn-0496`: 20 revise / educator-review-required; 0 retained, replaced, retired, or clinically cleared.
+- Cumulative third rewrite tranche: 240/244; 4 remaining; next ID `qrn-0497`.
+- Findings: repeated generic reassessment task and four option/rationale templates; patient age/setting mismatch; absent topic-defining history, exposure, medication, assessment or diagnostic evidence; unrelated acute abnormalities compete with the intended topic; no item-specific objective/Client Needs subcategory.
+- Static triage only. No content, answer keys, IDs, learner history, learner-pool membership, or clinical review records changed.
+- Runtime count remains 600 unique source-guarded IDs (500 core + 100 NGN); replacements add no inventory. Booster namespace unassigned.
