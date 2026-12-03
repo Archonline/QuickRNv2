@@ -215,3 +215,11 @@ The highest-value next task is an item-level release audit of the 364 rewritten 
 - No question content, answer key, ID, learner history, learner-pool membership or clinical-review metadata changed. No new items authored/integrated.
 - The 3,600-specific Webmaster tracker remains absent; `QuestionGenerationTracker` is the separate NGN 300-draft archive tracker.
 - CI at start: current-head Vercel status and Vercel Preview Comments check success; no Actions run associated with this feature head; latest full Actions checks green on older main commit `68930635d07f7fb39a9a12e6208a195cf9e74b94`. Documentation-only update; no code/schema suites rerun.
+
+
+## 2026-12-03 Run 13 checkpoint
+
+- Runtime source/guard inventory inspected at starting head `c6204723ce6be9a2094518d8ef281601c8f5cd7f`: 500 core + 100 NGN = 600 unique runtime IDs. Source inspection only, not a fresh build.
+- 364 rewrite records remain replacements and add zero net-new IDs. Booster IDs remain zero; namespace unassigned.
+- Third rewrite tranche: 240/244 audited; 240 require revision/educator review; 4 remain. Next cursor: `qrn-0497`.
+- No new items integrated. The separate NGN archive manifest is excluded from 3,600 counts.
