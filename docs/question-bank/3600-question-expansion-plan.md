@@ -253,3 +253,15 @@ Statically triaged `qrn-0457`–`qrn-0476`: 20 classified `revise`; all require 
 Cumulative third-tranche progress: **220/244 audited**, **220 require revision/educator review**, **0 clinically cleared**, **24 remain**. Next audit ID: `qrn-0477`. No question content, answer key, stable ID, learner-history reference, learner-pool membership or clinical-review metadata changed. No net-new core or Booster items were authored or integrated.
 
 The 3,600-specific Webmaster UI tracker remains absent. `src/QuestionGenerationTracker.tsx` reads the separate NGN 300-draft archive manifest and is not the 3,600 tracker. Runtime remains 600 unique IDs (500 core + 100 NGN); the 364 rewrites remain replacements. CI at start: current-head Vercel status and Vercel Preview Comments check succeeded; no Actions run was associated with this feature head; latest full Actions checks succeeded on older main commit `68930635d07f7fb39a9a12e6208a195cf9e74b94`. This documentation-only checkpoint did not rerun code/schema tests. Keep PR #18 open and draft; do not merge or deploy unreviewed clinical content.
+
+
+## Run 13 checkpoint — 2026-12-03
+
+- Starting head: `c6204723ce6be9a2094518d8ef281601c8f5cd7f`; inspected runtime assembly, ledger, tracker, PR and CI before triage.
+- Audited 20 existing replacement records, `qrn-0477`–`qrn-0496`; all 20 require substantive revision and qualified educator review. No clinical clearance.
+- Cumulative third-tranche audit: 240/244 (98.4%); 4 remain; next cursor `qrn-0497`.
+- Common issues: generic repeated stem/options/rationales, no distinct topic-specific decision or learning objective, patient-age/context mismatches, absent medication/exposure/diagnostic evidence, and competing acute abnormalities.
+- Runtime remains 600 unique IDs (500 core + 100 NGN). The 364 rewrites remain replacements; Booster namespace remains unassigned.
+- No clinical content, IDs, keys, learner history, pool membership or review approvals changed. No net-new authoring; Phase 1 gate remains active.
+- 3,600-specific Webmaster tracker remains absent; NGN archive tracker is separate. PR #18 remains open/draft; PR #9 remains merged/closed.
+- CI at starting head: Vercel success; no Actions run on feature head. Full Actions suite last passed on older main commit `68930635`. Documentation-only update; no code/schema tests rerun.
