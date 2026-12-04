@@ -265,3 +265,12 @@ The 3,600-specific Webmaster UI tracker remains absent. `src/QuestionGenerationT
 - No clinical content, IDs, keys, learner history, pool membership or review approvals changed. No net-new authoring; Phase 1 gate remains active.
 - 3,600-specific Webmaster tracker remains absent; NGN archive tracker is separate. PR #18 remains open/draft; PR #9 remains merged/closed.
 - CI at starting head: Vercel success; no Actions run on feature head. Full Actions suite last passed on older main commit `68930635`. Documentation-only update; no code/schema tests rerun.
+
+
+## 2026-12-04 — Run 14 checkpoint
+
+The final four records in the third rewrite tranche (`qrn-0497`–`qrn-0500`) were statically triaged. All four require revision and qualified educator review; none is clinically cleared. Findings: missing thyroidectomy/postoperative airway evidence; no concrete UAP delegation task or competency context; no LPN assignment, jurisdiction or acuity comparison; and no sedative exposure/fall history. Unrelated urgent abnormalities compete with the stated decisions. Generic stems/options/rationales do not test the named topics. No clinical content, keys, IDs, learner history, pool membership or review metadata changed.
+
+**Third rewrite tranche: 244/244 statically audited.** Dispositions: 244 revise/educator-review-required; 0 retain, replace, retire or clinically cleared. This completes only the tranche's static audit. Phase 1 remains active for remaining core, curated traditional, NGN extension interaction/scoring and all 36 case-study screens. Determine exact IDs from canonical assembled inventory before advancing the next item cursor.
+
+Runtime source guards remain 600 unique IDs (500 core + 100 NGN); 364 rewrites remain replacements. Core credit 600/3,000; Booster 0/600 and namespace unassigned. The 3,600-specific Webmaster tracker remains absent; the visible generation tracker is NGN-only. PR #18 remains open/draft. Starting-head Vercel status succeeded; no pull_request workflow run was associated with that head; full Actions evidence is older main commit `68930635d07f7fb39a9a12e6208a195cf9e74b94`. Documentation-only checkpoint; no code/schema tests rerun. Do not merge/deploy unreviewed clinical content.
