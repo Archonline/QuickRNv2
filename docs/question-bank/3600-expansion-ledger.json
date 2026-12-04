@@ -1,6 +1,6 @@
 {
   "project": "quickrn-3600",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "branch": "feat/3600-question-bank-expansion",
   "sourceOfTruth": "assembled runtime IDs in src/ngnQuestionBank.ts plus source inventory and this ledger",
   "targets": {
@@ -18,9 +18,9 @@
     "netNewBoosterRequired": 600,
     "replacementRecordsIntegrated": 364,
     "replacementRecordsCountAsNetNew": 0,
-    "lastVerifiedAt": "2026-12-03",
-    "lastVerifiedBranchHead": "c6204723ce6be9a2094518d8ef281601c8f5cd7f",
-    "verificationMethod": "At start of run 13, inspected src/questionBank.ts and src/ngnQuestionBank.ts at branch head c6204723ce6be9a2094518d8ef281601c8f5cd7f. Core source still assembles questionBank500 with the 500-ID uniqueness assertion; NGN extension still assembles questionBank600 with the 600-ID uniqueness assertion. The 244-record authoredCoreRewriteBatch3.ts has distinct stable IDs; this run inspected qrn-0477–qrn-0496. Replacement records do not increase inventory. Source/guard inspection only; no fresh runtime build/test execution."
+    "lastVerifiedAt": "2026-12-04",
+    "lastVerifiedBranchHead": "a62bac8b39d8ef4f1bce2d5f2acae7f9feddf663",
+    "verificationMethod": "Inspected src/questionBank.ts and src/ngnQuestionBank.ts at starting head a62bac8b39d8ef4f1bce2d5f2acae7f9feddf663; core 500-ID and combined 600-ID uniqueness guards remain. Inspected qrn-0497–qrn-0500 in authoredCoreRewriteBatch3.ts. Source/guard inspection only; no fresh runtime build."
   },
   "clinicalReview": {
     "confirmedClinicallyVerified": 0,
@@ -33,304 +33,94 @@
     "status": "in-progress",
     "targetedRewriteTranche": "src/authoredCoreRewriteBatch3.ts",
     "targetedRewriteTrancheSize": 244,
-    "inspectedThisRun": 20,
+    "inspectedThisRun": 4,
     "inspectedIds": [
-      "qrn-0477",
-      "qrn-0478",
-      "qrn-0479",
-      "qrn-0480",
-      "qrn-0481",
-      "qrn-0482",
-      "qrn-0483",
-      "qrn-0484",
-      "qrn-0485",
-      "qrn-0486",
-      "qrn-0487",
-      "qrn-0488",
-      "qrn-0489",
-      "qrn-0490",
-      "qrn-0491",
-      "qrn-0492",
-      "qrn-0493",
-      "qrn-0494",
-      "qrn-0495",
-      "qrn-0496"
+      "qrn-0497",
+      "qrn-0498",
+      "qrn-0499",
+      "qrn-0500"
     ],
-    "needsSubstantiveRemediation": 240,
+    "needsSubstantiveRemediation": 244,
     "passedForClinicalReleaseThisRun": 0,
-    "nextAuditId": "qrn-0497",
-    "remainingInTargetedTranche": 4,
-    "notes": "Static triage only. 240/244 items in the third rewrite tranche are classified for substantive revision and qualified educator review; no clinical approval or content changes were recorded.",
-    "needsSubstantiveRemediationThisRun": 20,
-    "auditedInTargetedTranche": 240,
+    "nextAuditId": "remaining-core-inventory",
+    "remainingInTargetedTranche": 0,
+    "notes": "Third rewrite tranche 244/244 statically triaged; all 244 require revision and qualified educator review; none clinically cleared. Phase 1 remains in progress for remaining core, curated traditional, NGN and 36 case-study screens. Determine exact next IDs from canonical assembled inventory before advancing.",
+    "needsSubstantiveRemediationThisRun": 4,
+    "auditedInTargetedTranche": 244,
     "dispositionCountsToDate": {
       "retain": 0,
-      "revise": 240,
+      "revise": 244,
       "replace": 0,
       "retire": 0,
-      "educatorReviewRequired": 240
+      "educatorReviewRequired": 244
     },
     "lastAuditBatch": {
-      "date": "2026-12-03",
-      "range": "qrn-0477–qrn-0496",
-      "inspected": 20,
+      "date": "2026-12-04",
+      "range": "qrn-0497–qrn-0500",
+      "inspected": 4,
       "dispositionCounts": {
         "retain": 0,
-        "revise": 20,
+        "revise": 4,
         "replace": 0,
         "retire": 0,
-        "educatorReviewRequired": 20
+        "educatorReviewRequired": 4
       },
       "commonFindings": [
-        "All 20 repeat the same generic topic-substituted reassessment prompt; none asks a distinct topic-specific medication, exposure, assessment, safety, teaching, or evaluation decision.",
-        "Four generic option/rationale families recur in a four-item cycle. All are single-response, four-option records; answer indices match the rationale marked Correct, but this structural agreement does not make generic options clinically discriminating.",
-        "Patient age/setting and named conditions are discordant in multiple records (including adult contexts for infant/pediatric conditions and a child assigned alendronate teaching); scenario findings do not establish the named condition.",
-        "Unrelated acute abnormalities (e.g. hyperkalemia with peaked T waves, severe hyponatremia with seizure, hypoglycemia with unsafe swallowing, respiratory acidosis/somnolence, bleeding) compete with the stated topic without an explained relationship.",
-        "CJMM labels rotate across four functions while the underlying generic reassessment task remains unchanged; item-specific learning objectives and Client Needs subcategories are absent. All 20 are ordinary single-response items, so NGN interaction/partial-credit checks do not apply. Existing generated/not-clinically-verified/draft metadata and empty references remain unchanged."
+        "Missing topic-specific context for thyroidectomy airway, UAP delegation, LPN assignment and sedative-related fall decisions.",
+        "Unrelated or competing urgent findings include oliguria/hyperkalemia, hypotension/bleeding, severe hyponatremia with seizure, and respiratory acidosis/somnolence.",
+        "Generic stem, answer options and rationales do not test the named decision; structural answer/rationale alignment is not clinical validation.",
+        "All four are single-response; NGN interaction/scoring checks do not apply. Generated/not-clinically-verified/draft metadata and empty references remain unchanged."
       ],
       "items": [
         {
-          "id": "qrn-0477",
-          "topic": "Clopidogrel bleeding",
+          "id": "qrn-0497",
+          "topic": "Post-thyroidectomy stridor priority",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "Scenario is a generic reassessment template rather than a topic-specific Clopidogrel bleeding decision; no defining history, exposure/medication, focused signs, diagnostic evidence, or relevant management context is established.",
-            "Patient context is discordant with the named topic or lacks required developmental/clinical context: A 22-year-old client receiving treatment for the first time is being evaluated for clopidogrel bleeding..",
-            "Competing physiologic abnormalities are not linked to the named topic and can dominate prioritization:  the nurse notes BP 86/54 mm Hg, HR 128/min, RR 28/min; the record also shows potassium 6.2 mEq/L with new peaked T waves. This represents a change from the earlier assessment."
+            "No recent thyroid surgery, postoperative timing, neck/voice assessment, stridor or airway findings are documented.",
+            "The 79-year-old client has oliguria and potassium 6.2 mEq/L with peaked T waves, competing with the airway topic without explanation.",
+            "Generic stem/options/rationale do not test a post-thyroidectomy airway decision; specific learning objective and Client Needs subcategory are absent."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-0478",
-          "topic": "Levothyroxine administration",
+          "id": "qrn-0498",
+          "topic": "UAP delegation limits",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "Scenario is a generic reassessment template rather than a topic-specific Levothyroxine administration decision; no defining history, exposure/medication, focused signs, diagnostic evidence, or relevant management context is established.",
-            "Patient context is discordant with the named topic or lacks required developmental/clinical context: A 68-year-old client admitted from home is being evaluated for levothyroxine administration..",
-            "Competing physiologic abnormalities are not linked to the named topic and can dominate prioritization:  the nurse notes RR 32/min, SpO2 88% on room air; the record also shows INR 5.6 with gross hematuria. This represents a change from the earlier assessment."
+            "No delegated task, UAP competency, supervision plan or client-stability context is provided.",
+            "Hypotension with tachycardia and gross hematuria/INR elevation compete with an unspecified delegation question.",
+            "Options are generic deterioration responses, not concrete delegation alternatives; no specific delegation objective or Client Needs subcategory."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-0479",
-          "topic": "Alendronate teaching",
+          "id": "qrn-0499",
+          "topic": "LPN assignment boundaries",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "Scenario is a generic reassessment template rather than a topic-specific Alendronate teaching decision; no defining history, exposure/medication, focused signs, diagnostic evidence, or relevant management context is established.",
-            "Patient context is discordant with the named topic or lacks required developmental/clinical context: A 7-year-old child accompanied by a parent is being evaluated for alendronate teaching..",
-            "Competing physiologic abnormalities are not linked to the named topic and can dominate prioritization:  the nurse notes new confusion over 40 minutes with previously intact orientation; the record also shows sodium 118 mEq/L with a new seizure. This represents a change from the earlier assessment."
+            "No jurisdiction, LPN assignment, task list, acuity comparison or scope boundary is described.",
+            "Fever, hypotension and sodium 118 mEq/L with a new seizure create urgent competing problems not linked to an assignment decision.",
+            "Generic options do not test scope/assignment boundaries; no item-specific learning objective or Client Needs subcategory."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-0480",
-          "topic": "Magnesium sulfate monitoring",
+          "id": "qrn-0500",
+          "topic": "Fall after sedative",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "Scenario is a generic reassessment template rather than a topic-specific Magnesium sulfate monitoring decision; no defining history, exposure/medication, focused signs, diagnostic evidence, or relevant management context is established.",
-            "Patient context is discordant with the named topic or lacks required developmental/clinical context: A 79-year-old client with several chronic conditions is being evaluated for magnesium sulfate monitoring..",
-            "Competing physiologic abnormalities are not linked to the named topic and can dominate prioritization:  the nurse notes BP 174/102 mm Hg, HR 112/min, RR 24/min; the record also shows pH 7.24, PaCO2 62 mm Hg and increasing somnolence. This represents a change from the earlier assessment."
-          ],
-          "learnerPoolAction": "unchanged-pending-qualified-review"
-        },
-        {
-          "id": "qrn-0481",
-          "topic": "Bronchiolitis infant distress",
-          "disposition": "revise",
-          "educatorReviewRequired": true,
-          "findings": [
-            "Scenario is a generic reassessment template rather than a topic-specific Bronchiolitis infant distress decision; no defining history, exposure/medication, focused signs, diagnostic evidence, or relevant management context is established.",
-            "Patient context is discordant with the named topic or lacks required developmental/clinical context: A 68-year-old client admitted from home is being evaluated for bronchiolitis infant distress..",
-            "Competing physiologic abnormalities are not linked to the named topic and can dominate prioritization:  the nurse notes temperature 39.2°C, HR 132/min, BP 90/56 mm Hg; the record also shows glucose 42 mg/dL with diaphoresis and inability to swallow safely. This represents a change from the earlier assessment."
-          ],
-          "learnerPoolAction": "unchanged-pending-qualified-review"
-        },
-        {
-          "id": "qrn-0482",
-          "topic": "Pediatric dehydration",
-          "disposition": "revise",
-          "educatorReviewRequired": true,
-          "findings": [
-            "Scenario is a generic reassessment template rather than a topic-specific Pediatric dehydration decision; no defining history, exposure/medication, focused signs, diagnostic evidence, or relevant management context is established.",
-            "Patient context is discordant with the named topic or lacks required developmental/clinical context: A 7-year-old child accompanied by a parent is being evaluated for pediatric dehydration..",
-            "Competing physiologic abnormalities are not linked to the named topic and can dominate prioritization:  the nurse notes pain 9/10 with a new objective change on focused assessment; the record also shows glucose 42 mg/dL with diaphoresis and inability to swallow safely. This represents a change from the earlier assessment."
-          ],
-          "learnerPoolAction": "unchanged-pending-qualified-review"
-        },
-        {
-          "id": "qrn-0483",
-          "topic": "Kawasaki disease",
-          "disposition": "revise",
-          "educatorReviewRequired": true,
-          "findings": [
-            "Scenario is a generic reassessment template rather than a topic-specific Kawasaki disease decision; no defining history, exposure/medication, focused signs, diagnostic evidence, or relevant management context is established.",
-            "Patient context is discordant with the named topic or lacks required developmental/clinical context: A 79-year-old client with several chronic conditions is being evaluated for kawasaki disease..",
-            "Competing physiologic abnormalities are not linked to the named topic and can dominate prioritization:  the nurse notes HR 48/min, BP 92/60 mm Hg, new dizziness; the record also shows platelets 48,000/mm³ with new mucosal bleeding. This represents a change from the earlier assessment."
-          ],
-          "learnerPoolAction": "unchanged-pending-qualified-review"
-        },
-        {
-          "id": "qrn-0484",
-          "topic": "Intussusception",
-          "disposition": "revise",
-          "educatorReviewRequired": true,
-          "findings": [
-            "Scenario is a generic reassessment template rather than a topic-specific Intussusception decision; no defining history, exposure/medication, focused signs, diagnostic evidence, or relevant management context is established.",
-            "Patient context is discordant with the named topic or lacks required developmental/clinical context: A 41-year-old client transferred from the emergency department is being evaluated for intussusception..",
-            "Competing physiologic abnormalities are not linked to the named topic and can dominate prioritization:  the nurse notes urine output 18 mL/hr for 3 consecutive hours; the record also shows hemoglobin falling from 11.2 to 8.1 g/dL over 4 hours. This represents a change from the earlier assessment."
-          ],
-          "learnerPoolAction": "unchanged-pending-qualified-review"
-        },
-        {
-          "id": "qrn-0485",
-          "topic": "Pyloric stenosis",
-          "disposition": "revise",
-          "educatorReviewRequired": true,
-          "findings": [
-            "Scenario is a generic reassessment template rather than a topic-specific Pyloric stenosis decision; no defining history, exposure/medication, focused signs, diagnostic evidence, or relevant management context is established.",
-            "Patient context is discordant with the named topic or lacks required developmental/clinical context: A 56-year-old client whose condition was stable at handoff is being evaluated for pyloric stenosis..",
-            "Competing physiologic abnormalities are not linked to the named topic and can dominate prioritization:  the nurse notes BP 86/54 mm Hg, HR 128/min, RR 28/min; the record also shows lactate 4.1 mmol/L and creatinine rising from 0.9 to 1.6 mg/dL. This represents a change from the earlier assessment."
-          ],
-          "learnerPoolAction": "unchanged-pending-qualified-review"
-        },
-        {
-          "id": "qrn-0486",
-          "topic": "Epiglottitis airway risk",
-          "disposition": "revise",
-          "educatorReviewRequired": true,
-          "findings": [
-            "Scenario is a generic reassessment template rather than a topic-specific Epiglottitis airway risk decision; no defining history, exposure/medication, focused signs, diagnostic evidence, or relevant management context is established.",
-            "Patient context is discordant with the named topic or lacks required developmental/clinical context: A 34-year-old client on the first postoperative day is being evaluated for epiglottitis airway risk..",
-            "Competing physiologic abnormalities are not linked to the named topic and can dominate prioritization:  the nurse notes RR 32/min, SpO2 88% on room air; the record also shows potassium 6.2 mEq/L with new peaked T waves. This represents a change from the earlier assessment."
-          ],
-          "learnerPoolAction": "unchanged-pending-qualified-review"
-        },
-        {
-          "id": "qrn-0487",
-          "topic": "Croup stridor",
-          "disposition": "revise",
-          "educatorReviewRequired": true,
-          "findings": [
-            "Scenario is a generic reassessment template rather than a topic-specific Croup stridor decision; no defining history, exposure/medication, focused signs, diagnostic evidence, or relevant management context is established.",
-            "Patient context is discordant with the named topic or lacks required developmental/clinical context: A 3-day-old newborn in the special-care nursery is being evaluated for croup stridor..",
-            "Competing physiologic abnormalities are not linked to the named topic and can dominate prioritization:  the nurse notes new confusion over 40 minutes with previously intact orientation; the record also shows potassium 6.2 mEq/L with new peaked T waves. This represents a change from the earlier assessment."
-          ],
-          "learnerPoolAction": "unchanged-pending-qualified-review"
-        },
-        {
-          "id": "qrn-0488",
-          "topic": "Febrile seizure",
-          "disposition": "revise",
-          "educatorReviewRequired": true,
-          "findings": [
-            "Scenario is a generic reassessment template rather than a topic-specific Febrile seizure decision; no defining history, exposure/medication, focused signs, diagnostic evidence, or relevant management context is established.",
-            "Patient context is discordant with the named topic or lacks required developmental/clinical context: A 56-year-old client whose condition was stable at handoff is being evaluated for febrile seizure..",
-            "Competing physiologic abnormalities are not linked to the named topic and can dominate prioritization:  the nurse notes HR 48/min, BP 92/60 mm Hg, new dizziness; the record also shows INR 5.6 with gross hematuria. This represents a change from the earlier assessment."
-          ],
-          "learnerPoolAction": "unchanged-pending-qualified-review"
-        },
-        {
-          "id": "qrn-0489",
-          "topic": "Newborn thermoregulation",
-          "disposition": "revise",
-          "educatorReviewRequired": true,
-          "findings": [
-            "Scenario is a generic reassessment template rather than a topic-specific Newborn thermoregulation decision; no defining history, exposure/medication, focused signs, diagnostic evidence, or relevant management context is established.",
-            "Patient context is discordant with the named topic or lacks required developmental/clinical context: A 34-year-old client on the first postoperative day is being evaluated for newborn thermoregulation..",
-            "Competing physiologic abnormalities are not linked to the named topic and can dominate prioritization:  the nurse notes urine output 18 mL/hr for 3 consecutive hours; the record also shows sodium 118 mEq/L with a new seizure. This represents a change from the earlier assessment."
-          ],
-          "learnerPoolAction": "unchanged-pending-qualified-review"
-        },
-        {
-          "id": "qrn-0490",
-          "topic": "Premature infant feeding",
-          "disposition": "revise",
-          "educatorReviewRequired": true,
-          "findings": [
-            "Scenario is a generic reassessment template rather than a topic-specific Premature infant feeding decision; no defining history, exposure/medication, focused signs, diagnostic evidence, or relevant management context is established.",
-            "Patient context is discordant with the named topic or lacks required developmental/clinical context: A 3-day-old newborn in the special-care nursery is being evaluated for premature infant feeding..",
-            "Competing physiologic abnormalities are not linked to the named topic and can dominate prioritization:  the nurse notes BP 86/54 mm Hg, HR 128/min, RR 28/min; the record also shows pH 7.24, PaCO2 62 mm Hg and increasing somnolence. This represents a change from the earlier assessment."
-          ],
-          "learnerPoolAction": "unchanged-pending-qualified-review"
-        },
-        {
-          "id": "qrn-0491",
-          "topic": "Tetralogy of Fallot spell",
-          "disposition": "revise",
-          "educatorReviewRequired": true,
-          "findings": [
-            "Scenario is a generic reassessment template rather than a topic-specific Tetralogy of Fallot spell decision; no defining history, exposure/medication, focused signs, diagnostic evidence, or relevant management context is established.",
-            "Patient context is discordant with the named topic or lacks required developmental/clinical context: A 22-year-old client receiving treatment for the first time is being evaluated for tetralogy of fallot spell..",
-            "Competing physiologic abnormalities are not linked to the named topic and can dominate prioritization:  the nurse notes RR 32/min, SpO2 88% on room air; the record also shows glucose 42 mg/dL with diaphoresis and inability to swallow safely. This represents a change from the earlier assessment."
-          ],
-          "learnerPoolAction": "unchanged-pending-qualified-review"
-        },
-        {
-          "id": "qrn-0492",
-          "topic": "Pediatric DKA",
-          "disposition": "revise",
-          "educatorReviewRequired": true,
-          "findings": [
-            "Scenario is a generic reassessment template rather than a topic-specific Pediatric DKA decision; no defining history, exposure/medication, focused signs, diagnostic evidence, or relevant management context is established.",
-            "Patient context is discordant with the named topic or lacks required developmental/clinical context: A 68-year-old client admitted from home is being evaluated for pediatric dka..",
-            "Competing physiologic abnormalities are not linked to the named topic and can dominate prioritization:  the nurse notes new confusion over 40 minutes with previously intact orientation; the record also shows glucose 42 mg/dL with diaphoresis and inability to swallow safely. This represents a change from the earlier assessment."
-          ],
-          "learnerPoolAction": "unchanged-pending-qualified-review"
-        },
-        {
-          "id": "qrn-0493",
-          "topic": "Child maltreatment concern",
-          "disposition": "revise",
-          "educatorReviewRequired": true,
-          "findings": [
-            "Scenario is a generic reassessment template rather than a topic-specific Child maltreatment concern decision; no defining history, exposure/medication, focused signs, diagnostic evidence, or relevant management context is established.",
-            "Patient context is discordant with the named topic or lacks required developmental/clinical context: A 7-year-old child accompanied by a parent is being evaluated for child maltreatment concern..",
-            "Competing physiologic abnormalities are not linked to the named topic and can dominate prioritization:  the nurse notes BP 174/102 mm Hg, HR 112/min, RR 24/min; the record also shows platelets 48,000/mm³ with new mucosal bleeding. This represents a change from the earlier assessment."
-          ],
-          "learnerPoolAction": "unchanged-pending-qualified-review"
-        },
-        {
-          "id": "qrn-0494",
-          "topic": "Sickle-cell splenic sequestration",
-          "disposition": "revise",
-          "educatorReviewRequired": true,
-          "findings": [
-            "Scenario is a generic reassessment template rather than a topic-specific Sickle-cell splenic sequestration decision; no defining history, exposure/medication, focused signs, diagnostic evidence, or relevant management context is established.",
-            "Patient context is discordant with the named topic or lacks required developmental/clinical context: A 79-year-old client with several chronic conditions is being evaluated for sickle-cell splenic sequestration..",
-            "Competing physiologic abnormalities are not linked to the named topic and can dominate prioritization:  the nurse notes temperature 39.2°C, HR 132/min, BP 90/56 mm Hg; the record also shows hemoglobin falling from 11.2 to 8.1 g/dL over 4 hours. This represents a change from the earlier assessment."
-          ],
-          "learnerPoolAction": "unchanged-pending-qualified-review"
-        },
-        {
-          "id": "qrn-0495",
-          "topic": "Neonatal abstinence",
-          "disposition": "revise",
-          "educatorReviewRequired": true,
-          "findings": [
-            "Scenario is a generic reassessment template rather than a topic-specific Neonatal abstinence decision; no defining history, exposure/medication, focused signs, diagnostic evidence, or relevant management context is established.",
-            "Patient context is discordant with the named topic or lacks required developmental/clinical context: A 68-year-old client admitted from home is being evaluated for neonatal abstinence..",
-            "Competing physiologic abnormalities are not linked to the named topic and can dominate prioritization:  the nurse notes pain 9/10 with a new objective change on focused assessment; the record also shows lactate 4.1 mmol/L and creatinine rising from 0.9 to 1.6 mg/dL. This represents a change from the earlier assessment."
-          ],
-          "learnerPoolAction": "unchanged-pending-qualified-review"
-        },
-        {
-          "id": "qrn-0496",
-          "topic": "Failure to thrive",
-          "disposition": "revise",
-          "educatorReviewRequired": true,
-          "findings": [
-            "Scenario is a generic reassessment template rather than a topic-specific Failure to thrive decision; no defining history, exposure/medication, focused signs, diagnostic evidence, or relevant management context is established.",
-            "Patient context is discordant with the named topic or lacks required developmental/clinical context: A 7-year-old child accompanied by a parent is being evaluated for failure to thrive..",
-            "Competing physiologic abnormalities are not linked to the named topic and can dominate prioritization:  the nurse notes HR 48/min, BP 92/60 mm Hg, new dizziness; the record also shows potassium 6.2 mEq/L with new peaked T waves. This represents a change from the earlier assessment."
+            "No sedative name, dose, administration time, fall event, mobility status or fall-risk assessment is provided.",
+            "Respiratory acidosis and increasing somnolence are urgent competing findings not reconciled with the stated fall topic.",
+            "Options/rationales are generic deterioration statements rather than concrete post-sedative fall-prevention or post-fall decisions; objective and Client Needs subcategory absent."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         }
-      ],
-      "notes": "Static source triage only. IDs are unique in the inspected range and tranche. No clinical content, answer keys, IDs, learner history, pool membership, or review approvals were changed."
+      ]
     }
   },
   "tracker": {
@@ -339,7 +129,7 @@
     "removalCommit": "7c453b58b5dc9b0115afa71d3b29f793b2df541a",
     "remainingWebmasterTracker": "src/QuestionGenerationTracker.tsx",
     "remainingTrackerScope": "separate NGN 300-draft archive only; not the 3,600 tracker",
-    "lastInspectedAt": "2026-12-01",
+    "lastInspectedAt": "2026-12-04",
     "uiTrackerExists": false,
     "ngnManifest": "src/question-batches/ngn/manifest.json",
     "ngnManifestScope": "separate NGN 300-draft archive only; excluded from 3,600 runtime counts"
@@ -355,12 +145,12 @@
     "followUpDraftState": "open-draft"
   },
   "ci": {
-    "commit": "6257cba896a5e91ae0be94e301bf17e3491ce453",
+    "commit": "a62bac8b39d8ef4f1bce2d5f2acae7f9feddf663",
     "status": "partial-success",
     "checks": [
-      "Current-head Vercel status: success (Vercel Preview Comments completed successfully on 2026-12-01).",
-      "No GitHub Actions workflow run is associated with the inspected feature-branch head.",
-      "Latest full QuickRN checks, Production Build and Browser Regression, and Secret scan succeeded on older main commit 68930635d07f7fb39a9a12e6208a195cf9e74b94 (2026-11-25)."
+      "Vercel commit status on starting head: success (deployment completed 2026-12-03).",
+      "No pull_request workflow run associated with the starting feature head.",
+      "Latest full Actions suites are successful only on older main commit 68930635d07f7fb39a9a12e6208a195cf9e74b94 (2026-11-25); not current-head test evidence."
     ],
     "runs": [
       "https://github.com/Archonline/QuickRNv2/actions/runs/45645705177",
@@ -368,17 +158,17 @@
       "https://github.com/Archonline/QuickRNv2/actions/runs/45645704376",
       "https://github.com/Archonline/QuickRNv2/runs/142308671198"
     ],
-    "note": "At run start, current-head Vercel status was success; the Vercel Preview Comments check-run completed successfully. No GitHub Actions workflow run was associated with the inspected feature-branch head. Latest full Actions workflows remain green on older main commit 68930635d07f7fb39a9a12e6208a195cf9e74b94. This run changes documentation only; no code/schema tests were rerun. CI is not clinical validation."
+    "note": "Documentation-only checkpoint. Vercel status succeeded; no PR workflow run on starting head. Full Actions evidence is older. No code/schema tests rerun; CI is not clinical validation."
   },
   "lastRun": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "newQuestionsAuthored": 0,
     "newQuestionsIntegrated": 0,
     "runtimeInventoryDelta": 0,
-    "existingItemsTriaged": 20,
-    "triageRange": "qrn-0477–qrn-0496",
-    "startingBranchHead": "c6204723ce6be9a2094518d8ef281601c8f5cd7f",
-    "notes": "Documentation-only Phase 1 item-level triage; all 20 classified revise/educator-review-required. No question content, IDs, answer keys, learner history, pool membership or clinical review metadata changed."
+    "existingItemsTriaged": 4,
+    "triageRange": "qrn-0497–qrn-0500",
+    "startingBranchHead": "a62bac8b39d8ef4f1bce2d5f2acae7f9feddf663",
+    "notes": "Completed static triage of final four third-tranche records; all require revision/educator review. Third tranche 244/244 audited; Phase 1 remains active for remaining baseline. No clinical content, IDs, keys, learner history, pool membership or review metadata changed."
   },
   "nextNetNewCoreIdCandidate": {
     "id": "qrn-0501",
