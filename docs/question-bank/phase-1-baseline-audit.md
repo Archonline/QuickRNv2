@@ -127,3 +127,13 @@ This is a source-level audit of the current main branch and its documented recon
 - Findings: repeated generic reassessment task and four option/rationale templates; patient age/setting mismatch; absent topic-defining history, exposure, medication, assessment or diagnostic evidence; unrelated acute abnormalities compete with the intended topic; no item-specific objective/Client Needs subcategory.
 - Static triage only. No content, answer keys, IDs, learner history, learner-pool membership, or clinical review records changed.
 - Runtime count remains 600 unique source-guarded IDs (500 core + 100 NGN); replacements add no inventory. Booster namespace unassigned.
+
+
+## 2026-12-04 — Run 14
+
+- Final third-tranche IDs `qrn-0497`–`qrn-0500` statically inspected; all four classified revise/educator-review-required.
+- Third rewrite tranche complete as a static triage: 244/244 audited, 244 require educator review, 0 clinically cleared.
+- Phase 1 remains in progress for the rest of the runtime baseline: remaining core, curated traditional, NGN interaction/scoring and 36 case-study screens.
+- Runtime source guards remain 600 unique IDs (500 core + 100 NGN). No new IDs added; 364 replacements remain zero net-new. Booster namespace not established.
+- No question content, answer keys, IDs, learner history, pool membership or clinical review records changed.
+- Starting head `a62bac8b39d8ef4f1bce2d5f2acae7f9feddf663`: Vercel status success; no PR workflow run. Full Actions suites are only confirmed on older main commit. Documentation-only update; no code/schema tests rerun.
