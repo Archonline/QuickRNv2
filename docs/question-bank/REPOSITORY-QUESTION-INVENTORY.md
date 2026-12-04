@@ -223,3 +223,12 @@ The highest-value next task is an item-level release audit of the 364 rewritten 
 - 364 rewrite records remain replacements and add zero net-new IDs. Booster IDs remain zero; namespace unassigned.
 - Third rewrite tranche: 240/244 audited; 240 require revision/educator review; 4 remain. Next cursor: `qrn-0497`.
 - No new items integrated. The separate NGN archive manifest is excluded from 3,600 counts.
+
+
+## 2026-12-04 — Run 14 baseline audit update
+- Third rewrite tranche `qrn-0257`–`qrn-0500`: **244/244 statically triaged**; all 244 require revision/qualified educator review; 0 clinically cleared.
+- Final four: `qrn-0497`–`qrn-0500`; findings are in the expansion ledger and Run 14 log.
+- Phase 1 remains active for remaining core, curated traditional, NGN interaction/scoring and 36 case-study screens.
+- Runtime source guards: 600 unique IDs (500 core + 100 NGN); core credit 600/3,000; Booster 0/600, namespace unassigned; 364 rewrites are replacements, not net-new.
+- No content, keys, IDs, learner history, pool membership or clinical approval metadata changed; no net-new authoring/integration.
+- Starting-head Vercel status succeeded; no PR workflow run on inspected head; full Actions evidence is from older main commit. Documentation-only update.
