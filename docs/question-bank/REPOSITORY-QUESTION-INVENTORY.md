@@ -232,3 +232,11 @@ The highest-value next task is an item-level release audit of the 364 rewritten 
 - Runtime source guards: 600 unique IDs (500 core + 100 NGN); core credit 600/3,000; Booster 0/600, namespace unassigned; 364 rewrites are replacements, not net-new.
 - No content, keys, IDs, learner history, pool membership or clinical approval metadata changed; no net-new authoring/integration.
 - Starting-head Vercel status succeeded; no PR workflow run on inspected head; full Actions evidence is from older main commit. Documentation-only update.
+
+
+## 2026-12-06 Run 15 checkpoint
+- Verified feature head: `ef129fe23e91ac614ecb0766b2e87ff4ff2c4371`.
+- Curated batch 2 is imported by `src/questionBank.ts`; its 100 JSON records are source inputs and must not be added again to runtime totals.
+- First 20 curated source IDs QRN-000447–QRN-000466 statically triaged: 20 revise/educator-review-required; 0 clinically cleared. QRN-000459 has conflicting potassium values and a creatinine unit defect; QRN-000465 has scenario/stem vital-sign and chronology conflicts. Remaining item findings are in the ledger and dated run log.
+- Runtime source guards remain 600 unique IDs (500 core + 100 NGN); replacement records 364; Booster 0, namespace unassigned. No net-new questions.
+- Current-head Vercel success; no Actions run on exact current head. PR #18 Actions success is tied to older workflow head 430e462, not ef129fe. Docs-only change; no code/schema tests rerun.
