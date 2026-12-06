@@ -137,3 +137,8 @@ This is a source-level audit of the current main branch and its documented recon
 - Runtime source guards remain 600 unique IDs (500 core + 100 NGN). No new IDs added; 364 replacements remain zero net-new. Booster namespace not established.
 - No question content, answer keys, IDs, learner history, pool membership or clinical review records changed.
 - Starting head `a62bac8b39d8ef4f1bce2d5f2acae7f9feddf663`: Vercel status success; no PR workflow run. Full Actions suites are only confirmed on older main commit. Documentation-only update; no code/schema tests rerun.
+
+
+## 2026-12-06 — Run 15
+
+Curated traditional source batch 2 is imported into `questionBank.ts`; the source JSON is not an additional runtime segment. Audited QRN-000447–QRN-000466 (20 items): all 20 revise and require educator review; none clinically cleared. Findings include potassium/creatinine inconsistencies in QRN-000459, scenario/stem chronology and vital-sign mismatches in QRN-000465, scoring/interaction and protocol-context questions, and missing explicit learning-objective/Client Needs metadata. See the ledger and `runs/2026-12-06-run-15.md`. Next cursor QRN-000467. Runtime counts remain 600 source-guarded IDs; no net-new additions. Static audit only.
