@@ -1,6 +1,6 @@
 {
   "project": "quickrn-3600",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-06",
   "branch": "feat/3600-question-bank-expansion",
   "sourceOfTruth": "assembled runtime IDs in src/ngnQuestionBank.ts plus source inventory and this ledger",
   "targets": {
@@ -33,18 +33,34 @@
     "status": "in-progress",
     "targetedRewriteTranche": "src/authoredCoreRewriteBatch3.ts",
     "targetedRewriteTrancheSize": 244,
-    "inspectedThisRun": 4,
+    "inspectedThisRun": 20,
     "inspectedIds": [
-      "qrn-0497",
-      "qrn-0498",
-      "qrn-0499",
-      "qrn-0500"
+      "QRN-000447",
+      "QRN-000448",
+      "QRN-000449",
+      "QRN-000450",
+      "QRN-000451",
+      "QRN-000452",
+      "QRN-000453",
+      "QRN-000454",
+      "QRN-000455",
+      "QRN-000456",
+      "QRN-000457",
+      "QRN-000458",
+      "QRN-000459",
+      "QRN-000460",
+      "QRN-000461",
+      "QRN-000462",
+      "QRN-000463",
+      "QRN-000464",
+      "QRN-000465",
+      "QRN-000466"
     ],
     "needsSubstantiveRemediation": 244,
     "passedForClinicalReleaseThisRun": 0,
-    "nextAuditId": "remaining-core-inventory",
+    "nextAuditId": "QRN-000467",
     "remainingInTargetedTranche": 0,
-    "notes": "Third rewrite tranche 244/244 statically triaged; all 244 require revision and qualified educator review; none clinically cleared. Phase 1 remains in progress for remaining core, curated traditional, NGN and 36 case-study screens. Determine exact next IDs from canonical assembled inventory before advancing.",
+    "notes": "Third rewrite tranche 244/244 statically triaged; all 244 require revision/qualified educator review. First bounded curated-traditional runtime batch QRN-000447–QRN-000466 statically triaged; all 20 require revision/educator review. Phase 1 remains active for remaining curated traditional, generated core, NGN interaction/scoring and 36 case-study screens. Counts remain source-guarded; no runtime build in this run.",
     "needsSubstantiveRemediationThisRun": 4,
     "auditedInTargetedTranche": 244,
     "dispositionCountsToDate": {
@@ -121,6 +137,243 @@
           "learnerPoolAction": "unchanged-pending-qualified-review"
         }
       ]
+    },
+    "curatedTraditionalAudit": {
+      "source": "src/curatedQuestionBatch2_100.json (imported by src/questionBank.ts)",
+      "auditedRange": "QRN-000447–QRN-000466",
+      "auditedCount": 20,
+      "dispositionCounts": {
+        "retain": 0,
+        "revise": 20,
+        "replace": 0,
+        "retire": 0,
+        "educatorReviewRequired": 20
+      },
+      "clinicallyCleared": 0,
+      "items": [
+        {
+          "id": "QRN-000447",
+          "topic": "Acute coronary syndrome",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Hemodynamic fall after nitroglycerin is represented, but stem BP 104/66 conflicts with scenario's recorded post-dose context only indirectly; ensure explicit recheck chronology; objective/Client Needs metadata absent; generic summary rationale.",
+            "Shared source-level issue: item metadata omits an explicit learning objective and Client Needs subcategory; generic summary rationale is repeated across the curated batch."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "QRN-000448",
+          "topic": "Heart failure discharge",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Multi-response key A/B/D matches rationales, but potassium salt substitute warning needs patient-specific ACE-inhibitor/renal context; generic summary rationale and missing objective/Client Needs metadata.",
+            "Shared source-level issue: item metadata omits an explicit learning objective and Client Needs subcategory; generic summary rationale is repeated across the curated batch."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "QRN-000449",
+          "topic": "Unstable monomorphic ventricular tachycardia",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Pulse and hypotension support synchronized cardioversion; clarify synchronization/energy and escalation details to match local ACLS protocol; missing objective/Client Needs metadata.",
+            "Shared source-level issue: item metadata omits an explicit learning objective and Client Needs subcategory; generic summary rationale is repeated across the curated batch."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "QRN-000450",
+          "topic": "Peripheral arterial disease",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Dependent positioning teaching is plausible for ischemic rest discomfort; ABI and symptom severity require clear distinction from routine claudication; missing objective/Client Needs metadata.",
+            "Shared source-level issue: item metadata omits an explicit learning objective and Client Needs subcategory; generic summary rationale is repeated across the curated batch."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "QRN-000451",
+          "topic": "Heparin infusion monitoring",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "aPTT 118 seconds plus gingival bleeding supports protocol hold/adjustment; exact nomogram action and repeat-test timing are not supplied; clarify no automatic protamine for minor bleeding; missing objective metadata.",
+            "Shared source-level issue: item metadata omits an explicit learning objective and Client Needs subcategory; generic summary rationale is repeated across the curated batch."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "QRN-000452",
+          "topic": "Hypertensive emergency",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "MAP target 20–25% first hour is presented as general rule; client has AKI and visual symptoms, so specify condition-specific target and avoid overgeneralizing; missing objective/Client Needs metadata.",
+            "Shared source-level issue: item metadata omits an explicit learning objective and Client Needs subcategory; generic summary rationale is repeated across the curated batch."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "QRN-000453",
+          "topic": "Infective endocarditis",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Culture-before-antibiotic action appropriately qualified by stability; option E incorrectly overgeneralizes dental prophylaxis and key excludes it; plus-minus scoring max 4 with three keyed responses needs scoring-rule verification; missing objective.",
+            "Shared source-level issue: item metadata omits an explicit learning objective and Client Needs subcategory; generic summary rationale is repeated across the curated batch."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "QRN-000454",
+          "topic": "Cardiac tamponade",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Post-procedure hypotension/JVD/muffled sounds and RV diastolic collapse align; stem asks interpretation but omits immediate action despite unstable presentation; task/urgency mismatch; missing objective.",
+            "Shared source-level issue: item metadata omits an explicit learning objective and Client Needs subcategory; generic summary rationale is repeated across the curated batch."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "QRN-000455",
+          "topic": "Warfarin dietary teaching",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Consistency teaching is appropriate; item lacks INR context despite therapeutic-INR premise and does not include individualized dietary/anticoagulation follow-up details; missing objective.",
+            "Shared source-level issue: item metadata omits an explicit learning objective and Client Needs subcategory; generic summary rationale is repeated across the curated batch."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "QRN-000456",
+          "topic": "Pacemaker management",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Post-implant teaching requires device-specific lead/arm precautions and confirmation of local instructions; static item needs complete order and discharge-context reconciliation; missing objective.",
+            "Shared source-level issue: item metadata omits an explicit learning objective and Client Needs subcategory; generic summary rationale is repeated across the curated batch."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "QRN-000457",
+          "topic": "Abdominal aortic aneurysm rupture",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Rupture pattern and escalation are coherent; avoid implying a universal resuscitation target and specify immediate vascular/emergency team coordination; missing objective/Client Needs metadata.",
+            "Shared source-level issue: item metadata omits an explicit learning objective and Client Needs subcategory; generic summary rationale is repeated across the curated batch."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "QRN-000458",
+          "topic": "Cardiogenic shock bow-tie",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Clinical cues support cardiogenic shock; action pair combines vasoactive support and oxygen/ventilation without explicit hemodynamic/respiratory trigger; verify bow-tie response schema and per-component scoring; missing objective.",
+            "Shared source-level issue: item metadata omits an explicit learning objective and Client Needs subcategory; generic summary rationale is repeated across the curated batch."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "QRN-000459",
+          "topic": "Digoxin toxicity",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Potassium conflicts: scenario 3.1 mEq/L, stem 2.8 mEq/L. Creatinine unit is mg/mL rather than expected mg/dL. Digoxin level 2.8 ng/mL is elevated; reconcile values and units before clinical review.",
+            "Shared source-level issue: item metadata omits an explicit learning objective and Client Needs subcategory; generic summary rationale is repeated across the curated batch."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "QRN-000460",
+          "topic": "Post-cardiac catheterization bleeding",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Ordered sequence places call for assistance after starting pressure; maintain immediate pressure while simultaneously summoning help; clarify sequence semantics and continuous-pressure requirement; missing objective.",
+            "Shared source-level issue: item metadata omits an explicit learning objective and Client Needs subcategory; generic summary rationale is repeated across the curated batch."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "QRN-000461",
+          "topic": "Enoxaparin administration",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Technique key is coherent for the specified prefilled product; verify manufacturer-specific air-bubble instructions and avoid presenting them as universal across all devices; missing objective.",
+            "Shared source-level issue: item metadata omits an explicit learning objective and Client Needs subcategory; generic summary rationale is repeated across the curated batch."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "QRN-000462",
+          "topic": "Acute pericarditis/tamponade",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "New dyspnea, narrowing pulse pressure and JVD support tamponade; ensure prompt escalation/action is not obscured by a recognition-only task; missing objective.",
+            "Shared source-level issue: item metadata omits an explicit learning objective and Client Needs subcategory; generic summary rationale is repeated across the curated batch."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "QRN-000463",
+          "topic": "COPD controlled oxygen",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Venturi device fits prescribed controlled FiO2; include ordered target in stem and ensure device FiO2 selection/titration is explicit; missing objective.",
+            "Shared source-level issue: item metadata omits an explicit learning objective and Client Needs subcategory; generic summary rationale is repeated across the curated batch."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "QRN-000464",
+          "topic": "Chest tube management",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Multi-response key A/C/D is plausible; continuous water-seal bubbling requires patient-first/system leak assessment and disconnection response must follow facility protocol; verify plus-minus scoring and exact action wording.",
+            "Shared source-level issue: item metadata omits an explicit learning objective and Client Needs subcategory; generic summary rationale is repeated across the curated batch."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "QRN-000465",
+          "topic": "Pulmonary embolism",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Stem SpO2 84% and BP 106/68 differ from scenario SpO2 86% and BP 96/58; reconcile values/timeline. CT-confirmed saddle PE appears in scenario while stem frames initial evaluation; clarify chronology.",
+            "Shared source-level issue: item metadata omits an explicit learning objective and Client Needs subcategory; generic summary rationale is repeated across the curated batch."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "QRN-000466",
+          "topic": "ARDS prone positioning",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Proning mechanism is coherent, but severe P/F ratio and vasopressor-dependent context require hemodynamic/contraindication framing; missing objective/Client Needs metadata.",
+            "Shared source-level issue: item metadata omits an explicit learning objective and Client Needs subcategory; generic summary rationale is repeated across the curated batch."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        }
+      ],
+      "nextAuditId": "QRN-000467",
+      "note": "Static source review only; no clinical approval. IDs are source IDs in the curated batch and must be reconciled against the assembled runtime export before treating this audit as a final published-item count."
     }
   },
   "tracker": {
@@ -145,30 +398,25 @@
     "followUpDraftState": "open-draft"
   },
   "ci": {
-    "commit": "a62bac8b39d8ef4f1bce2d5f2acae7f9feddf663",
+    "commit": "ef129fe23e91ac614ecb0766b2e87ff4ff2c4371",
     "status": "partial-success",
     "checks": [
-      "Vercel commit status on starting head: success (deployment completed 2026-12-03).",
-      "No pull_request workflow run associated with the starting feature head.",
-      "Latest full Actions suites are successful only on older main commit 68930635d07f7fb39a9a12e6208a195cf9e74b94 (2026-11-25); not current-head test evidence."
+      "Feature branch head verified as ef129fe23e91ac614ecb0766b2e87ff4ff2c4371.",
+      "Vercel commit status success (2026-12-04).",
+      "No Actions workflow runs are associated directly with ef129fe23e91ac614ecb0766b2e87ff4ff2c4371 for pull_request or push.",
+      "Latest PR #18 Actions runs report success but were executed against older head 430e46292c2c5b58164ecd29e43d8a6e233c5e75, not current feature head."
     ],
-    "runs": [
-      "https://github.com/Archonline/QuickRNv2/actions/runs/45645705177",
-      "https://github.com/Archonline/QuickRNv2/actions/runs/45645705235",
-      "https://github.com/Archonline/QuickRNv2/actions/runs/45645704376",
-      "https://github.com/Archonline/QuickRNv2/runs/142308671198"
-    ],
-    "note": "Documentation-only checkpoint. Vercel status succeeded; no PR workflow run on starting head. Full Actions evidence is older. No code/schema tests rerun; CI is not clinical validation."
+    "note": "Documentation-only audit update. No code/schema tests rerun. CI success is not clinical validation."
   },
   "lastRun": {
-    "date": "2026-12-04",
+    "date": "2026-12-06",
     "newQuestionsAuthored": 0,
     "newQuestionsIntegrated": 0,
     "runtimeInventoryDelta": 0,
-    "existingItemsTriaged": 4,
-    "triageRange": "qrn-0497–qrn-0500",
-    "startingBranchHead": "a62bac8b39d8ef4f1bce2d5f2acae7f9feddf663",
-    "notes": "Completed static triage of final four third-tranche records; all require revision/educator review. Third tranche 244/244 audited; Phase 1 remains active for remaining baseline. No clinical content, IDs, keys, learner history, pool membership or review metadata changed."
+    "existingItemsTriaged": 20,
+    "triageRange": "QRN-000447–QRN-000466",
+    "startingBranchHead": "ef129fe23e91ac614ecb0766b2e87ff4ff2c4371",
+    "notes": "Audited first 20 curated traditional source records imported by questionBank.ts. All 20 classified revise and educator-review-required; 0 clinically cleared. Concrete findings recorded per ID. No question content, answer keys, IDs, learner history, learner-pool membership or clinical approval metadata changed."
   },
   "nextNetNewCoreIdCandidate": {
     "id": "qrn-0501",
