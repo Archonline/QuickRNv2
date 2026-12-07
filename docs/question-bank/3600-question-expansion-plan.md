@@ -279,3 +279,9 @@ Runtime source guards remain 600 unique IDs (500 core + 100 NGN); 364 rewrites r
 ## 2026-12-06 Run 15 — curated traditional baseline audit
 
 At verified starting head `ef129fe23e91ac614ecb0766b2e87ff4ff2c4371`, inspected runtime assembly and confirmed `src/questionBank.ts` imports `curatedQuestionBatch2_100.json`. Statically audited the first 20 source records, `QRN-000447`–`QRN-000466`: 20 revise/educator-review-required, 0 clinically cleared. Findings include inconsistent data/units in QRN-000459, scenario-versus-stem chronology/value conflicts in QRN-000465, scoring and interaction questions, protocol-specific decision details, and missing explicit learning-objective/Client Needs metadata. Full item-level findings are in `runs/2026-12-06-run-15.md` and the ledger. This is source-level triage, not clinical verification or a fresh runtime build. Curated JSON records are inputs, not additive runtime inventory. Next source cursor: `QRN-000467`. No content, IDs, keys, learner history or pool membership changed; no net-new authoring.
+
+
+
+## 2026-12-07 — Run 16 checkpoint
+
+Curated traditional batch 2 records QRN-000467–QRN-000486 were statically triaged (20/100); all 20 require revision and qualified educator review, 0 clinically cleared. Notable defects: QRN-000473 answer-key/scoring mismatch (multiple-response key A only despite A/B/C/E content); QRN-000477 scenario/stem onset and glucose conflicts; QRN-000481 FVC/SpO2 conflicts; QRN-000472 oxygenation timeline conflict; QRN-000485 scenario deterioration does not match the general medication-purpose stem. Shared generic summary rationale and missing objective/Client Needs metadata remain. Next cursor QRN-000487. Runtime remains 600 source-guarded unique IDs; curated source inputs are not additive. No clinical content or learner history changed; no net-new authoring. Static triage only.
