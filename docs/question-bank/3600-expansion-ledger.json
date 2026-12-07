@@ -1,6 +1,6 @@
 {
   "project": "quickrn-3600",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "branch": "feat/3600-question-bank-expansion",
   "sourceOfTruth": "assembled runtime IDs in src/ngnQuestionBank.ts plus source inventory and this ledger",
   "targets": {
@@ -35,33 +35,33 @@
     "targetedRewriteTrancheSize": 244,
     "inspectedThisRun": 20,
     "inspectedIds": [
-      "QRN-000447",
-      "QRN-000448",
-      "QRN-000449",
-      "QRN-000450",
-      "QRN-000451",
-      "QRN-000452",
-      "QRN-000453",
-      "QRN-000454",
-      "QRN-000455",
-      "QRN-000456",
-      "QRN-000457",
-      "QRN-000458",
-      "QRN-000459",
-      "QRN-000460",
-      "QRN-000461",
-      "QRN-000462",
-      "QRN-000463",
-      "QRN-000464",
-      "QRN-000465",
-      "QRN-000466"
+      "QRN-000467",
+      "QRN-000468",
+      "QRN-000469",
+      "QRN-000470",
+      "QRN-000471",
+      "QRN-000472",
+      "QRN-000473",
+      "QRN-000474",
+      "QRN-000475",
+      "QRN-000476",
+      "QRN-000477",
+      "QRN-000478",
+      "QRN-000479",
+      "QRN-000480",
+      "QRN-000481",
+      "QRN-000482",
+      "QRN-000483",
+      "QRN-000484",
+      "QRN-000485",
+      "QRN-000486"
     ],
     "needsSubstantiveRemediation": 244,
     "passedForClinicalReleaseThisRun": 0,
-    "nextAuditId": "QRN-000467",
+    "nextAuditId": "QRN-000487",
     "remainingInTargetedTranche": 0,
-    "notes": "Third rewrite tranche 244/244 statically triaged; all 244 require revision/qualified educator review. First bounded curated-traditional runtime batch QRN-000447–QRN-000466 statically triaged; all 20 require revision/educator review. Phase 1 remains active for remaining curated traditional, generated core, NGN interaction/scoring and 36 case-study screens. Counts remain source-guarded; no runtime build in this run.",
-    "needsSubstantiveRemediationThisRun": 4,
+    "notes": "Third rewrite tranche 244/244 statically triaged. Curated traditional source batch 2 statically triaged QRN-000447–QRN-000486 (40/100); all 40 require revision/qualified educator review. Curated records are imported source inputs, not additive runtime inventory. Remaining Phase 1 work includes remaining curated records, generated core, NGN interaction/scoring and all 36 case-study screens. No runtime build or clinical verification in this run.",
+    "needsSubstantiveRemediationThisRun": 20,
     "auditedInTargetedTranche": 244,
     "dispositionCountsToDate": {
       "retain": 0,
@@ -140,14 +140,14 @@
     },
     "curatedTraditionalAudit": {
       "source": "src/curatedQuestionBatch2_100.json (imported by src/questionBank.ts)",
-      "auditedRange": "QRN-000447–QRN-000466",
-      "auditedCount": 20,
+      "auditedRange": "QRN-000447–QRN-000486",
+      "auditedCount": 40,
       "dispositionCounts": {
         "retain": 0,
-        "revise": 20,
+        "revise": 40,
         "replace": 0,
         "retire": 0,
-        "educatorReviewRequired": 20
+        "educatorReviewRequired": 40
       },
       "clinicallyCleared": 0,
       "items": [
@@ -370,10 +370,230 @@
             "Shared source-level issue: item metadata omits an explicit learning objective and Client Needs subcategory; generic summary rationale is repeated across the curated batch."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000467",
+          "topic": "Asthma medication teaching",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario supports moderate persistent asthma follow-up, but rescue use four times weekly suggests control assessment is relevant and the stem instead isolates local steroid adverse effect; confirm candidiasis assessment/treatment and device-specific spacer guidance.",
+            "Generic summary rationale does not explain the item-specific teaching; explicit learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000468",
+          "topic": "Fresh tracheostomy dislodgement",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Fresh (<72-hour) tracheostomy dislodgement is documented and options correctly avoid blind reinsertion; clarify exact oxygenation/ventilation pathway and who performs stoma versus upper-airway support under the local emergency airway protocol.",
+            "Generic summary rationale and missing explicit learning objective/Client Needs metadata."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000469",
+          "topic": "Pulmonary tuberculosis precautions",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Clinical cues strongly support infectious pulmonary TB and airborne precautions; however stem says suspected TB while smear is already positive 4+ and RIPE therapy is listed, so diagnostic/treatment chronology should be aligned.",
+            "Four keyed responses with plus-minus maximum 4 are structurally consistent; protocol-specific respiratory protection and transport guidance still require educator/source review. Generic summary rationale and blueprint metadata absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000470",
+          "topic": "Mechanical ventilation high-pressure alarm",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "High-pressure alarm, coarse rhonchi and desaturation support patient/airway assessment; task does not distinguish secretion obstruction from biting, circuit obstruction or reduced compliance, so one uniquely defensible first action may depend on bedside findings.",
+            "No explicit contingency for immediate ventilatory support if oxygenation deteriorates; generic summary rationale and blueprint metadata absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000471",
+          "topic": "Pneumonia in older adults",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario documents consolidation, hypoxemia and acute confusion, but stem omits the objective lung findings, oxygen saturation and treatment context; align the decision with the full scenario.",
+            "Generic summary rationale; explicit learning objective and Client Needs subcategory absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000472",
+          "topic": "Thoracentesis complication",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario vital signs show SpO2 91% on 2 L, while stem describes a fall from 96% to 88%; the baseline and current values are not reconciled. Scenario already records 1,100 mL removed; define timing relative to the acute event.",
+            "Procedure-stop response is plausible, but specify whether drainage is ongoing and clarify immediate assessment/escalation sequence. Generic summary rationale and blueprint metadata absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000473",
+          "topic": "Cystic fibrosis interventions",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Definite answer-key defect: multiple-response stem asks select all, but correct_response contains only A while the rationale/clinical task support A, B, C and E; scoring maximum is 3 despite four clinically keyed actions. Must be adjudicated and corrected before use.",
+            "Scenario includes airway clearance and pancreatic insufficiency context; answer key/scoring mismatch prevents a defensible scored response. Generic summary rationale and blueprint metadata absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000474",
+          "topic": "Status asthmaticus deterioration",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Stem states PaCO2 rose from 28 to 52 mmHg, but scenario only supplies the current ABG (52 mmHg); the prior value/time is absent. Align the trend evidence and escalation timeline.",
+            "Silent chest, fatigue and hypercapnia support impending ventilatory failure; generic summary rationale and blueprint metadata absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000475",
+          "topic": "Obstructive sleep apnea postoperative care",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "OSA, postoperative opioid exposure and sleep desaturation align with the topic. Clarify sedation/airway severity and when CPAP can safely resume after abdominal surgery; distinguish routine monitoring from urgent rescue response.",
+            "Generic summary rationale and missing explicit objective/Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000476",
+          "topic": "Nicotine patch teaching",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Stem asks whether patch stays on during sleep, but keyed response says follow prescribed schedule without stating when removal is appropriate; product instructions and sleep disturbance history are needed. Avoid presenting smoking/NRT guidance as universal without product/prescriber context.",
+            "Generic summary rationale and missing explicit learning objective/Client Needs metadata."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000477",
+          "topic": "Acute ischemic stroke thrombolysis eligibility",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Major scenario/stem conflict: scenario onset is 55 minutes ago, but stem says 70 minutes; scenario glucose is 118 mg/dL, while stem reports 48 mg/dL. This changes the central decision and must be reconciled before scoring.",
+            "The scenario also lists tenecteplase preparation, while distractor references alteplase; align medication pathway, eligibility workflow and timing. Generic summary rationale and blueprint metadata absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000478",
+          "topic": "Elevated intracranial pressure",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario reports sustained ICP 24 mmHg with CPP 80, but stem adds worsening headache not present in the scenario; include the symptom or remove it. Specify whether interventions are immediate measures versus adjuncts while escalating persistent ICP.",
+            "Three keyed options and plus-minus maximum 3 are structurally aligned; fixed hourly suctioning and Trendelenburg distractors need item-specific rationales. Generic summary rationale and blueprint metadata absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000479",
+          "topic": "Autonomic dysreflexia ordered response",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Severe autonomic dysreflexia and a kinked Foley are coherent; ordered-response content is stored as textual sequence values rather than clearly identified option IDs. Verify compatibility with the runtime ordered-response schema and deterministic sequence scoring.",
+            "Confirm the sequence handles immediate positioning and trigger removal without delaying BP reassessment/treatment; generic summary rationale and blueprint metadata absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000480",
+          "topic": "Generalized tonic-clonic seizure safety",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "During-seizure safety stem is aligned with witnessed generalized tonic-clonic activity. Scenario oxygen desaturation/irregular respirations are not incorporated into the priority rationale; clarify airway support and postictal reassessment without changing the task scope.",
+            "Generic summary rationale and missing explicit objective/Client Needs metadata."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000481",
+          "topic": "Myasthenia gravis respiratory failure",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Major vital/measurement discrepancy: scenario FVC is 11 mL/kg and SpO2 91%, while stem uses FVC 14 mL/kg and SpO2 95%; trend is 24 to 14 in stem but scenario says 28 to 11. Reconcile the respiratory trajectory and urgency.",
+            "Respiratory failure concern is appropriate, but generic summary rationale and missing explicit objective/Client Needs metadata."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000482",
+          "topic": "Guillain-Barre respiratory monitoring",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Ascending weakness, areflexia, CSF and nerve-conduction findings align with Guillain-Barré syndrome; stem does not include the serial respiratory measures ordered in the scenario. Add the actual trend supporting the answer.",
+            "Generic summary rationale and missing explicit learning objective/Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000483",
+          "topic": "Parkinson disease levodopa teaching",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Protein/levodopa teaching is relevant, but scenario emphasizes orthostatic BP drop and peri-procedural admission while stem shifts to delayed onset after a high-protein breakfast; connect the dietary history and medication schedule to the supplied profile.",
+            "Generic summary rationale and missing explicit objective/Client Needs metadata."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000484",
+          "topic": "Meningococcal meningitis precautions",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Suspected meningococcal meningitis and petechial rash support urgent droplet precautions and prompt treatment; orders state blood cultures followed by antibiotics but stem omits whether cultures are already obtained. Clarify sequence without delaying antimicrobials.",
+            "Generic summary rationale and missing explicit objective/Client Needs metadata; confirm isolation duration/organism-specific policy with educator."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000485",
+          "topic": "Subarachnoid hemorrhage nimodipine",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario contains new lethargy and focal arm drift with elevated transcranial Doppler velocity, suggesting an acute deterioration; stem asks only the general prophylactic purpose of nimodipine. The task does not address the urgent new neurologic deficit and is misaligned with the scenario.",
+            "Generic summary rationale and missing explicit objective/Client Needs metadata."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000486",
+          "topic": "Alzheimer disease evening agitation",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Evening agitation and environmental overstimulation fit a sundowning teaching scenario, but acute inpatient behavioral change also requires assessment for delirium, pain, infection, medication effects and unmet needs. The option includes some assessment but scenario/stem should distinguish baseline pattern from acute change.",
+            "Generic summary rationale and missing explicit learning objective/Client Needs metadata."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
         }
       ],
-      "nextAuditId": "QRN-000467",
-      "note": "Static source review only; no clinical approval. IDs are source IDs in the curated batch and must be reconciled against the assembled runtime export before treating this audit as a final published-item count."
+      "nextAuditId": "QRN-000487",
+      "note": "Static source review only; no clinical approval. IDs are curated source IDs imported into the core generator and must be reconciled against assembled runtime IDs; they do not increase runtime count."
     }
   },
   "tracker": {
@@ -398,25 +618,25 @@
     "followUpDraftState": "open-draft"
   },
   "ci": {
-    "commit": "ef129fe23e91ac614ecb0766b2e87ff4ff2c4371",
+    "commit": "b477db6f7e654707b9e7b656501cce5948286c4e",
     "status": "partial-success",
     "checks": [
-      "Feature branch head verified as ef129fe23e91ac614ecb0766b2e87ff4ff2c4371.",
-      "Vercel commit status success (2026-12-04).",
-      "No Actions workflow runs are associated directly with ef129fe23e91ac614ecb0766b2e87ff4ff2c4371 for pull_request or push.",
-      "Latest PR #18 Actions runs report success but were executed against older head 430e46292c2c5b58164ecd29e43d8a6e233c5e75, not current feature head."
+      "Branch head verified by comparing b477db6 with feat/3600-question-bank-expansion; identical, no commits ahead/behind.",
+      "Combined commit status: Vercel success.",
+      "No GitHub Actions workflow runs associated with this exact head for push or pull_request.",
+      "Documentation-only audit update; code/schema tests not rerun. CI is not clinical validation."
     ],
-    "note": "Documentation-only audit update. No code/schema tests rerun. CI success is not clinical validation."
+    "note": "No merge/deployment; no clinical content changed."
   },
   "lastRun": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "newQuestionsAuthored": 0,
     "newQuestionsIntegrated": 0,
     "runtimeInventoryDelta": 0,
     "existingItemsTriaged": 20,
-    "triageRange": "QRN-000447–QRN-000466",
-    "startingBranchHead": "ef129fe23e91ac614ecb0766b2e87ff4ff2c4371",
-    "notes": "Audited first 20 curated traditional source records imported by questionBank.ts. All 20 classified revise and educator-review-required; 0 clinically cleared. Concrete findings recorded per ID. No question content, answer keys, IDs, learner history, learner-pool membership or clinical approval metadata changed."
+    "triageRange": "QRN-000467–QRN-000486",
+    "startingBranchHead": "b477db6f7e654707b9e7b656501cce5948286c4e",
+    "notes": "Audited the next 20 curated traditional source records. All 20 classified revise/educator-review-required; 0 clinically cleared. Findings include answer-key/scoring mismatch in QRN-000473, stroke onset/glucose mismatch in QRN-000477, FVC/SpO2 trend mismatch in QRN-000481, and multiple scenario/stem chronology or task-alignment defects. No clinical content, keys, IDs, learner history, pool membership or review approval metadata changed."
   },
   "nextNetNewCoreIdCandidate": {
     "id": "qrn-0501",
