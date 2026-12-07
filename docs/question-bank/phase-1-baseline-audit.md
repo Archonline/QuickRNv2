@@ -142,3 +142,14 @@ This is a source-level audit of the current main branch and its documented recon
 ## 2026-12-06 — Run 15
 
 Curated traditional source batch 2 is imported into `questionBank.ts`; the source JSON is not an additional runtime segment. Audited QRN-000447–QRN-000466 (20 items): all 20 revise and require educator review; none clinically cleared. Findings include potassium/creatinine inconsistencies in QRN-000459, scenario/stem chronology and vital-sign mismatches in QRN-000465, scoring/interaction and protocol-context questions, and missing explicit learning-objective/Client Needs metadata. See the ledger and `runs/2026-12-06-run-15.md`. Next cursor QRN-000467. Runtime counts remain 600 source-guarded IDs; no net-new additions. Static audit only.
+
+
+
+## 2026-12-07 — Run 16
+
+- Audited curated traditional source IDs QRN-000467–QRN-000486: 20 revise/educator-review-required; 0 retained, replaced, retired or clinically cleared.
+- Cumulative curated traditional audit: 40/100; 40 require revision/educator review; next source cursor QRN-000487.
+- High-priority data/scoring defects: QRN-000473 multiple-response key/scoring mismatch; QRN-000477 scenario/stem onset and glucose conflict; QRN-000481 FVC/SpO2 and trend conflict; QRN-000472 oxygenation/timing mismatch; QRN-000485 scenario deterioration and stem objective mismatch.
+- Shared defects: generic summary rationale, missing item-specific learning objective and Client Needs subcategory. QRN-000479 ordered-response schema/scoring needs verification.
+- Static source triage only. No clinical content, answer keys, IDs, learner history, learner-pool membership or clinical approval records changed.
+- Runtime remains 600 source-guarded unique IDs (500 core + 100 NGN); curated JSON is imported source input, not additive inventory. Booster namespace unassigned.
