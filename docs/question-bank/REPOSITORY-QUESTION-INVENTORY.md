@@ -240,3 +240,13 @@ The highest-value next task is an item-level release audit of the 364 rewritten 
 - First 20 curated source IDs QRN-000447–QRN-000466 statically triaged: 20 revise/educator-review-required; 0 clinically cleared. QRN-000459 has conflicting potassium values and a creatinine unit defect; QRN-000465 has scenario/stem vital-sign and chronology conflicts. Remaining item findings are in the ledger and dated run log.
 - Runtime source guards remain 600 unique IDs (500 core + 100 NGN); replacement records 364; Booster 0, namespace unassigned. No net-new questions.
 - Current-head Vercel success; no Actions run on exact current head. PR #18 Actions success is tied to older workflow head 430e462, not ef129fe. Docs-only change; no code/schema tests rerun.
+
+
+
+## 2026-12-07 Run 16 checkpoint
+- Verified branch HEAD b477db6f7e654707b9e7b656501cce5948286c4e by comparing the branch ref; identical.
+- Curated traditional source batch 2: 40/100 statically audited (QRN-000447–QRN-000486); all 40 revise/educator-review-required; 0 clinically cleared. The 100-record JSON source is imported into the existing core assembly and is not additive inventory.
+- QRN-000473 has a definite multi-response answer-key/scoring mismatch; QRN-000477 has onset/glucose conflicts; QRN-000481 has FVC/SpO2 conflicts. Other per-item findings are in the ledger and Run 16 log.
+- Runtime remains 600 source-guarded unique IDs (500 core + 100 NGN); core credit 600/3,000; Booster 0/600, namespace unassigned; 364 rewrites are replacements.
+- Next curated source cursor QRN-000487. No net-new questions; no clinical content, keys, IDs, learner history or pool membership changed.
+- CI on starting head: Vercel success; no push or pull_request Actions run on exact head. Documentation-only update; no code/schema suite rerun.
