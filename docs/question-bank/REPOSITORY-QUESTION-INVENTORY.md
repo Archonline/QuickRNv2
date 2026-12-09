@@ -1,6 +1,6 @@
 # QuickRNv2 Repository Question Inventory
 
-**Inventory date:** 2026-12-02 (run 12 audit update)
+**Inventory date:** 2026-12-09 (run 11 audit update)
 **Branch inspected:** `feat/3600-question-bank-expansion` at `6257cba896a5e91ae0be94e301bf17e3491ce453`
 **Scope:** source files assembled into the runtime question bank, source-level replacement batches, the separate development examples, and the standalone NGN 300-project archive.
 
@@ -250,3 +250,12 @@ The highest-value next task is an item-level release audit of the 364 rewritten 
 - Runtime remains 600 source-guarded unique IDs (500 core + 100 NGN); core credit 600/3,000; Booster 0/600, namespace unassigned; 364 rewrites are replacements.
 - Next curated source cursor QRN-000487. No net-new questions; no clinical content, keys, IDs, learner history or pool membership changed.
 - CI on starting head: Vercel success; no push or pull_request Actions run on exact head. Documentation-only update; no code/schema suite rerun.
+
+
+## Run 11 checkpoint — 2026-12-09
+
+- Curated traditional source batch 2: 60/100 item-level static audits recorded; all 60 require revision/qualified educator review; none clinically cleared.
+- Latest audited range: QRN-000487–QRN-000506. These source records are already included within the existing 500-item core assembly; they do not add runtime IDs.
+- Runtime count remains source-guarded at 600 unique IDs (500 core + 100 NGN); 364 authored rewrites remain replacements, not net-new inventory.
+- The 3,600-specific Webmaster tracker UI remains absent; the remaining tracker component belongs to the separate NGN 300-draft archive.
+- Phase 1 gate remains active; no net-new authoring or Booster namespace assignment.
