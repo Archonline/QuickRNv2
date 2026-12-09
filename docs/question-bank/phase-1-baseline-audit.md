@@ -153,3 +153,8 @@ Curated traditional source batch 2 is imported into `questionBank.ts`; the sourc
 - Shared defects: generic summary rationale, missing item-specific learning objective and Client Needs subcategory. QRN-000479 ordered-response schema/scoring needs verification.
 - Static source triage only. No clinical content, answer keys, IDs, learner history, learner-pool membership or clinical approval records changed.
 - Runtime remains 600 source-guarded unique IDs (500 core + 100 NGN); curated JSON is imported source input, not additive inventory. Booster namespace unassigned.
+
+
+## Run 11 checkpoint — 2026-12-09
+
+Curated traditional source batch 2 has been statically audited through QRN-000506 (60/100). The 20 records QRN-000487–QRN-000506 are classified revise and educator-review-required. Findings include answer-key/maximum-score mismatches, patient-value/timeline conflicts, task/scenario misalignment, and generic rationales/missing blueprint objectives. No clinical content or answer keys were changed; no clinical approvals were created. Next cursor: QRN-000507. The 600-ID runtime count remains source-guarded and unchanged. This audit is not clinical verification.
