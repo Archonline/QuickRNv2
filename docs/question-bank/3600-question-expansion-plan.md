@@ -285,3 +285,12 @@ At verified starting head `ef129fe23e91ac614ecb0766b2e87ff4ff2c4371`, inspected 
 ## 2026-12-07 — Run 16 checkpoint
 
 Curated traditional batch 2 records QRN-000467–QRN-000486 were statically triaged (20/100); all 20 require revision and qualified educator review, 0 clinically cleared. Notable defects: QRN-000473 answer-key/scoring mismatch (multiple-response key A only despite A/B/C/E content); QRN-000477 scenario/stem onset and glucose conflicts; QRN-000481 FVC/SpO2 conflicts; QRN-000472 oxygenation timeline conflict; QRN-000485 scenario deterioration does not match the general medication-purpose stem. Shared generic summary rationale and missing objective/Client Needs metadata remain. Next cursor QRN-000487. Runtime remains 600 source-guarded unique IDs; curated source inputs are not additive. No clinical content or learner history changed; no net-new authoring. Static triage only.
+
+
+## Run 11 checkpoint — 2026-12-09
+
+- Curated traditional batch 2 statically audited through QRN-000506 (60/100); 60 require revision and qualified educator review; 0 clinically cleared.
+- Latest bounded batch QRN-000487–QRN-000506: 20/20 revise; notable answer-key/scoring mismatches at QRN-000487 and QRN-000493 and clinical-context/timeline conflicts at QRN-000489, QRN-000494, QRN-000499 and QRN-000504.
+- Runtime inventory remains source-guarded at 600 unique IDs (500 core + 100 NGN). Curated source inputs and the 364 replacement records do not increase the count.
+- Phase 1 gate remains active. No net-new core/Booster authoring; Booster namespace remains unassigned.
+- See `docs/question-bank/runs/2026-12-09-run-11.md` and the durable ledger for item-level findings. Static triage is not clinical verification.
