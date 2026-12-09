@@ -1,6 +1,6 @@
 {
   "project": "quickrn-3600",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-09",
   "branch": "feat/3600-question-bank-expansion",
   "sourceOfTruth": "assembled runtime IDs in src/ngnQuestionBank.ts plus source inventory and this ledger",
   "targets": {
@@ -20,7 +20,7 @@
     "replacementRecordsCountAsNetNew": 0,
     "lastVerifiedAt": "2026-12-04",
     "lastVerifiedBranchHead": "a62bac8b39d8ef4f1bce2d5f2acae7f9feddf663",
-    "verificationMethod": "Inspected src/questionBank.ts and src/ngnQuestionBank.ts at starting head a62bac8b39d8ef4f1bce2d5f2acae7f9feddf663; core 500-ID and combined 600-ID uniqueness guards remain. Inspected qrn-0497–qrn-0500 in authoredCoreRewriteBatch3.ts. Source/guard inspection only; no fresh runtime build."
+    "verificationMethod": "Inspected src/questionBank.ts and src/ngnQuestionBank.ts at starting head a62bac8b39d8ef4f1bce2d5f2acae7f9feddf663; core 500-ID and combined 600-ID uniqueness guards remain. Inspected qrn-0497–qrn-0500 in authoredCoreRewriteBatch3.ts. Source/guard inspection only; no fresh runtime build. Latest run re-inspected source assembly and ledger; unique count remains source-guarded, not freshly runtime-executed."
   },
   "clinicalReview": {
     "confirmedClinicallyVerified": 0,
@@ -35,32 +35,32 @@
     "targetedRewriteTrancheSize": 244,
     "inspectedThisRun": 20,
     "inspectedIds": [
-      "QRN-000467",
-      "QRN-000468",
-      "QRN-000469",
-      "QRN-000470",
-      "QRN-000471",
-      "QRN-000472",
-      "QRN-000473",
-      "QRN-000474",
-      "QRN-000475",
-      "QRN-000476",
-      "QRN-000477",
-      "QRN-000478",
-      "QRN-000479",
-      "QRN-000480",
-      "QRN-000481",
-      "QRN-000482",
-      "QRN-000483",
-      "QRN-000484",
-      "QRN-000485",
-      "QRN-000486"
+      "QRN-000487",
+      "QRN-000488",
+      "QRN-000489",
+      "QRN-000490",
+      "QRN-000491",
+      "QRN-000492",
+      "QRN-000493",
+      "QRN-000494",
+      "QRN-000495",
+      "QRN-000496",
+      "QRN-000497",
+      "QRN-000498",
+      "QRN-000499",
+      "QRN-000500",
+      "QRN-000501",
+      "QRN-000502",
+      "QRN-000503",
+      "QRN-000504",
+      "QRN-000505",
+      "QRN-000506"
     ],
     "needsSubstantiveRemediation": 244,
     "passedForClinicalReleaseThisRun": 0,
-    "nextAuditId": "QRN-000487",
+    "nextAuditId": "QRN-000507",
     "remainingInTargetedTranche": 0,
-    "notes": "Third rewrite tranche 244/244 statically triaged. Curated traditional source batch 2 statically triaged QRN-000447–QRN-000486 (40/100); all 40 require revision/qualified educator review. Curated records are imported source inputs, not additive runtime inventory. Remaining Phase 1 work includes remaining curated records, generated core, NGN interaction/scoring and all 36 case-study screens. No runtime build or clinical verification in this run.",
+    "notes": "Third rewrite tranche 244/244 statically triaged. Curated traditional source batch 2 statically triaged QRN-000447–QRN-000506 (60/100); all 60 require revision/qualified educator review; 0 clinically cleared. Curated records are imported source inputs, not additive runtime inventory. Remaining Phase 1 work includes 40 curated records, remaining/generated core audit, NGN interaction/scoring and all 36 case-study screens. Static review is not clinical verification.",
     "needsSubstantiveRemediationThisRun": 20,
     "auditedInTargetedTranche": 244,
     "dispositionCountsToDate": {
@@ -71,68 +71,241 @@
       "educatorReviewRequired": 244
     },
     "lastAuditBatch": {
-      "date": "2026-12-04",
-      "range": "qrn-0497–qrn-0500",
-      "inspected": 4,
+      "date": "2026-12-09",
+      "range": "QRN-000487–QRN-000506",
+      "inspected": 20,
       "dispositionCounts": {
         "retain": 0,
-        "revise": 4,
+        "revise": 20,
         "replace": 0,
         "retire": 0,
-        "educatorReviewRequired": 4
+        "educatorReviewRequired": 20
       },
       "commonFindings": [
-        "Missing topic-specific context for thyroidectomy airway, UAP delegation, LPN assignment and sedative-related fall decisions.",
-        "Unrelated or competing urgent findings include oliguria/hyperkalemia, hypotension/bleeding, severe hyponatremia with seizure, and respiratory acidosis/somnolence.",
-        "Generic stem, answer options and rationales do not test the named decision; structural answer/rationale alignment is not clinical validation.",
-        "All four are single-response; NGN interaction/scoring checks do not apply. Generated/not-clinically-verified/draft metadata and empty references remain unchanged."
+        "Multiple-response key/maximum-score mismatches (QRN-000487, QRN-000493).",
+        "Conflicting patient values/timelines or mismatched clinical contexts (QRN-000489, QRN-000493, QRN-000494, QRN-000499, QRN-000500, QRN-000504).",
+        "Urgency and task focus do not consistently use the scenario's highest-risk findings (QRN-000491, QRN-000492, QRN-000503, QRN-000506).",
+        "Ordered-response and multiple-response scoring/renderer compatibility requires verification (QRN-000502, QRN-000505).",
+        "Generic rationales and missing objective/Client Needs subcategory recur across the source."
       ],
       "items": [
         {
-          "id": "qrn-0497",
-          "topic": "Post-thyroidectomy stridor priority",
+          "id": "qrn-000487",
+          "topic": "Multiple sclerosis",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "No recent thyroid surgery, postoperative timing, neck/voice assessment, stridor or airway findings are documented.",
-            "The 79-year-old client has oliguria and potassium 6.2 mEq/L with peaked T waves, competing with the airway topic without explanation.",
-            "Generic stem/options/rationale do not test a post-thyroidectomy airway decision; specific learning objective and Client Needs subcategory are absent."
+            "Multiple-response key contains A/B/C/E (four selections) while plus_minus max_points is 3; rationale supports all four. Verify scoring contract and key before correction.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-0498",
-          "topic": "UAP delegation limits",
+          "id": "qrn-000488",
+          "topic": "Lumbar puncture",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "No delegated task, UAP competency, supervision plan or client-stability context is provided.",
-            "Hypotension with tachycardia and gross hematuria/INR elevation compete with an unspecified delegation question.",
-            "Options are generic deterioration responses, not concrete delegation alternatives; no specific delegation objective or Client Needs subcategory."
+            "Positional headache is coherent with post-dural-puncture headache; conservative initial plan is plausible, but evidence for hydration/bed-rest wording and escalation threshold needs source/educator review.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-0499",
-          "topic": "LPN assignment boundaries",
+          "id": "qrn-000489",
+          "topic": "DKA",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "No jurisdiction, LPN assignment, task list, acuity comparison or scope boundary is described.",
-            "Fever, hypotension and sodium 118 mEq/L with a new seizure create urgent competing problems not linked to an assignment decision.",
-            "Generic options do not test scope/assignment boundaries; no item-specific learning objective or Client Needs subcategory."
+            "Scenario glucose 540 mg/dL while stem uses 520 mg/dL; potassium 3.1 makes insulin-hold decision central. Reconcile patient value and protocol threshold/source.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-0500",
-          "topic": "Fall after sedative",
+          "id": "qrn-000490",
+          "topic": "Thyroid storm",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "No sedative name, dose, administration time, fall event, mobility status or fall-risk assessment is provided.",
-            "Respiratory acidosis and increasing somnolence are urgent competing findings not reconciled with the stated fall topic.",
-            "Options/rationales are generic deterioration statements rather than concrete post-sedative fall-prevention or post-fall decisions; objective and Client Needs subcategory absent."
+            "PTU-before-iodine rationale is broadly aligned; verify exact sequence/timing and whether PTU is the intended thionamide in this case; major trauma trigger is not integrated into task.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000491",
+          "topic": "Addisonian crisis",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario depicts shock, hyperkalemia with ECG changes and hypoglycemia, but stem only asks diagnostic lab pattern; urgent treatment priorities are not tested.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000492",
+          "topic": "SIADH",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Severe symptomatic hyponatremia with hypertonic saline; no explicit chronicity or correction target. Rationale omits numeric safe-correction limits and monitoring context; educator/source review required.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000493",
+          "topic": "Post-thyroidectomy care",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Three keyed responses A/B/C but plus_minus max_points 4; one unsupported point. Stem says four hours post-op while scenario says six hours; reconcile timeline.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000494",
+          "topic": "Diabetes insipidus",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario urine output 450 mL/hr and sodium 152; stem uses 700 mL/hr and sodium 154. Reconcile measurements and timeline; avoid implying treatment before volume assessment.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000495",
+          "topic": "AKI with hyperkalemia",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "ECG toxicity and calcium-first task are aligned; verify calcium formulation/dose/order context and subsequent potassium-shift/removal sequence.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000496",
+          "topic": "Hemodialysis access care",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Four keyed responses with max_points 4 are structurally consistent; confirm assessment frequency and access-protection language against local policy; stem omits pneumonia/antibiotic context.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000497",
+          "topic": "Peritoneal dialysis",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Cloudy effluent, abdominal pain, fever and neutrophilic effluent suggest peritonitis; verify culture collection and antibiotic timing relative to specimen collection and ongoing exchanges.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000498",
+          "topic": "TURP",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Post-TURP catheter/irrigation scenario requires explicit drainage, clot and bladder-distention findings; ensure action is tied to current assessment rather than generic catheter teaching.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000499",
+          "topic": "Acid-base balance",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario vomiting suggests metabolic alkalosis, while stem presents COPD/respiratory acidosis with pH 7.29; patient context and tested diagnosis conflict.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000500",
+          "topic": "Hypomagnesemia",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Magnesium value differs between scenario and stem (1.0 vs 1.1 mg/dL); reconcile result and verify ECG/neuromuscular manifestations and replacement context.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000501",
+          "topic": "Hepatic encephalopathy",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Clarify whether the question tests lactulose administration, titration or response; include stool-frequency/mental-status trend and avoid unsupported dose adjustment.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000502",
+          "topic": "Acute pancreatitis",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario and stem need alignment on feeding/resuscitation phase; multiple-response key and plus-minus scoring require option-by-option and renderer verification.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000503",
+          "topic": "Esophageal variceal bleeding",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "High-risk bleed requires explicit hemodynamic/airway status and chronology; reconcile stabilization, vasoactive therapy, antibiotic and endoscopy orders.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000504",
+          "topic": "Ostomy care",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario says postoperative day 2 while stem says eight hours after surgery; expected stoma findings and teaching depend on postoperative timing.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000505",
+          "topic": "Blood transfusion reaction",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Ordered-response sequence must be checked against renderer schema; stop transfusion, maintain access with appropriate fluid/tubing, assess and notify sequence needs unambiguous scoring.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000506",
+          "topic": "Neutropenia",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Clarify chemotherapy phase, ANC value/trend and fever threshold; ensure isolation/protective precautions and urgent febrile-neutropenia escalation are not conflated.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         }
@@ -140,14 +313,14 @@
     },
     "curatedTraditionalAudit": {
       "source": "src/curatedQuestionBatch2_100.json (imported by src/questionBank.ts)",
-      "auditedRange": "QRN-000447–QRN-000486",
-      "auditedCount": 40,
+      "auditedRange": "QRN-000447–QRN-000506",
+      "auditedCount": 60,
       "dispositionCounts": {
         "retain": 0,
-        "revise": 40,
+        "revise": 60,
         "replace": 0,
         "retire": 0,
-        "educatorReviewRequired": 40
+        "educatorReviewRequired": 60
       },
       "clinicallyCleared": 0,
       "items": [
@@ -590,10 +763,228 @@
             "Generic summary rationale and missing explicit learning objective/Client Needs metadata."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000487",
+          "topic": "Multiple sclerosis",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Multiple-response key contains A/B/C/E (four selections) while plus_minus max_points is 3; rationale supports all four. Verify scoring contract and key before correction.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000488",
+          "topic": "Lumbar puncture",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Positional headache is coherent with post-dural-puncture headache; conservative initial plan is plausible, but evidence for hydration/bed-rest wording and escalation threshold needs source/educator review.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000489",
+          "topic": "DKA",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario glucose 540 mg/dL while stem uses 520 mg/dL; potassium 3.1 makes insulin-hold decision central. Reconcile patient value and protocol threshold/source.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000490",
+          "topic": "Thyroid storm",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "PTU-before-iodine rationale is broadly aligned; verify exact sequence/timing and whether PTU is the intended thionamide in this case; major trauma trigger is not integrated into task.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000491",
+          "topic": "Addisonian crisis",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario depicts shock, hyperkalemia with ECG changes and hypoglycemia, but stem only asks diagnostic lab pattern; urgent treatment priorities are not tested.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000492",
+          "topic": "SIADH",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Severe symptomatic hyponatremia with hypertonic saline; no explicit chronicity or correction target. Rationale omits numeric safe-correction limits and monitoring context; educator/source review required.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000493",
+          "topic": "Post-thyroidectomy care",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Three keyed responses A/B/C but plus_minus max_points 4; one unsupported point. Stem says four hours post-op while scenario says six hours; reconcile timeline.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000494",
+          "topic": "Diabetes insipidus",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario urine output 450 mL/hr and sodium 152; stem uses 700 mL/hr and sodium 154. Reconcile measurements and timeline; avoid implying treatment before volume assessment.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000495",
+          "topic": "AKI with hyperkalemia",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "ECG toxicity and calcium-first task are aligned; verify calcium formulation/dose/order context and subsequent potassium-shift/removal sequence.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000496",
+          "topic": "Hemodialysis access care",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Four keyed responses with max_points 4 are structurally consistent; confirm assessment frequency and access-protection language against local policy; stem omits pneumonia/antibiotic context.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000497",
+          "topic": "Peritoneal dialysis",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Cloudy effluent, abdominal pain, fever and neutrophilic effluent suggest peritonitis; verify culture collection and antibiotic timing relative to specimen collection and ongoing exchanges.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000498",
+          "topic": "TURP",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Post-TURP catheter/irrigation scenario requires explicit drainage, clot and bladder-distention findings; ensure action is tied to current assessment rather than generic catheter teaching.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000499",
+          "topic": "Acid-base balance",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario vomiting suggests metabolic alkalosis, while stem presents COPD/respiratory acidosis with pH 7.29; patient context and tested diagnosis conflict.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000500",
+          "topic": "Hypomagnesemia",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Magnesium value differs between scenario and stem (1.0 vs 1.1 mg/dL); reconcile result and verify ECG/neuromuscular manifestations and replacement context.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000501",
+          "topic": "Hepatic encephalopathy",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Clarify whether the question tests lactulose administration, titration or response; include stool-frequency/mental-status trend and avoid unsupported dose adjustment.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000502",
+          "topic": "Acute pancreatitis",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario and stem need alignment on feeding/resuscitation phase; multiple-response key and plus-minus scoring require option-by-option and renderer verification.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000503",
+          "topic": "Esophageal variceal bleeding",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "High-risk bleed requires explicit hemodynamic/airway status and chronology; reconcile stabilization, vasoactive therapy, antibiotic and endoscopy orders.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000504",
+          "topic": "Ostomy care",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario says postoperative day 2 while stem says eight hours after surgery; expected stoma findings and teaching depend on postoperative timing.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000505",
+          "topic": "Blood transfusion reaction",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Ordered-response sequence must be checked against renderer schema; stop transfusion, maintain access with appropriate fluid/tubing, assess and notify sequence needs unambiguous scoring.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000506",
+          "topic": "Neutropenia",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Clarify chemotherapy phase, ANC value/trend and fever threshold; ensure isolation/protective precautions and urgent febrile-neutropenia escalation are not conflated.",
+            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
         }
-      ],
-      "nextAuditId": "QRN-000487",
-      "note": "Static source review only; no clinical approval. IDs are curated source IDs imported into the core generator and must be reconciled against assembled runtime IDs; they do not increase runtime count."
+      ]
     }
   },
   "tracker": {
