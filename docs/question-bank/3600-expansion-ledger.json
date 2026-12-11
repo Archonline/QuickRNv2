@@ -1,6 +1,6 @@
 {
   "project": "quickrn-3600",
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-11",
   "branch": "feat/3600-question-bank-expansion",
   "sourceOfTruth": "assembled runtime IDs in src/ngnQuestionBank.ts plus source inventory and this ledger",
   "targets": {
@@ -18,9 +18,9 @@
     "netNewBoosterRequired": 600,
     "replacementRecordsIntegrated": 364,
     "replacementRecordsCountAsNetNew": 0,
-    "lastVerifiedAt": "2026-12-04",
-    "lastVerifiedBranchHead": "a62bac8b39d8ef4f1bce2d5f2acae7f9feddf663",
-    "verificationMethod": "Inspected src/questionBank.ts and src/ngnQuestionBank.ts at starting head a62bac8b39d8ef4f1bce2d5f2acae7f9feddf663; core 500-ID and combined 600-ID uniqueness guards remain. Inspected qrn-0497–qrn-0500 in authoredCoreRewriteBatch3.ts. Source/guard inspection only; no fresh runtime build. Latest run re-inspected source assembly and ledger; unique count remains source-guarded, not freshly runtime-executed."
+    "lastVerifiedAt": "2026-12-11",
+    "lastVerifiedBranchHead": "eabe060fbb9ade7fd92cdbc096f6dfe284291f29",
+    "verificationMethod": "At branch head eabe060fbb9ade7fd92cdbc096f6dfe284291f29, inspected src/questionBank.ts (500 core entries and 500-ID guard), src/ngnQuestionBank.ts (100 NGN extension and combined 600-ID guard), and curated source imports. Source-level confirmation only; no fresh runtime execution/build in this run. Curated JSON records are imported inputs and do not add runtime IDs."
   },
   "clinicalReview": {
     "confirmedClinicallyVerified": 0,
@@ -58,9 +58,9 @@
     ],
     "needsSubstantiveRemediation": 244,
     "passedForClinicalReleaseThisRun": 0,
-    "nextAuditId": "QRN-000507",
+    "nextAuditId": "QRN-000527",
     "remainingInTargetedTranche": 0,
-    "notes": "Third rewrite tranche 244/244 statically triaged. Curated traditional source batch 2 statically triaged QRN-000447–QRN-000506 (60/100); all 60 require revision/qualified educator review; 0 clinically cleared. Curated records are imported source inputs, not additive runtime inventory. Remaining Phase 1 work includes 40 curated records, remaining/generated core audit, NGN interaction/scoring and all 36 case-study screens. Static review is not clinical verification.",
+    "notes": "Third rewrite tranche 244/244 statically triaged. Curated traditional source batch 2 statically triaged QRN-000447–QRN-000526 (80/100); all 80 require revision/qualified educator review; 0 clinically cleared. Curated records are imported source inputs, not additive runtime inventory. Remaining Phase 1 work includes final 20 curated records, remaining/generated core audit, NGN interaction/scoring and all 36 case-study screens. Static review is not clinical verification.",
     "needsSubstantiveRemediationThisRun": 20,
     "auditedInTargetedTranche": 244,
     "dispositionCountsToDate": {
@@ -313,14 +313,14 @@
     },
     "curatedTraditionalAudit": {
       "source": "src/curatedQuestionBatch2_100.json (imported by src/questionBank.ts)",
-      "auditedRange": "QRN-000447–QRN-000506",
-      "auditedCount": 60,
+      "auditedRange": "QRN-000447–QRN-000526",
+      "auditedCount": 80,
       "dispositionCounts": {
         "retain": 0,
-        "revise": 60,
+        "revise": 80,
         "replace": 0,
         "retire": 0,
-        "educatorReviewRequired": 60
+        "educatorReviewRequired": 80
       },
       "clinicallyCleared": 0,
       "items": [
@@ -983,6 +983,467 @@
             "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000507",
+          "topic": "Tumor Lysis Syndrome",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "The scenario has a coherent post-chemotherapy TLS profile (K 6.2, phosphate 7.4, uric acid 14.2, calcium 7.1, creatinine 2.3); the key and biochemical-pattern rationale align. However, the task is recognition-level despite advanced case data and the summary rationale is generic. Add item-specific synthesis of the laboratory pattern and distinguish urgent hyperkalemia/AKI implications; educator review for treatment priorities.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000508",
+          "topic": "Sickle Cell Vaso-Occlusive Crisis",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Stem SpO2 is 93% while scenario records 94%; reconcile the oxygenation value. Cool extremities are unexplained and may suggest perfusion compromise beyond uncomplicated vaso-occlusive pain. Confirm hydration plan against volume status and ensure acute chest surveillance is explicit; answer is plausible but needs clinical review.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000509",
+          "topic": "Acute Compartment Syndrome",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario and stem support compartment syndrome after tibial fixation (pain out of proportion, passive-stretch pain, tense compartment); preserved pulses do not exclude it. Option A combines urgent escalation and limb positioning with pressure assessment/fasciotomy preparation; verify exact escalation/pressure-measurement workflow and whether cast release is an immediate protocol action.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000510",
+          "topic": "Major Burn Resuscitation",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Calculation is internally correct: 4 × 80 × 40 = 12,800 mL/24 h; half in first 8 h = 800 mL/h when arrival is immediately after injury. Hoarseness and singed nasal hairs signal possible inhalation injury/airway threat, which is not addressed or acknowledged by the calculation task; ensure the item does not imply fluid calculation outranks airway assessment.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000511",
+          "topic": "Medication Dosage Calculation",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Concentration and rate are mathematically consistent (4,000 mcg/250 mL = 16 mcg/mL; 8 mcg/min = 30 mL/h). Septic-shock context is coherent. Verify institutional concentration/order conventions and include a specific pump/line safety context; current task assesses calculation rather than titration or response.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000512",
+          "topic": "Vancomycin Administration",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Flushing/pruritus during infusion with stable BP and no airway findings supports a rate-related infusion reaction rather than anaphylaxis. Stem and key align. Verify restart/infusion-rate instructions and allergy documentation against current local policy; the scenario says infusion over 90–120 min but does not state actual rate.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000513",
+          "topic": "Aminoglycoside Toxicity",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario creatinine is 1.9 mg/dL from 0.9, while stem states 1.6 from 0.8; reconcile renal trend. Trough 3.2 mcg/mL is elevated for many gentamicin regimens, but target depends on dosing strategy; specify regimen-specific target/source. Key A/B/C is clinically plausible; confirm response/scoring contract.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000514",
+          "topic": "Opioid Overdose & Naloxone",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario describes current unarousable state, RR 6 and SpO2 84%, but stem jumps forward to a post-naloxone recovery without documenting naloxone administration, response, timing or recurrent sedation. Add the missing treatment/time-course data so monitoring rationale is anchored to the presented case.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000515",
+          "topic": "Potassium Chloride IV Administration",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Core safety principle and key are correct. Scenario's existing order is 40 mEq in 1,000 mL at 125 mL/h, while stem asks about a separate 10-mEq IV order; distinguish the new order from the running infusion and include actual urine output/renal clearance before administration.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000516",
+          "topic": "ACE Inhibitors",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Dry cough after lisinopril with clear lungs and no infection is consistent with ACE-inhibitor cough; key and mechanism align. Clarify that any switch is prescriber-directed and evaluate alternative causes if symptoms change. The item is relatively direct and needs stronger application to medication management/monitoring for the intended difficulty.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000517",
+          "topic": "Phenytoin Therapy",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Four keyed selections A/B/C/E are plausible, but pregnancy/contraception counseling is broad and should be individualized; avoid implying phenytoin invariably makes all hormonal contraception ineffective without specifying interaction context. The case has mild gingival hyperplasia but the task does not ask the learner to address it. Validate select-all scoring and distractor rationale alignment.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000518",
+          "topic": "Lithium Toxicity",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario supports toxicity (level 2.4, GI fluid loss, tremor, ataxia, dysarthria, creatinine rise) and thiazide interaction. Stem omits the actual lithium level and neurologic manifestations that make this a high-risk case; add the key data or narrow the question to mechanism. Ensure management priority for symptomatic toxicity is not obscured by a mechanism-only task.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000519",
+          "topic": "Total Parenteral Nutrition",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario says the replacement bag is delayed 45 minutes, while stem says 90 minutes; reconcile timing. The key relies on an ordered dextrose-containing bridge, but provider orders shown do not include a specific bridge solution/rate. Add an explicit protocol/order and glucose-monitoring context rather than assuming an unspecified prescription.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000520",
+          "topic": "Allopurinol & Gout",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Rash with fever is a high-risk possible severe cutaneous adverse reaction; key to stop medication and obtain urgent assessment is aligned. Specify emergency escalation for mucosal lesions, blistering, facial edema or systemic symptoms and clarify prescriber/urgent-care pathway.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000521",
+          "topic": "Magnesium Sulfate Toxicity",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario RR is 10/min and urine output 18 mL/h; stem changes these to RR 8/min and 20 mL/h. Reconcile measurements and time point. Magnesium 8.9 mg/dL is slightly above stated therapeutic range; absent reflexes/respiratory depression/oliguria are more important toxicity cues. Verify calcium gluconate order, dose and administration context.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000522",
+          "topic": "Clozapine Monitoring",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Fever, sore throat and malaise with pending CBC/ANC support urgent neutropenia evaluation. Stem adds mouth ulcers not present in the scenario; reconcile findings. Specify ANC result/status or clearly frame the immediate action while awaiting stat result; verify current clozapine monitoring/dispensing requirements.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000523",
+          "topic": "Fetal Heart Rate Decelerations",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario describes abrupt variable decelerations after artificial rupture of membranes and oxytocin infusion; key to reposition and assess for cord prolapse is plausible. Stem changes baseline nadir from 95 to 90/min and omits contraction pattern/oxytocin details; align tracing and context. Define when to stop oxytocin/escalate if decelerations persist.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000524",
+          "topic": "Postpartum Hemorrhage",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario QBL 850 mL with tachycardia/hypotension and boggy displaced uterus suggests clinically significant bleeding/atony; stem changes BP/HR slightly. Reconcile values and state cumulative loss/time. The key includes fundal massage and bladder assessment; ensure simultaneous hemorrhage protocol/escalation and uterotonic contraindication checks are addressed.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000525",
+          "topic": "Preeclampsia & HELLP Syndrome",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario has severe-range BP, RUQ pain, thrombocytopenia, elevated transaminases/LDH and schistocytes; key A/B/C/E is plausible. The stem describes falling platelets but only one platelet value is supplied; add trend if that wording remains. Confirm partial-credit scoring and item-specific rationales for all selected actions.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000526",
+          "topic": "Placenta Previa vs. Abruptio Placentae",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Painless bright-red bleeding, soft nontender uterus and unknown placental location support avoiding digital vaginal examination until previa is excluded. Stem and scenario align. Clarify that ultrasound and maternal/fetal assessment proceed; item is a direct safety recall and needs a more complex application task if labeled hard.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        }
+      ]
+    },
+    "lastCuratedTraditionalAuditBatch": {
+      "date": "2026-12-11",
+      "range": "QRN-000507–QRN-000526",
+      "inspected": 20,
+      "dispositionCounts": {
+        "retain": 0,
+        "revise": 20,
+        "replace": 0,
+        "retire": 0,
+        "educatorReviewRequired": 20
+      },
+      "commonFindings": [
+        "Scenario/stem value or timeline mismatches: QRN-000508, QRN-000513, QRN-000514, QRN-000519, QRN-000521, QRN-000522, QRN-000523, QRN-000524.",
+        "High-risk competing cue not addressed in task: possible inhalation injury/airway threat in burn calculation QRN-000510; symptomatic lithium toxicity context underused in QRN-000518.",
+        "Order/protocol/renderer evidence needs specificity: QRN-000509, QRN-000511, QRN-000512, QRN-000515, QRN-000517, QRN-000519, QRN-000525.",
+        "Direct recall or mechanism-only tasks are less demanding than the scenario/difficulty label suggests: QRN-000507, QRN-000516, QRN-000518, QRN-000520, QRN-000526.",
+        "Generic summary rationale and missing item-specific learning objective/Client Needs subcategory recur across the batch."
+      ],
+      "items": [
+        {
+          "id": "qrn-000507",
+          "topic": "Tumor Lysis Syndrome",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "The scenario has a coherent post-chemotherapy TLS profile (K 6.2, phosphate 7.4, uric acid 14.2, calcium 7.1, creatinine 2.3); the key and biochemical-pattern rationale align. However, the task is recognition-level despite advanced case data and the summary rationale is generic. Add item-specific synthesis of the laboratory pattern and distinguish urgent hyperkalemia/AKI implications; educator review for treatment priorities.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000508",
+          "topic": "Sickle Cell Vaso-Occlusive Crisis",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Stem SpO2 is 93% while scenario records 94%; reconcile the oxygenation value. Cool extremities are unexplained and may suggest perfusion compromise beyond uncomplicated vaso-occlusive pain. Confirm hydration plan against volume status and ensure acute chest surveillance is explicit; answer is plausible but needs clinical review.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000509",
+          "topic": "Acute Compartment Syndrome",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario and stem support compartment syndrome after tibial fixation (pain out of proportion, passive-stretch pain, tense compartment); preserved pulses do not exclude it. Option A combines urgent escalation and limb positioning with pressure assessment/fasciotomy preparation; verify exact escalation/pressure-measurement workflow and whether cast release is an immediate protocol action.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000510",
+          "topic": "Major Burn Resuscitation",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Calculation is internally correct: 4 × 80 × 40 = 12,800 mL/24 h; half in first 8 h = 800 mL/h when arrival is immediately after injury. Hoarseness and singed nasal hairs signal possible inhalation injury/airway threat, which is not addressed or acknowledged by the calculation task; ensure the item does not imply fluid calculation outranks airway assessment.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000511",
+          "topic": "Medication Dosage Calculation",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Concentration and rate are mathematically consistent (4,000 mcg/250 mL = 16 mcg/mL; 8 mcg/min = 30 mL/h). Septic-shock context is coherent. Verify institutional concentration/order conventions and include a specific pump/line safety context; current task assesses calculation rather than titration or response.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000512",
+          "topic": "Vancomycin Administration",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Flushing/pruritus during infusion with stable BP and no airway findings supports a rate-related infusion reaction rather than anaphylaxis. Stem and key align. Verify restart/infusion-rate instructions and allergy documentation against current local policy; the scenario says infusion over 90–120 min but does not state actual rate.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000513",
+          "topic": "Aminoglycoside Toxicity",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario creatinine is 1.9 mg/dL from 0.9, while stem states 1.6 from 0.8; reconcile renal trend. Trough 3.2 mcg/mL is elevated for many gentamicin regimens, but target depends on dosing strategy; specify regimen-specific target/source. Key A/B/C is clinically plausible; confirm response/scoring contract.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000514",
+          "topic": "Opioid Overdose & Naloxone",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario describes current unarousable state, RR 6 and SpO2 84%, but stem jumps forward to a post-naloxone recovery without documenting naloxone administration, response, timing or recurrent sedation. Add the missing treatment/time-course data so monitoring rationale is anchored to the presented case.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000515",
+          "topic": "Potassium Chloride IV Administration",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Core safety principle and key are correct. Scenario's existing order is 40 mEq in 1,000 mL at 125 mL/h, while stem asks about a separate 10-mEq IV order; distinguish the new order from the running infusion and include actual urine output/renal clearance before administration.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000516",
+          "topic": "ACE Inhibitors",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Dry cough after lisinopril with clear lungs and no infection is consistent with ACE-inhibitor cough; key and mechanism align. Clarify that any switch is prescriber-directed and evaluate alternative causes if symptoms change. The item is relatively direct and needs stronger application to medication management/monitoring for the intended difficulty.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000517",
+          "topic": "Phenytoin Therapy",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Four keyed selections A/B/C/E are plausible, but pregnancy/contraception counseling is broad and should be individualized; avoid implying phenytoin invariably makes all hormonal contraception ineffective without specifying interaction context. The case has mild gingival hyperplasia but the task does not ask the learner to address it. Validate select-all scoring and distractor rationale alignment.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000518",
+          "topic": "Lithium Toxicity",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario supports toxicity (level 2.4, GI fluid loss, tremor, ataxia, dysarthria, creatinine rise) and thiazide interaction. Stem omits the actual lithium level and neurologic manifestations that make this a high-risk case; add the key data or narrow the question to mechanism. Ensure management priority for symptomatic toxicity is not obscured by a mechanism-only task.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000519",
+          "topic": "Total Parenteral Nutrition",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario says the replacement bag is delayed 45 minutes, while stem says 90 minutes; reconcile timing. The key relies on an ordered dextrose-containing bridge, but provider orders shown do not include a specific bridge solution/rate. Add an explicit protocol/order and glucose-monitoring context rather than assuming an unspecified prescription.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000520",
+          "topic": "Allopurinol & Gout",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Rash with fever is a high-risk possible severe cutaneous adverse reaction; key to stop medication and obtain urgent assessment is aligned. Specify emergency escalation for mucosal lesions, blistering, facial edema or systemic symptoms and clarify prescriber/urgent-care pathway.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000521",
+          "topic": "Magnesium Sulfate Toxicity",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario RR is 10/min and urine output 18 mL/h; stem changes these to RR 8/min and 20 mL/h. Reconcile measurements and time point. Magnesium 8.9 mg/dL is slightly above stated therapeutic range; absent reflexes/respiratory depression/oliguria are more important toxicity cues. Verify calcium gluconate order, dose and administration context.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000522",
+          "topic": "Clozapine Monitoring",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Fever, sore throat and malaise with pending CBC/ANC support urgent neutropenia evaluation. Stem adds mouth ulcers not present in the scenario; reconcile findings. Specify ANC result/status or clearly frame the immediate action while awaiting stat result; verify current clozapine monitoring/dispensing requirements.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000523",
+          "topic": "Fetal Heart Rate Decelerations",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario describes abrupt variable decelerations after artificial rupture of membranes and oxytocin infusion; key to reposition and assess for cord prolapse is plausible. Stem changes baseline nadir from 95 to 90/min and omits contraction pattern/oxytocin details; align tracing and context. Define when to stop oxytocin/escalate if decelerations persist.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000524",
+          "topic": "Postpartum Hemorrhage",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario QBL 850 mL with tachycardia/hypotension and boggy displaced uterus suggests clinically significant bleeding/atony; stem changes BP/HR slightly. Reconcile values and state cumulative loss/time. The key includes fundal massage and bladder assessment; ensure simultaneous hemorrhage protocol/escalation and uterotonic contraindication checks are addressed.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000525",
+          "topic": "Preeclampsia & HELLP Syndrome",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario has severe-range BP, RUQ pain, thrombocytopenia, elevated transaminases/LDH and schistocytes; key A/B/C/E is plausible. The stem describes falling platelets but only one platelet value is supplied; add trend if that wording remains. Confirm partial-credit scoring and item-specific rationales for all selected actions.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000526",
+          "topic": "Placenta Previa vs. Abruptio Placentae",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Painless bright-red bleeding, soft nontender uterus and unknown placental location support avoiding digital vaginal examination until previa is excluded. Stem and scenario align. Clarify that ultrasound and maternal/fetal assessment proceed; item is a direct safety recall and needs a more complex application task if labeled hard.",
+            "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
         }
       ]
     }
@@ -993,7 +1454,7 @@
     "removalCommit": "7c453b58b5dc9b0115afa71d3b29f793b2df541a",
     "remainingWebmasterTracker": "src/QuestionGenerationTracker.tsx",
     "remainingTrackerScope": "separate NGN 300-draft archive only; not the 3,600 tracker",
-    "lastInspectedAt": "2026-12-04",
+    "lastInspectedAt": "2026-12-11",
     "uiTrackerExists": false,
     "ngnManifest": "src/question-batches/ngn/manifest.json",
     "ngnManifestScope": "separate NGN 300-draft archive only; excluded from 3,600 runtime counts"
@@ -1009,25 +1470,25 @@
     "followUpDraftState": "open-draft"
   },
   "ci": {
-    "commit": "b477db6f7e654707b9e7b656501cce5948286c4e",
+    "commit": "eabe060fbb9ade7fd92cdbc096f6dfe284291f29",
     "status": "partial-success",
     "checks": [
-      "Branch head verified by comparing b477db6 with feat/3600-question-bank-expansion; identical, no commits ahead/behind.",
-      "Combined commit status: Vercel success.",
-      "No GitHub Actions workflow runs associated with this exact head for push or pull_request.",
-      "Documentation-only audit update; code/schema tests not rerun. CI is not clinical validation."
+      "Branch ref verified at eabe060fbb9ade7fd92cdbc096f6dfe284291f29.",
+      "Vercel deployment status success on this exact head (2026-12-09).",
+      "No GitHub Actions push workflow runs associated with this exact head.",
+      "No code/schema files changed in this audit; code/test/browser/build suites were not rerun. CI is not clinical validation."
     ],
-    "note": "No merge/deployment; no clinical content changed."
+    "note": "Documentation-only audit update; no merge/deployment; no clinical content changed."
   },
   "lastRun": {
-    "date": "2026-12-07",
+    "date": "2026-12-11",
     "newQuestionsAuthored": 0,
     "newQuestionsIntegrated": 0,
     "runtimeInventoryDelta": 0,
     "existingItemsTriaged": 20,
-    "triageRange": "QRN-000467–QRN-000486",
-    "startingBranchHead": "b477db6f7e654707b9e7b656501cce5948286c4e",
-    "notes": "Audited the next 20 curated traditional source records. All 20 classified revise/educator-review-required; 0 clinically cleared. Findings include answer-key/scoring mismatch in QRN-000473, stroke onset/glucose mismatch in QRN-000477, FVC/SpO2 trend mismatch in QRN-000481, and multiple scenario/stem chronology or task-alignment defects. No clinical content, keys, IDs, learner history, pool membership or review approval metadata changed."
+    "triageRange": "QRN-000507–QRN-000526",
+    "startingBranchHead": "eabe060fbb9ade7fd92cdbc096f6dfe284291f29",
+    "notes": "Statically triaged the next 20 curated traditional runtime-source records. All 20 classified revise and require qualified educator review; 0 clinically cleared. Findings include value/timeline conflicts, competing airway risk, incomplete post-intervention chronology, order/protocol specificity gaps, and item difficulty/task mismatch. No clinical content, keys, IDs, learner history, pool membership or review approvals changed. No net-new authoring."
   },
   "nextNetNewCoreIdCandidate": {
     "id": "qrn-0501",
