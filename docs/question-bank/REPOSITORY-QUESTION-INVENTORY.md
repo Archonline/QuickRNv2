@@ -259,3 +259,14 @@ The highest-value next task is an item-level release audit of the 364 rewritten 
 - Runtime count remains source-guarded at 600 unique IDs (500 core + 100 NGN); 364 authored rewrites remain replacements, not net-new inventory.
 - The 3,600-specific Webmaster tracker UI remains absent; the remaining tracker component belongs to the separate NGN 300-draft archive.
 - Phase 1 gate remains active; no net-new authoring or Booster namespace assignment.
+
+
+## 2026-12-11 — Run 12 curated traditional audit
+
+- At starting feature head `eabe060fbb9ade7fd92cdbc096f6dfe284291f29`, re-inspected the 600-ID runtime assembly/guards, durable ledger, plan, repository inventory, Phase 1 audit, Webmaster tracker source and CI.
+- Statically triaged the next 20 curated traditional records, `QRN-000507`–`QRN-000526`: all 20 classified `revise` and require qualified educator review; 0 clinically cleared.
+- Findings include mismatched SpO2/creatinine/respiratory-rate/urine-output values or time intervals; burn inhalation-injury cues not acknowledged by the calculation task; missing post-naloxone treatment chronology; an unspecified TPN bridge order; lithium toxicity context underused; and task complexity not matching some hard difficulty labels. Detailed item-level findings are in `3600-expansion-ledger.json` and `runs/2026-12-11-run-12.md`.
+- Curated batch 2 progress: 80/100 audited; 20 remain; next cursor `QRN-000527`. All 80 audited items require revision/educator review; none clinically cleared.
+- Runtime remains source-guarded at 600 unique IDs (500 core + 100 NGN). These curated JSON records are already imported into the core assembly and are not additive. The 364 rewrite records remain replacements; Booster remains 0 and namespace unassigned.
+- No clinical content, answer keys, IDs, learner history, learner-pool membership or review approvals changed. No net-new core/Booster authoring or integration.
+- The 3,600-specific Webmaster UI tracker remains absent; `QuestionGenerationTracker.tsx` is scoped to the separate NGN 300-draft archive. Vercel status on the starting head succeeded; no GitHub Actions push run was associated with this exact head. Documentation-only changes; no code/schema tests rerun.
