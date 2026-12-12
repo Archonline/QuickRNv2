@@ -305,3 +305,8 @@ Curated traditional batch 2 records QRN-000467–QRN-000486 were statically tria
 - Runtime remains source-guarded at 600 unique IDs (500 core + 100 NGN). These curated JSON records are already imported into the core assembly and are not additive. The 364 rewrite records remain replacements; Booster remains 0 and namespace unassigned.
 - No clinical content, answer keys, IDs, learner history, learner-pool membership or review approvals changed. No net-new core/Booster authoring or integration.
 - The 3,600-specific Webmaster UI tracker remains absent; `QuestionGenerationTracker.tsx` is scoped to the separate NGN 300-draft archive. Vercel status on the starting head succeeded; no GitHub Actions push run was associated with this exact head. Documentation-only changes; no code/schema tests rerun.
+
+
+## 2026-12-12 — Run 13 checkpoint
+
+Curated traditional batch 2 is now fully statically audited: QRN-000447–QRN-000546 (100/100). All 100 require revision and qualified educator review; 0 clinically cleared. The latest bounded batch QRN-000527–QRN-000546 found phototherapy/RhIG guideline-context gaps, internal FHR and electrolyte value conflicts, ordered-response/matrix-grid scoring-contract concerns, and generic rationales/missing blueprint objectives. Next audit cursor: QRN-000547. The 244-item third rewrite tranche remains 244/244 statically triaged. Remaining Phase 1 scope is the rest of the core runtime, NGN interaction/scoring and 36 case-study screens. Runtime remains 600 unique IDs; no net-new authoring; Booster namespace remains unassigned. Static triage is not clinical verification.
