@@ -56,19 +56,19 @@
       "QRN-000545",
       "QRN-000546"
     ],
-    "needsSubstantiveRemediation": 264,
+    "needsSubstantiveRemediation": 244,
     "passedForClinicalReleaseThisRun": 0,
     "nextAuditId": "QRN-000547",
     "remainingInTargetedTranche": 0,
-    "notes": "Third rewrite tranche 244/244 statically triaged. Curated traditional source batch 2 statically triaged QRN-000447–QRN-000546 (100/100); all 100 require revision/qualified educator review; 0 clinically cleared. Remaining Phase 1 work: item-level audit of remaining/generated core runtime records, NGN extension interaction/scoring, and all 36 case-study screens. Static triage is not clinical verification.",
+    "notes": "Third rewrite tranche 244/244 statically triaged. Curated traditional source batch 2 statically triaged QRN-000447–QRN-000546 (100/100); all 100 require revision/qualified educator review; 0 clinically cleared. Aggregate static triage classifications across these two completed scopes: 344 revise/educator-review-required. Remaining Phase 1 work includes remaining/generated core runtime records, NGN interaction/scoring and all 36 case-study screens. Static triage is not clinical verification.",
     "needsSubstantiveRemediationThisRun": 20,
     "auditedInTargetedTranche": 244,
     "dispositionCountsToDate": {
       "retain": 0,
-      "revise": 264,
+      "revise": 344,
       "replace": 0,
       "retire": 0,
-      "educatorReviewRequired": 264
+      "educatorReviewRequired": 344
     },
     "lastAuditBatch": {
       "date": "2026-12-12",
