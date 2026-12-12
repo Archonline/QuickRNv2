@@ -1,6 +1,6 @@
 # QuickRNv2 Repository Question Inventory
 
-**Inventory date:** 2026-12-09 (run 11 audit update)
+**Inventory date:** 2026-12-12 (run 13 audit update)
 **Branch inspected:** `feat/3600-question-bank-expansion` at `6257cba896a5e91ae0be94e301bf17e3491ce453`
 **Scope:** source files assembled into the runtime question bank, source-level replacement batches, the separate development examples, and the standalone NGN 300-project archive.
 
@@ -270,3 +270,8 @@ The highest-value next task is an item-level release audit of the 364 rewritten 
 - Runtime remains source-guarded at 600 unique IDs (500 core + 100 NGN). These curated JSON records are already imported into the core assembly and are not additive. The 364 rewrite records remain replacements; Booster remains 0 and namespace unassigned.
 - No clinical content, answer keys, IDs, learner history, learner-pool membership or review approvals changed. No net-new core/Booster authoring or integration.
 - The 3,600-specific Webmaster UI tracker remains absent; `QuestionGenerationTracker.tsx` is scoped to the separate NGN 300-draft archive. Vercel status on the starting head succeeded; no GitHub Actions push run was associated with this exact head. Documentation-only changes; no code/schema tests rerun.
+
+
+## 2026-12-12 Phase 1 update
+
+Curated traditional source batch 2 (QRN-000447–QRN-000546) is fully statically triaged: 100/100 require revision/qualified educator review; 0 clinically cleared. The third rewrite tranche QRN-000257–QRN-000500 is 244/244 statically triaged and all 244 require revision/educator review. These source classifications do not add runtime IDs. Runtime remains 600 unique IDs (500 core + 100 NGN); replacement records remain non-additive. Next audit cursor: QRN-000547. Remaining audit scope: remaining/generated core runtime records, NGN interaction/scoring, and all 36 case-study screens. No 3,600-specific Webmaster UI tracker exists; the remaining QuestionGenerationTracker is NGN-archive-only.
