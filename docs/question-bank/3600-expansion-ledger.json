@@ -1,6 +1,6 @@
 {
   "project": "quickrn-3600",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "branch": "feat/3600-question-bank-expansion",
   "sourceOfTruth": "assembled runtime IDs in src/ngnQuestionBank.ts plus source inventory and this ledger",
   "targets": {
@@ -35,44 +35,44 @@
     "targetedRewriteTrancheSize": 244,
     "inspectedThisRun": 20,
     "inspectedIds": [
-      "QRN-000487",
-      "QRN-000488",
-      "QRN-000489",
-      "QRN-000490",
-      "QRN-000491",
-      "QRN-000492",
-      "QRN-000493",
-      "QRN-000494",
-      "QRN-000495",
-      "QRN-000496",
-      "QRN-000497",
-      "QRN-000498",
-      "QRN-000499",
-      "QRN-000500",
-      "QRN-000501",
-      "QRN-000502",
-      "QRN-000503",
-      "QRN-000504",
-      "QRN-000505",
-      "QRN-000506"
+      "QRN-000527",
+      "QRN-000528",
+      "QRN-000529",
+      "QRN-000530",
+      "QRN-000531",
+      "QRN-000532",
+      "QRN-000533",
+      "QRN-000534",
+      "QRN-000535",
+      "QRN-000536",
+      "QRN-000537",
+      "QRN-000538",
+      "QRN-000539",
+      "QRN-000540",
+      "QRN-000541",
+      "QRN-000542",
+      "QRN-000543",
+      "QRN-000544",
+      "QRN-000545",
+      "QRN-000546"
     ],
-    "needsSubstantiveRemediation": 244,
+    "needsSubstantiveRemediation": 264,
     "passedForClinicalReleaseThisRun": 0,
-    "nextAuditId": "QRN-000527",
+    "nextAuditId": "QRN-000547",
     "remainingInTargetedTranche": 0,
-    "notes": "Third rewrite tranche 244/244 statically triaged. Curated traditional source batch 2 statically triaged QRN-000447–QRN-000526 (80/100); all 80 require revision/qualified educator review; 0 clinically cleared. Curated records are imported source inputs, not additive runtime inventory. Remaining Phase 1 work includes final 20 curated records, remaining/generated core audit, NGN interaction/scoring and all 36 case-study screens. Static review is not clinical verification.",
+    "notes": "Third rewrite tranche 244/244 statically triaged. Curated traditional source batch 2 statically triaged QRN-000447–QRN-000546 (100/100); all 100 require revision/qualified educator review; 0 clinically cleared. Remaining Phase 1 work: item-level audit of remaining/generated core runtime records, NGN extension interaction/scoring, and all 36 case-study screens. Static triage is not clinical verification.",
     "needsSubstantiveRemediationThisRun": 20,
     "auditedInTargetedTranche": 244,
     "dispositionCountsToDate": {
       "retain": 0,
-      "revise": 244,
+      "revise": 264,
       "replace": 0,
       "retire": 0,
-      "educatorReviewRequired": 244
+      "educatorReviewRequired": 264
     },
     "lastAuditBatch": {
-      "date": "2026-12-09",
-      "range": "QRN-000487–QRN-000506",
+      "date": "2026-12-12",
+      "range": "QRN-000527–QRN-000546",
       "inspected": 20,
       "dispositionCounts": {
         "retain": 0,
@@ -82,230 +82,229 @@
         "educatorReviewRequired": 20
       },
       "commonFindings": [
-        "Multiple-response key/maximum-score mismatches (QRN-000487, QRN-000493).",
-        "Conflicting patient values/timelines or mismatched clinical contexts (QRN-000489, QRN-000493, QRN-000494, QRN-000499, QRN-000500, QRN-000504).",
-        "Urgency and task focus do not consistently use the scenario's highest-risk findings (QRN-000491, QRN-000492, QRN-000503, QRN-000506).",
-        "Ordered-response and multiple-response scoring/renderer compatibility requires verification (QRN-000502, QRN-000505).",
-        "Generic rationales and missing objective/Client Needs subcategory recur across the source."
+        "Phototherapy and RhIG guidance require current guideline context; several medication/protocol decisions need qualified source review.",
+        "Internal data inconsistencies: cord-prolapse FHR differs between scenario and stem; pyloric stenosis potassium/chloride values differ.",
+        "NGN interaction/scoring concerns: ordered-response lacks normalized order-item IDs; matrix-grid per-cell mapping needs renderer verification.",
+        "Hard difficulty labels frequently overstate direct recall or obvious-priority tasks; generic summary rationales and missing item-specific objectives/Client Needs metadata recur."
       ],
       "items": [
         {
-          "id": "qrn-000487",
-          "topic": "Multiple sclerosis",
+          "id": "qrn-000527",
+          "topic": "Newborn Hypoglycemia",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "Multiple-response key contains A/B/C/E (four selections) while plus_minus max_points is 3; rationale supports all four. Verify scoring contract and key before correction.",
-            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+            "Symptomatic newborn with glucose 32 mg/dL and ineffective feeding; IV dextrose under protocol is a plausible priority, but operational threshold/route and reassessment interval require neonatal-protocol review.",
+            "Stem repeats key cues without requiring interpretation; generic summary rationale and missing item-specific objective/Client Needs subcategory."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-000488",
-          "topic": "Lumbar puncture",
+          "id": "qrn-000528",
+          "topic": "Newborn Hyperbilirubinemia & Phototherapy",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "Positional headache is coherent with post-dural-puncture headache; conservative initial plan is plausible, but evidence for hydration/bed-rest wording and escalation threshold needs source/educator review.",
-            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+            "Phototherapy actions are plausible, but option C is ambiguous: eye protection removal is appropriate only when the light is off for feeding/care; wording must explicitly define that condition. Irradiance/distance/device policy requires source review.",
+            "Four keyed selections and max_points 4 align numerically; verify plus-minus scoring behavior and item-specific rationales."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-000489",
-          "topic": "DKA",
+          "id": "qrn-000529",
+          "topic": "Rho(D) Immune Globulin",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "Scenario glucose 540 mg/dL while stem uses 520 mg/dL; potassium 3.1 makes insulin-hold decision central. Reconcile patient value and protocol threshold/source.",
-            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+            "Maternal A-negative/unsensitized and newborn O-positive are compatible with postpartum RhIG indication; confirm fetomaternal hemorrhage testing/dose adjustment context is intentionally out of scope.",
+            "Question tests recall of mechanism despite hard label; generic summary rationale and missing objective/Client Needs metadata."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-000490",
-          "topic": "Thyroid storm",
+          "id": "qrn-000530",
+          "topic": "Umbilical Cord Prolapse",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "PTU-before-iodine rationale is broadly aligned; verify exact sequence/timing and whether PTU is the intended thionamide in this case; major trauma trigger is not integrated into task.",
-            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+            "Cord prolapse and fetal bradycardia are coherent; confirm hand elevation technique, positioning, stopping oxytocin and expedited-birth sequence against current obstetric emergency protocol.",
+            "Stem and scenario FHR differ (65 vs 70/min); both indicate bradycardia but reconcile for internal consistency."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-000491",
-          "topic": "Addisonian crisis",
+          "id": "qrn-000531",
+          "topic": "Acute Epiglottitis",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "Scenario depicts shock, hyperkalemia with ECG changes and hypoglycemia, but stem only asks diagnostic lab pattern; urgent treatment priorities are not tested.",
-            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+            "Epiglottitis cues and avoidance of throat manipulation are aligned; avoid over-specifying radiography when airway unstable; source review for isolation/airway sequence.",
+            "Single-response item tests a high-yield safety rule but is relatively direct for hard difficulty; generic summary rationale and missing objective metadata."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-000492",
-          "topic": "SIADH",
+          "id": "qrn-000532",
+          "topic": "Kawasaki Disease",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "Severe symptomatic hyponatremia with hypertonic saline; no explicit chronicity or correction target. Rationale omits numeric safe-correction limits and monitoring context; educator/source review required.",
-            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+            "Kawasaki phenotype and coronary follow-up are coherent; high-dose aspirin regimen and live-vaccine timing after IVIG require current pediatric guideline/source confirmation.",
+            "Plus-minus key A/B/C/E and max_points 4 align numerically; rationale for vaccine interval should cite authoritative current guidance."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-000493",
-          "topic": "Post-thyroidectomy care",
+          "id": "qrn-000533",
+          "topic": "Pyloric Stenosis",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "Three keyed responses A/B/C but plus_minus max_points 4; one unsupported point. Stem says four hours post-op while scenario says six hours; reconcile timeline.",
-            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+            "Scenario labs pH 7.50/HCO3 32/K 3.1/Cl 86 conflict with stem K 3.0/Cl 88; reconcile values before learner use.",
+            "Rationale states anesthetic risk broadly; postoperative apnea/dysrhythmia claims and stabilization endpoints require pediatric anesthesia/source review."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-000494",
-          "topic": "Diabetes insipidus",
+          "id": "qrn-000534",
+          "topic": "Intussusception",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "Scenario urine output 450 mL/hr and sodium 152; stem uses 700 mL/hr and sodium 154. Reconcile measurements and timeline; avoid implying treatment before volume assessment.",
-            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+            "Possible spontaneous reduction is a legitimate reassessment issue, but normal stool/comfort alone cannot establish reduction; avoid implying that the enema is automatically cancelled.",
+            "Stem should specify reassessment/imaging/consultation pathway; rationale and management depend on local radiology/surgical protocol."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-000495",
-          "topic": "AKI with hyperkalemia",
+          "id": "qrn-000535",
+          "topic": "Tetralogy of Fallot (Tet Spells)",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "ECG toxicity and calcium-first task are aligned; verify calcium formulation/dose/order context and subsequent potassium-shift/removal sequence.",
-            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+            "Ordered-response record is structurally suspect: interaction payload lacks an explicit ordered item list/IDs while correct_response contains full text actions; scoring method 'sequence' with max_points 1 needs renderer contract verification.",
+            "Priority sequence may be overdetermined; oxygen and emergency assistance are concurrent rather than strictly sequential. Review scoring and task wording."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-000496",
-          "topic": "Hemodialysis access care",
+          "id": "qrn-000536",
+          "topic": "Cleft Lip & Palate Postoperative Care",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "Four keyed responses with max_points 4 are structurally consistent; confirm assessment frequency and access-protection language against local policy; stem omits pneumonia/antibiotic context.",
-            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+            "Post-cheiloplasty positioning and restraint use are context-dependent; supine/side-lying and elbow-restraint orders need surgeon-specific protocol and frequent reassessment details.",
+            "Option A combines multiple actions, making one response difficult to score as a single best action; generic rationale and missing objective metadata."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-000497",
-          "topic": "Peritoneal dialysis",
+          "id": "qrn-000537",
+          "topic": "Acute Glomerulonephritis (PSGN)",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "Cloudy effluent, abdominal pain, fever and neutrophilic effluent suggest peritonitis; verify culture collection and antibiotic timing relative to specimen collection and ongoing exchanges.",
-            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+            "BP 138/92 described as above 99th percentile without exact height percentile and current pediatric BP reference; confirm age/sex/height basis.",
+            "Crackles/edema/oliguria support fluid overload risk; surveillance choice plausible, but thresholds and escalation criteria are absent."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-000498",
-          "topic": "TURP",
+          "id": "qrn-000538",
+          "topic": "Pediatric Dehydration & Oral Rehydration",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "Post-TURP catheter/irrigation scenario requires explicit drainage, clot and bladder-distention findings; ensure action is tied to current assessment rather than generic catheter teaching.",
-            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+            "Mild dehydration/4% weight loss and oral rehydration are coherent; confirm 50 mL/kg over 4h is the intended local/age-specific plan and clarify ongoing replacement for losses.",
+            "Question is relatively straightforward despite hard label; generic summary rationale and missing objective/Client Needs metadata."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-000499",
-          "topic": "Acid-base balance",
+          "id": "qrn-000539",
+          "topic": "Suicide Risk Assessment & Safety",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "Scenario vomiting suggests metabolic alkalosis, while stem presents COPD/respiratory acidosis with pH 7.29; patient context and tested diagnosis conflict.",
-            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+            "Sudden calmness/giving possessions after a specific plan warrants immediate suicide-risk reassessment; observation level should be individualized to assessed imminent risk and policy, not reflexively reduced or assumed fixed.",
+            "Medication started three days earlier is contextual but not evidence of full therapeutic effect; rationale should distinguish risk cue from definitive intent."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-000500",
-          "topic": "Hypomagnesemia",
+          "id": "qrn-000540",
+          "topic": "Alcohol Withdrawal Syndrome",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "Magnesium value differs between scenario and stem (1.0 vs 1.1 mg/dL); reconcile result and verify ECG/neuromuscular manifestations and replacement context.",
-            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+            "Alcohol withdrawal timing and CIWA-Ar 22 support severe withdrawal concern; concurrent femur fracture, fever and hypomagnesemia require differential assessment and monitoring context.",
+            "Medication question names benzodiazepines but does not ask for agent/dose or hepatic considerations; clarify whether it tests class or individualized selection."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-000501",
-          "topic": "Hepatic encephalopathy",
+          "id": "qrn-000541",
+          "topic": "Serotonin Syndrome vs. Neuroleptic Malignant Syndrome",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "Clarify whether the question tests lactulose administration, titration or response; include stool-frequency/mental-status trend and avoid unsupported dose adjustment.",
-            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+            "Clonus/hyperreflexia with serotonergic combination supports serotonin toxicity; medication chronology, linezolid interaction and urgent discontinuation/escalation require explicit reconciliation.",
+            "Fever/autonomic instability are nonspecific; rationale should compare onset/neuromuscular findings carefully and avoid implying one sign alone confirms diagnosis."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-000502",
-          "topic": "Acute pancreatitis",
+          "id": "qrn-000542",
+          "topic": "Therapeutic Communication & Hallucinations",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "Scenario and stem need alignment on feeding/resuscitation phase; multiple-response key and plus-minus scoring require option-by-option and renderer verification.",
-            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+            "Therapeutic response appropriately avoids validating hallucination and assesses command content; direct assessment of intent, plan, target, means and immediate safety should be explicit.",
+            "Single response combines validation and multiple assessment elements; generic summary rationale and missing objective/Client Needs metadata."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-000503",
-          "topic": "Esophageal variceal bleeding",
+          "id": "qrn-000543",
+          "topic": "Delegation to Unlicensed Assistive Personnel (UAP)",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "High-risk bleed requires explicit hemodynamic/airway status and chronology; reconcile stabilization, vasoactive therapy, antibiotic and endoscopy orders.",
-            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+            "UAP task is plausible for stable predictable care, but client-specific stability and competency/assignment limits are thin; include baseline and RN follow-up.",
+            "Question is routine delegation recall despite hard label; scenario says four clients but only one task has meaningful clinical detail."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-000504",
-          "topic": "Ostomy care",
+          "id": "qrn-000544",
+          "topic": "Client Prioritization",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "Scenario says postoperative day 2 while stem says eight hours after surgery; expected stoma findings and teaching depend on postoperative timing.",
-            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+            "New stridor and neck swelling after anterior cervical surgery is a clear airway emergency; other client options are low-acuity and make the prioritization too obvious.",
+            "Scenario vitals summary does not map to option-specific clients; task has weak discrimination and generic summary rationale."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-000505",
-          "topic": "Blood transfusion reaction",
+          "id": "qrn-000545",
+          "topic": "Clostridioides difficile Precautions",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "Ordered-response sequence must be checked against renderer schema; stop transfusion, maintain access with appropriate fluid/tubing, assess and notify sequence needs unambiguous scoring.",
-            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+            "C. difficile infection and enteric precautions are aligned; duration after symptom resolution and product-specific sporicidal cleaning depend on current infection-control guidance/policy.",
+            "Key A/B/C/E and max_points 4 align numerically; rationale should qualify precautions duration rather than use vague facility policy only."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         },
         {
-          "id": "qrn-000506",
-          "topic": "Neutropenia",
+          "id": "qrn-000546",
+          "topic": "Disaster Triage (START System)",
           "disposition": "revise",
           "educatorReviewRequired": true,
           "findings": [
-            "Clarify chemotherapy phase, ANC value/trend and fever threshold; ensure isolation/protective precautions and urgent febrile-neutropenia escalation are not conflated.",
-            "Shared curated-source defect: generic summary rationale is reused; explicit item-specific learning objective and Client Needs subcategory are absent."
+            "Matrix rows/columns and four keyed victim tags appear internally coherent with stated START cues; confirm apneic victim remains apneic after airway repositioning and local mass-casualty protocol uses the stated taxonomy.",
+            "matrix_grid/per_cell schema and mapping of row IDs to keyed labels require renderer/scoring-contract verification; verify all four cells score correctly."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
         }
@@ -313,14 +312,14 @@
     },
     "curatedTraditionalAudit": {
       "source": "src/curatedQuestionBatch2_100.json (imported by src/questionBank.ts)",
-      "auditedRange": "QRN-000447–QRN-000526",
-      "auditedCount": 80,
+      "auditedRange": "QRN-000447–QRN-000546",
+      "auditedCount": 100,
       "dispositionCounts": {
         "retain": 0,
-        "revise": 80,
+        "revise": 100,
         "replace": 0,
         "retire": 0,
-        "educatorReviewRequired": 80
+        "educatorReviewRequired": 100
       },
       "clinicallyCleared": 0,
       "items": [
@@ -1203,8 +1202,462 @@
             "The source record uses a generic summary rationale rather than an item-specific explanation and omits an explicit learning objective and Client Needs subcategory."
           ],
           "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000527",
+          "topic": "Newborn Hypoglycemia",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Symptomatic newborn with glucose 32 mg/dL and ineffective feeding; IV dextrose under protocol is a plausible priority, but operational threshold/route and reassessment interval require neonatal-protocol review.",
+            "Stem repeats key cues without requiring interpretation; generic summary rationale and missing item-specific objective/Client Needs subcategory."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000528",
+          "topic": "Newborn Hyperbilirubinemia & Phototherapy",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Phototherapy actions are plausible, but option C is ambiguous: eye protection removal is appropriate only when the light is off for feeding/care; wording must explicitly define that condition. Irradiance/distance/device policy requires source review.",
+            "Four keyed selections and max_points 4 align numerically; verify plus-minus scoring behavior and item-specific rationales."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000529",
+          "topic": "Rho(D) Immune Globulin",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Maternal A-negative/unsensitized and newborn O-positive are compatible with postpartum RhIG indication; confirm fetomaternal hemorrhage testing/dose adjustment context is intentionally out of scope.",
+            "Question tests recall of mechanism despite hard label; generic summary rationale and missing objective/Client Needs metadata."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000530",
+          "topic": "Umbilical Cord Prolapse",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Cord prolapse and fetal bradycardia are coherent; confirm hand elevation technique, positioning, stopping oxytocin and expedited-birth sequence against current obstetric emergency protocol.",
+            "Stem and scenario FHR differ (65 vs 70/min); both indicate bradycardia but reconcile for internal consistency."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000531",
+          "topic": "Acute Epiglottitis",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Epiglottitis cues and avoidance of throat manipulation are aligned; avoid over-specifying radiography when airway unstable; source review for isolation/airway sequence.",
+            "Single-response item tests a high-yield safety rule but is relatively direct for hard difficulty; generic summary rationale and missing objective metadata."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000532",
+          "topic": "Kawasaki Disease",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Kawasaki phenotype and coronary follow-up are coherent; high-dose aspirin regimen and live-vaccine timing after IVIG require current pediatric guideline/source confirmation.",
+            "Plus-minus key A/B/C/E and max_points 4 align numerically; rationale for vaccine interval should cite authoritative current guidance."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000533",
+          "topic": "Pyloric Stenosis",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Scenario labs pH 7.50/HCO3 32/K 3.1/Cl 86 conflict with stem K 3.0/Cl 88; reconcile values before learner use.",
+            "Rationale states anesthetic risk broadly; postoperative apnea/dysrhythmia claims and stabilization endpoints require pediatric anesthesia/source review."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000534",
+          "topic": "Intussusception",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Possible spontaneous reduction is a legitimate reassessment issue, but normal stool/comfort alone cannot establish reduction; avoid implying that the enema is automatically cancelled.",
+            "Stem should specify reassessment/imaging/consultation pathway; rationale and management depend on local radiology/surgical protocol."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000535",
+          "topic": "Tetralogy of Fallot (Tet Spells)",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Ordered-response record is structurally suspect: interaction payload lacks an explicit ordered item list/IDs while correct_response contains full text actions; scoring method 'sequence' with max_points 1 needs renderer contract verification.",
+            "Priority sequence may be overdetermined; oxygen and emergency assistance are concurrent rather than strictly sequential. Review scoring and task wording."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000536",
+          "topic": "Cleft Lip & Palate Postoperative Care",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Post-cheiloplasty positioning and restraint use are context-dependent; supine/side-lying and elbow-restraint orders need surgeon-specific protocol and frequent reassessment details.",
+            "Option A combines multiple actions, making one response difficult to score as a single best action; generic rationale and missing objective metadata."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000537",
+          "topic": "Acute Glomerulonephritis (PSGN)",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "BP 138/92 described as above 99th percentile without exact height percentile and current pediatric BP reference; confirm age/sex/height basis.",
+            "Crackles/edema/oliguria support fluid overload risk; surveillance choice plausible, but thresholds and escalation criteria are absent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000538",
+          "topic": "Pediatric Dehydration & Oral Rehydration",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Mild dehydration/4% weight loss and oral rehydration are coherent; confirm 50 mL/kg over 4h is the intended local/age-specific plan and clarify ongoing replacement for losses.",
+            "Question is relatively straightforward despite hard label; generic summary rationale and missing objective/Client Needs metadata."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000539",
+          "topic": "Suicide Risk Assessment & Safety",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Sudden calmness/giving possessions after a specific plan warrants immediate suicide-risk reassessment; observation level should be individualized to assessed imminent risk and policy, not reflexively reduced or assumed fixed.",
+            "Medication started three days earlier is contextual but not evidence of full therapeutic effect; rationale should distinguish risk cue from definitive intent."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000540",
+          "topic": "Alcohol Withdrawal Syndrome",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Alcohol withdrawal timing and CIWA-Ar 22 support severe withdrawal concern; concurrent femur fracture, fever and hypomagnesemia require differential assessment and monitoring context.",
+            "Medication question names benzodiazepines but does not ask for agent/dose or hepatic considerations; clarify whether it tests class or individualized selection."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000541",
+          "topic": "Serotonin Syndrome vs. Neuroleptic Malignant Syndrome",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Clonus/hyperreflexia with serotonergic combination supports serotonin toxicity; medication chronology, linezolid interaction and urgent discontinuation/escalation require explicit reconciliation.",
+            "Fever/autonomic instability are nonspecific; rationale should compare onset/neuromuscular findings carefully and avoid implying one sign alone confirms diagnosis."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000542",
+          "topic": "Therapeutic Communication & Hallucinations",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Therapeutic response appropriately avoids validating hallucination and assesses command content; direct assessment of intent, plan, target, means and immediate safety should be explicit.",
+            "Single response combines validation and multiple assessment elements; generic summary rationale and missing objective/Client Needs metadata."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000543",
+          "topic": "Delegation to Unlicensed Assistive Personnel (UAP)",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "UAP task is plausible for stable predictable care, but client-specific stability and competency/assignment limits are thin; include baseline and RN follow-up.",
+            "Question is routine delegation recall despite hard label; scenario says four clients but only one task has meaningful clinical detail."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000544",
+          "topic": "Client Prioritization",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "New stridor and neck swelling after anterior cervical surgery is a clear airway emergency; other client options are low-acuity and make the prioritization too obvious.",
+            "Scenario vitals summary does not map to option-specific clients; task has weak discrimination and generic summary rationale."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000545",
+          "topic": "Clostridioides difficile Precautions",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "C. difficile infection and enteric precautions are aligned; duration after symptom resolution and product-specific sporicidal cleaning depend on current infection-control guidance/policy.",
+            "Key A/B/C/E and max_points 4 align numerically; rationale should qualify precautions duration rather than use vague facility policy only."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
+        },
+        {
+          "id": "qrn-000546",
+          "topic": "Disaster Triage (START System)",
+          "disposition": "revise",
+          "educatorReviewRequired": true,
+          "findings": [
+            "Matrix rows/columns and four keyed victim tags appear internally coherent with stated START cues; confirm apneic victim remains apneic after airway repositioning and local mass-casualty protocol uses the stated taxonomy.",
+            "matrix_grid/per_cell schema and mapping of row IDs to keyed labels require renderer/scoring-contract verification; verify all four cells score correctly."
+          ],
+          "learnerPoolAction": "unchanged-pending-qualified-review"
         }
-      ]
+      ],
+      "lastAuditBatch": {
+        "date": "2026-12-12",
+        "range": "QRN-000527–QRN-000546",
+        "inspected": 20,
+        "dispositionCounts": {
+          "retain": 0,
+          "revise": 20,
+          "replace": 0,
+          "retire": 0,
+          "educatorReviewRequired": 20
+        },
+        "items": [
+          {
+            "id": "qrn-000527",
+            "topic": "Newborn Hypoglycemia",
+            "disposition": "revise",
+            "educatorReviewRequired": true,
+            "findings": [
+              "Symptomatic newborn with glucose 32 mg/dL and ineffective feeding; IV dextrose under protocol is a plausible priority, but operational threshold/route and reassessment interval require neonatal-protocol review.",
+              "Stem repeats key cues without requiring interpretation; generic summary rationale and missing item-specific objective/Client Needs subcategory."
+            ],
+            "learnerPoolAction": "unchanged-pending-qualified-review"
+          },
+          {
+            "id": "qrn-000528",
+            "topic": "Newborn Hyperbilirubinemia & Phototherapy",
+            "disposition": "revise",
+            "educatorReviewRequired": true,
+            "findings": [
+              "Phototherapy actions are plausible, but option C is ambiguous: eye protection removal is appropriate only when the light is off for feeding/care; wording must explicitly define that condition. Irradiance/distance/device policy requires source review.",
+              "Four keyed selections and max_points 4 align numerically; verify plus-minus scoring behavior and item-specific rationales."
+            ],
+            "learnerPoolAction": "unchanged-pending-qualified-review"
+          },
+          {
+            "id": "qrn-000529",
+            "topic": "Rho(D) Immune Globulin",
+            "disposition": "revise",
+            "educatorReviewRequired": true,
+            "findings": [
+              "Maternal A-negative/unsensitized and newborn O-positive are compatible with postpartum RhIG indication; confirm fetomaternal hemorrhage testing/dose adjustment context is intentionally out of scope.",
+              "Question tests recall of mechanism despite hard label; generic summary rationale and missing objective/Client Needs metadata."
+            ],
+            "learnerPoolAction": "unchanged-pending-qualified-review"
+          },
+          {
+            "id": "qrn-000530",
+            "topic": "Umbilical Cord Prolapse",
+            "disposition": "revise",
+            "educatorReviewRequired": true,
+            "findings": [
+              "Cord prolapse and fetal bradycardia are coherent; confirm hand elevation technique, positioning, stopping oxytocin and expedited-birth sequence against current obstetric emergency protocol.",
+              "Stem and scenario FHR differ (65 vs 70/min); both indicate bradycardia but reconcile for internal consistency."
+            ],
+            "learnerPoolAction": "unchanged-pending-qualified-review"
+          },
+          {
+            "id": "qrn-000531",
+            "topic": "Acute Epiglottitis",
+            "disposition": "revise",
+            "educatorReviewRequired": true,
+            "findings": [
+              "Epiglottitis cues and avoidance of throat manipulation are aligned; avoid over-specifying radiography when airway unstable; source review for isolation/airway sequence.",
+              "Single-response item tests a high-yield safety rule but is relatively direct for hard difficulty; generic summary rationale and missing objective metadata."
+            ],
+            "learnerPoolAction": "unchanged-pending-qualified-review"
+          },
+          {
+            "id": "qrn-000532",
+            "topic": "Kawasaki Disease",
+            "disposition": "revise",
+            "educatorReviewRequired": true,
+            "findings": [
+              "Kawasaki phenotype and coronary follow-up are coherent; high-dose aspirin regimen and live-vaccine timing after IVIG require current pediatric guideline/source confirmation.",
+              "Plus-minus key A/B/C/E and max_points 4 align numerically; rationale for vaccine interval should cite authoritative current guidance."
+            ],
+            "learnerPoolAction": "unchanged-pending-qualified-review"
+          },
+          {
+            "id": "qrn-000533",
+            "topic": "Pyloric Stenosis",
+            "disposition": "revise",
+            "educatorReviewRequired": true,
+            "findings": [
+              "Scenario labs pH 7.50/HCO3 32/K 3.1/Cl 86 conflict with stem K 3.0/Cl 88; reconcile values before learner use.",
+              "Rationale states anesthetic risk broadly; postoperative apnea/dysrhythmia claims and stabilization endpoints require pediatric anesthesia/source review."
+            ],
+            "learnerPoolAction": "unchanged-pending-qualified-review"
+          },
+          {
+            "id": "qrn-000534",
+            "topic": "Intussusception",
+            "disposition": "revise",
+            "educatorReviewRequired": true,
+            "findings": [
+              "Possible spontaneous reduction is a legitimate reassessment issue, but normal stool/comfort alone cannot establish reduction; avoid implying that the enema is automatically cancelled.",
+              "Stem should specify reassessment/imaging/consultation pathway; rationale and management depend on local radiology/surgical protocol."
+            ],
+            "learnerPoolAction": "unchanged-pending-qualified-review"
+          },
+          {
+            "id": "qrn-000535",
+            "topic": "Tetralogy of Fallot (Tet Spells)",
+            "disposition": "revise",
+            "educatorReviewRequired": true,
+            "findings": [
+              "Ordered-response record is structurally suspect: interaction payload lacks an explicit ordered item list/IDs while correct_response contains full text actions; scoring method 'sequence' with max_points 1 needs renderer contract verification.",
+              "Priority sequence may be overdetermined; oxygen and emergency assistance are concurrent rather than strictly sequential. Review scoring and task wording."
+            ],
+            "learnerPoolAction": "unchanged-pending-qualified-review"
+          },
+          {
+            "id": "qrn-000536",
+            "topic": "Cleft Lip & Palate Postoperative Care",
+            "disposition": "revise",
+            "educatorReviewRequired": true,
+            "findings": [
+              "Post-cheiloplasty positioning and restraint use are context-dependent; supine/side-lying and elbow-restraint orders need surgeon-specific protocol and frequent reassessment details.",
+              "Option A combines multiple actions, making one response difficult to score as a single best action; generic rationale and missing objective metadata."
+            ],
+            "learnerPoolAction": "unchanged-pending-qualified-review"
+          },
+          {
+            "id": "qrn-000537",
+            "topic": "Acute Glomerulonephritis (PSGN)",
+            "disposition": "revise",
+            "educatorReviewRequired": true,
+            "findings": [
+              "BP 138/92 described as above 99th percentile without exact height percentile and current pediatric BP reference; confirm age/sex/height basis.",
+              "Crackles/edema/oliguria support fluid overload risk; surveillance choice plausible, but thresholds and escalation criteria are absent."
+            ],
+            "learnerPoolAction": "unchanged-pending-qualified-review"
+          },
+          {
+            "id": "qrn-000538",
+            "topic": "Pediatric Dehydration & Oral Rehydration",
+            "disposition": "revise",
+            "educatorReviewRequired": true,
+            "findings": [
+              "Mild dehydration/4% weight loss and oral rehydration are coherent; confirm 50 mL/kg over 4h is the intended local/age-specific plan and clarify ongoing replacement for losses.",
+              "Question is relatively straightforward despite hard label; generic summary rationale and missing objective/Client Needs metadata."
+            ],
+            "learnerPoolAction": "unchanged-pending-qualified-review"
+          },
+          {
+            "id": "qrn-000539",
+            "topic": "Suicide Risk Assessment & Safety",
+            "disposition": "revise",
+            "educatorReviewRequired": true,
+            "findings": [
+              "Sudden calmness/giving possessions after a specific plan warrants immediate suicide-risk reassessment; observation level should be individualized to assessed imminent risk and policy, not reflexively reduced or assumed fixed.",
+              "Medication started three days earlier is contextual but not evidence of full therapeutic effect; rationale should distinguish risk cue from definitive intent."
+            ],
+            "learnerPoolAction": "unchanged-pending-qualified-review"
+          },
+          {
+            "id": "qrn-000540",
+            "topic": "Alcohol Withdrawal Syndrome",
+            "disposition": "revise",
+            "educatorReviewRequired": true,
+            "findings": [
+              "Alcohol withdrawal timing and CIWA-Ar 22 support severe withdrawal concern; concurrent femur fracture, fever and hypomagnesemia require differential assessment and monitoring context.",
+              "Medication question names benzodiazepines but does not ask for agent/dose or hepatic considerations; clarify whether it tests class or individualized selection."
+            ],
+            "learnerPoolAction": "unchanged-pending-qualified-review"
+          },
+          {
+            "id": "qrn-000541",
+            "topic": "Serotonin Syndrome vs. Neuroleptic Malignant Syndrome",
+            "disposition": "revise",
+            "educatorReviewRequired": true,
+            "findings": [
+              "Clonus/hyperreflexia with serotonergic combination supports serotonin toxicity; medication chronology, linezolid interaction and urgent discontinuation/escalation require explicit reconciliation.",
+              "Fever/autonomic instability are nonspecific; rationale should compare onset/neuromuscular findings carefully and avoid implying one sign alone confirms diagnosis."
+            ],
+            "learnerPoolAction": "unchanged-pending-qualified-review"
+          },
+          {
+            "id": "qrn-000542",
+            "topic": "Therapeutic Communication & Hallucinations",
+            "disposition": "revise",
+            "educatorReviewRequired": true,
+            "findings": [
+              "Therapeutic response appropriately avoids validating hallucination and assesses command content; direct assessment of intent, plan, target, means and immediate safety should be explicit.",
+              "Single response combines validation and multiple assessment elements; generic summary rationale and missing objective/Client Needs metadata."
+            ],
+            "learnerPoolAction": "unchanged-pending-qualified-review"
+          },
+          {
+            "id": "qrn-000543",
+            "topic": "Delegation to Unlicensed Assistive Personnel (UAP)",
+            "disposition": "revise",
+            "educatorReviewRequired": true,
+            "findings": [
+              "UAP task is plausible for stable predictable care, but client-specific stability and competency/assignment limits are thin; include baseline and RN follow-up.",
+              "Question is routine delegation recall despite hard label; scenario says four clients but only one task has meaningful clinical detail."
+            ],
+            "learnerPoolAction": "unchanged-pending-qualified-review"
+          },
+          {
+            "id": "qrn-000544",
+            "topic": "Client Prioritization",
+            "disposition": "revise",
+            "educatorReviewRequired": true,
+            "findings": [
+              "New stridor and neck swelling after anterior cervical surgery is a clear airway emergency; other client options are low-acuity and make the prioritization too obvious.",
+              "Scenario vitals summary does not map to option-specific clients; task has weak discrimination and generic summary rationale."
+            ],
+            "learnerPoolAction": "unchanged-pending-qualified-review"
+          },
+          {
+            "id": "qrn-000545",
+            "topic": "Clostridioides difficile Precautions",
+            "disposition": "revise",
+            "educatorReviewRequired": true,
+            "findings": [
+              "C. difficile infection and enteric precautions are aligned; duration after symptom resolution and product-specific sporicidal cleaning depend on current infection-control guidance/policy.",
+              "Key A/B/C/E and max_points 4 align numerically; rationale should qualify precautions duration rather than use vague facility policy only."
+            ],
+            "learnerPoolAction": "unchanged-pending-qualified-review"
+          },
+          {
+            "id": "qrn-000546",
+            "topic": "Disaster Triage (START System)",
+            "disposition": "revise",
+            "educatorReviewRequired": true,
+            "findings": [
+              "Matrix rows/columns and four keyed victim tags appear internally coherent with stated START cues; confirm apneic victim remains apneic after airway repositioning and local mass-casualty protocol uses the stated taxonomy.",
+              "matrix_grid/per_cell schema and mapping of row IDs to keyed labels require renderer/scoring-contract verification; verify all four cells score correctly."
+            ],
+            "learnerPoolAction": "unchanged-pending-qualified-review"
+          }
+        ]
+      }
     },
     "lastCuratedTraditionalAuditBatch": {
       "date": "2026-12-11",
